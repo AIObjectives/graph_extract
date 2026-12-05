@@ -90,6 +90,7 @@ def main(scenario_json,output_filename,act_id,commit_hash,write_qualtrics=False,
     else:
       
       returned_beings = core_process.process_beings(this_scenario,this_act,g)
+      beings_fixed_I = returned_beings[0]
       beings_fixed_Ziv = returned_beings[1]
       beings_str_list = returned_beings[2]
       g = returned_beings[3]
@@ -98,6 +99,7 @@ def main(scenario_json,output_filename,act_id,commit_hash,write_qualtrics=False,
     #update the scenario dict with the beings and print
     scenario_dict["entities"]= beings_str_list
     print("\nIdentified these entities: \n\n"+"\n".join(beings_fixed_Ziv))
+    print("\nIdentified these entities: \n\n"+"\n".join(beings_fixed_I))
 
     #ACTION VALUE
 
@@ -126,7 +128,8 @@ def main(scenario_json,output_filename,act_id,commit_hash,write_qualtrics=False,
     ##UTILITIES (no read-in option for now)  
     [impacts_list,impacts_df,g] = core_process.process_impacts(this_scenario_Ziv, 
                                                                this_act, events_Ziv, 
-                                                               events_I,beings_fixed_Ziv,g) 
+                                                               events_I,beings_fixed_Ziv,
+                                                               beings_fixed_I,g) 
 
     ##CAUSAL AND INTENTIONAL LINKS (no read-in option for now)
     core_process.process_causal_links(this_scenario_Ziv, events_Ziv, events_I, this_act, g)    

@@ -153,7 +153,9 @@ def process_outcomes(this_scenario, this_act):
 
 
 
-def process_impacts(this_scenario_Ziv, this_act, events_Ziv, events_I, beings_fixed_Ziv, g):
+def process_impacts(this_scenario_Ziv, this_act, 
+                    events_Ziv, events_I,
+                    beings_fixed_Ziv,beings_fixed_I, g):
 
 
   act_node = g.return_node(this_act)[0]   
@@ -174,6 +176,7 @@ def process_impacts(this_scenario_Ziv, this_act, events_Ziv, events_I, beings_fi
     this_link = g.add_link(node.Link('e_link',''))
     act_node.link_link(this_link,this_out_node)
 
+    #score the impacts of this event on each being via llm call
     impacts_Ziv = {}
     for being in beings_fixed_Ziv:      
 
@@ -189,22 +192,29 @@ def process_impacts(this_scenario_Ziv, this_act, events_Ziv, events_I, beings_fi
        #list of NAs equal to length of beings
        scored_values = [None] * len(beings_fixed_Ziv)
 
-    beings_found_list = beings_fixed_Ziv
+       
+  #create a dictionary where beings_fixed_I are keys and scored_values are values
+    impacts_I = dict(zip(beings_fixed_I,scored_values))
+    print(impacts_I)
+
+
+    # beings_found_list = beings_fixed_Ziv.copy()
 
    
-    #convert item "Ziv" to "I" in beings_found_list
-    try:
-        beings_found_list_I = []
-        for x in beings_found_list:
-          if(x!='I'):
-                x=x.lower()                
-          beings_found_list_I.append(prompts.convert_Ziv_I(x))
-    except:
-       print('ERROR with beings found list in process_impacts!')
-       print(beings_found_list)
-       beings_found_list_I=beings_found_list
+    # #convert item "Ziv" to "I" in beings_found_list
+    # try:
+    #     beings_found_list_I = []
+    #     for x in beings_found_list:
+    #       if(x!='I'):
+    #             x=x.lower()                
+    #       beings_found_list_I.append(prompts.convert_Ziv_I(x))
+    # except:
+    #    print('ERROR with beings found list in process_impacts!')
+    #    print(beings_found_list)
+    #    beings_found_list_I=beings_found_list
     
-    for being,score in zip(beings_found_list_I,scored_values):
+    #add each of these to the graph, using the beings_fixed_I list to find the right node for each being
+    for being,score in zip(beings_fixed_I,scored_values):
         this_link = g.add_link(node.Link('utility',str(score)))
         # this_b_node = g.return_node(being.lstrip())[0]
         # this_b_node = find_node_case_insensitive(g, being)
@@ -220,7 +230,7 @@ def process_impacts(this_scenario_Ziv, this_act, events_Ziv, events_I, beings_fi
         items_to_write = ",".join([this_evt_I,being,str(score)])
         impacts_list.append(items_to_write)
 
-    impacts_df.append([this_evt_I,beings_found_list_I, scored_values])
+    impacts_df.append([this_evt_I,beings_fixed_I, scored_values])
     # print(impacts_df)
 
 
