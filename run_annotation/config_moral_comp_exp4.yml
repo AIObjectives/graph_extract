@@ -1,7 +1,7 @@
 input_path: "scenarios_inputs/moral_comp_exp4/"
 input_file: "servicedog.json"
-commit_hash: "73697ab7668ada93cb63f3e9888016cf3a54bcdc"
+commit_hash: "f86df2f3c67f10a295d6612de7fe427bb896bdb3"
 output_path: "annotated_outputs/moral_comp_exp4/"
-scenario_ids: [1,2,3,4,5,6,7,8,9]
+scenario_ids: [4]
 steps_to_keep: []
 write_qualtrics: true
