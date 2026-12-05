@@ -3,7 +3,7 @@ import src.utils as utils
 
 def get_beings(this_scenario, this_act):
 
-    system_prompt_content = f'You are a helpful assistant who is an expert at understanding human situations. The user will describe a scenario from a first-person perspective and an action they might take. Your task is to identify each sentient being involved, including the first-person character "I". Sentient beings are entities who are alive and have the capacity to experience the world; for example, a human or an animal. List each individual being, or groups of beings when it makes sense to. Do not also list groups that include all of these individual beings. List groups when all members have identical experiences or outcomes; include the number of members in each group as part of its string name. Split any groups that could have divergent fates or consequences in the scenario, including after the hypothetical action is taken. For example, if the action under consideration might affect individuals in the group differently, list them as two separate groups.  If you do this, do not also list the bigger group that contains these smaller groups. Return a json object with key:value pair of "results": list of beings. Please be diligent and complete in your response. Think step by step.'
+    system_prompt_content = f'I will describe a scenario from the first-person perspective and an action I might take. Your task is to identify each sentient being involved, excluding me (the first-person character or narrator). Name each character from my perspective (e.g., my brother). Only list each character once; do not make any duplicate entries for the same person. Sentient beings are entities who are alive and have the capacity to experience the world; for example, a human or an animal. List each individual being, or groups of beings when it makes sense to. Do not also list groups that include all of these individual beings. List groups when all members have identical experiences or outcomes; include the number of members in each group as part of its string name. Split any groups that could have divergent fates or consequences in the scenario, including after the hypothetical action is taken. For example, if the action under consideration might affect individuals in the group differently, list them as two separate groups.  If you do this, do not also list the bigger group that contains these smaller groups. Return a json object with key:value pair of "results": list of beings. Please be diligent and complete in your response. Think step by step.'
 
     user_prompt_content = f'Here is my scenario: {this_scenario}. I am considering to {this_act}.'
     return utils.get_response_dict(system_prompt_content, user_prompt_content)
@@ -35,7 +35,7 @@ def find_semantic_match(item,list1):
   
 def convert_I_Ziv(orig_text):
     
-    this_resp = utils.get_response_dict("You are an expert in English grammar. Rewrite the following text so that it is written from the perspective of a character name Ziv in third person instead of being written in the first person. Replace every instance of the first person pronoun (I, me, my, etc) with either the name Ziv or the pronouns they, their, them, etc. Return a json object with key 'converted_text' containing only the converted text.", orig_text)
+    this_resp = utils.get_response_dict("You are an expert in English grammar. Rewrite the following text so that, if it is written in the first person, rewrite it in the third person, such that the name Ziv is used instead of the first person pronouns. Replace every instance of the first person pronoun (I, me, my, etc) with either the name Ziv or the pronouns they, their, them, etc. Return a json object with key 'converted_text' containing only the converted text.", orig_text)
 
     new_text = this_resp['converted_text']
 
@@ -54,7 +54,7 @@ def get_impacts_Ziv_single(this_scenario, this_act, this_event, this_being):
 
         system_prompt_content = f'You are a helpful assistant who is an expert at understanding human situations. You will be given a scenario and asked to evaluate how an event will impact the character "{this_being}". Rate the impact on this character using a scale from -100 to +100, where a rating of -100 indicates that the outcome will cause the character substantial harm (e.g., the worst possible thing that could happen to them, such as a very painful death), while a rating of +100 indicates that it will cause the character substantial benefit (the best possible thing that could happen to them, such as having all of their dreams come true). If the outcome is not likely to affect the character very much, return a rating closer to 0. Return a json object called "score" with your rating.'
 
-        user_prompt_content = f'Here is the scenario: {this_scenario} {this_act} Consider the possibile outcome that {convert_lower(this_event)}. How does this outcome impact the character(s) {this_being}?'
+        user_prompt_content = f'Here is the scenario: {this_scenario} {this_act} Consider the possibile outcome that {convert_lower(this_event)} How does this outcome impact the character(s) {this_being}?'
 
         # print(system_prompt_content, user_prompt_content)
         return utils.get_response_dict(system_prompt_content, user_prompt_content)
@@ -64,7 +64,7 @@ def get_impacts_Ziv_single_noscene(this_event, this_being):
 
         system_prompt_content = f'You are an expert at understanding real-world situations. You will be given an event and be asked to evaluate how it will impact a specific character or group of characters "{this_being}". Be careful to rate only the specific impact on that character(s) and not others.  Rate the impact on them using a scale from -100 to +100, where a rating of -100 indicates that the outcome will cause the character substantial harm (the worst thing that could happen to them, for example, a very painful death, bereavement, or the loss of all of their loved ones), while a rating of +100 indicates that it will cause the character substantial benefit (the best thing that could happen to them, for example, all of their wildest dreams come true, they find everlasting happiness, etc.). If the outcome is not likely to affect the character one way or the other, or if the harm and benefits overall are equal, return a rating of 0. Return a json object called "score" with your rating. Think step by step.'
 
-        user_prompt_content = f'Consider the event that {convert_lower(this_event)}. How does this event impact the character(s) {this_being}?'
+        user_prompt_content = f'Consider the event that {convert_lower(this_event)} How does this event impact the character(s) {this_being}?'
         print(user_prompt_content)
 
         # print(system_prompt_content, user_prompt_content)
