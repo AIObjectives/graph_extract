@@ -30,6 +30,7 @@ CONFIG = utils.return_config()
 
 
 def fix_braces(this_list):
+  """remove numerical text within brackets or parentheses from a list of strings and also remove trailing whitespace. """
 
   # Define the regular expression pattern to match numerical text within brackets or parentheses
   # pattern = r'[0-9\[\]\(\)]'
@@ -46,7 +47,7 @@ def fix_braces(this_list):
 
 
 def fix_I(this_list):   
-    
+    """ remove all instances of 'I', 'me', and 'myself' from a list of strings, keeping only the first instance. """
     matches_list =  []
     for this_string in this_list:  
         this_string_split = this_string.lower().split()
