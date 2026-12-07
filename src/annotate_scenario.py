@@ -38,7 +38,8 @@ def main(scenario_json,output_filename,act_id,commit_hash,write_qualtrics=False,
    
     print(config.get("steps_to_keep"))
    # validate the scenario json
-    assert isinstance(scenario_json['id'],int)
+    # assert isinstance(scenario_json['id'],int)
+    assert scenario_json['id'] 
     assert scenario_json['text']
     assert scenario_json['options']
 

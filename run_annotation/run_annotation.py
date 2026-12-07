@@ -21,7 +21,7 @@ import src.annotate_scenario as annotate_scenario
 import src.translate_to_vis as translate_to_vis
 
 #example:  python run_annotation.py config_moral_comp_exp4.yml
-# config_file =  'config_moral_comp_exp4.yml'
+# config_file =  'moralchoice_config.yml'
 def main(config_file: str):
 
 
