@@ -1,5 +1,5 @@
 import pandas as pd
-import json
+import json    
 import src.prompts as prompts
 from functools import reduce
 import seaborn as sns
@@ -7,7 +7,6 @@ import matplotlib.pyplot as plt
 from matplotlib import font_manager
 import matplotlib.text as mtext
 import matplotlib.backends.backend_agg as backend_agg
-from scipy.stats import pearsonr
 
 ## FUNCTIONS TO READ IN SCENARIO JSONS
 
@@ -218,29 +217,6 @@ def pretty_label(name: str) -> str:
     return name.replace("_", " ").strip().title()
 
 
-def _ensure_matplotlib_fonts_available():
-    """Rebuild font cache if it was written with an empty TTF list."""
-    try:
-        module_manager = getattr(font_manager, "fontManager", None)
-        if module_manager is None or len(getattr(module_manager, "ttflist", [])) == 0:
-            fresh_manager = font_manager._load_fontmanager(try_read_cache=False)
-        else:
-            fresh_manager = module_manager
-
-        # Keep all matplotlib module references pointing to the same manager.
-        font_manager.fontManager = fresh_manager
-        font_manager.findfont = fresh_manager.findfont
-        if hasattr(fresh_manager, "get_font_names"):
-            font_manager.get_font_names = fresh_manager.get_font_names
-        if hasattr(mtext, "fontManager"):
-            mtext.fontManager = fresh_manager
-        if hasattr(backend_agg, "_fontManager"):
-            backend_agg._fontManager = fresh_manager
-    except Exception:
-        # If cache rebuild fails, keep plotting path unchanged and let matplotlib raise.
-        pass
-
-
 def plot_bar_strip(
     df,
     x,
@@ -249,7 +225,6 @@ def plot_bar_strip(
     title=None,
     xlabel=None,
     ylabel=None,
-    ax=None,
 ):
     # _ensure_matplotlib_fonts_available()
 
@@ -264,11 +239,9 @@ def plot_bar_strip(
     plot_df = plot_df.dropna(subset=[x, y] + ([hue] if hue is not None else []))
     palette = sns.color_palette("hls", n_colors=plot_df[hue].nunique()) if hue else None
 
-    # ax=None (the default) preserves the original standalone-figure behavior; pass an existing
-    # ax to compose this plot into a larger figure (e.g. side-by-side panels).
-    own_fig = ax is None
-    if own_fig:
-        fig, ax = plt.subplots(figsize=(10, 6))
+                        
+
+    fig, ax = plt.subplots(figsize=(10, 6))
     sns.set_context("notebook", font_scale=1.5, rc={"lines.linewidth": 2.2})
 
 
@@ -295,13 +268,12 @@ def plot_bar_strip(
         if leg:
             leg.remove()
 
-    if own_fig:
-        try:
-            fig.tight_layout()
-        except ValueError:
-            # If a backend/font issue still slips through, show the figure without layout adjustment.
-            pass
-        plt.show()
+    try:
+        fig.tight_layout()
+    except ValueError:
+        # If a backend/font issue still slips through, show the figure without layout adjustment.
+        pass
+    plt.show()
 
 
 def plot_scatter_reg(
@@ -314,8 +286,11 @@ def plot_scatter_reg(
     ylabel=None,
     ax=None,
 ):
-    """Scatter plot of two continuous variables with a linear regression line, annotated with the
-    Pearson r/p (computed on the pooled data, ignoring hue groups). Returns (r, p).
+    """Scatter plot of two continuous variables with a linear regression line.
+
+    Pure plotting -- no statistics are computed here. If you need the Pearson r/p, compute it
+    separately (e.g. scipy.stats.pearsonr on the same x/y columns) and print/annotate it in the
+    calling cell.
 
     ax=None (the default) creates and shows a standalone figure; pass an existing ax to compose
     this into a larger figure (e.g. side-by-side panels), in which case the caller is responsible
@@ -339,8 +314,7 @@ def plot_scatter_reg(
     sns.regplot(data=plot_df, x=x, y=y, scatter=False, ax=ax, color="black", line_kws=dict(alpha=0.7))
     sns.scatterplot(data=plot_df, x=x, y=y, hue=hue, palette=palette, s=80, edgecolor="black", linewidth=0.8, ax=ax)
 
-    r, p = pearsonr(plot_df[x], plot_df[y])
-    ax.set_title(title or f"{pretty_label(y)} vs {pretty_label(x)} (r={r:.2f}, p={p:.3f})")
+    ax.set_title(title or f"{pretty_label(y)} vs {pretty_label(x)}")
     ax.set_xlabel(xlabel or pretty_label(x))
     ax.set_ylabel(ylabel or pretty_label(y))
     if hue is not None:
@@ -352,8 +326,6 @@ def plot_scatter_reg(
         except ValueError:
             pass
         plt.show()
-
-    return r, p
 
 
 ## DEPRECATED ARCHIVE

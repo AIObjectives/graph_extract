@@ -10,22 +10,21 @@ import importlib
 
 
 ROOT_DIR = os.getcwd() + '/../'
-# ROOT_DIR = os.getcwd() + "/"
 sys.path.append(ROOT_DIR)
 
 sys.path.append(ROOT_DIR+'src/')
 print(ROOT_DIR)
 
 import src.annotate_scenario as annotate_scenario
+
 import src.translate_to_vis as translate_to_vis
 
-#example:  python run_annotation.py config_cheung_v1.yml
-# config_file =  'config_cheung_v1.yml'
+#example:  python run_annotation.py config_moral_comp_exp4.yml
+# config_file =  'config_moral_comp_exp4.yml'
 def main(config_file: str):
 
 
     config_path = Path(ROOT_DIR+"/run_annotation/"+config_file)
-    # config_path = Path(ROOT_DIR + config_file)
 
 
     with config_path.open("r", encoding="utf-8") as f:
