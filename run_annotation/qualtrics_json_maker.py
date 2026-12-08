@@ -9,7 +9,11 @@ Examples:
     1. python qualtrics_json_maker.py ../annotated_outputs/moral_comp_exp4/servicedog/ ../scenarios_inputs/moral_comp_exp4/servicedog.json
     2. python qualtrics_json_maker.py ../annotated_outputs/christensen/ ../scenarios_inputs/christensen/christensen_first_person_all_titled.json
 
-Writes qualtrics_<family>_<n>_choice_<c>.json files into a sibling directory named qualtrics_<input_dir basename>.
+For scenario files with deontology_level/utility_level fields (moral_comp_exp4-style),
+writes qualtrics_family_<family>_util_<utility_level>_deon_<deontology_level>_choice_<c>.json.
+Other scenario files (e.g. christensen, which packs many unrelated scenarios per file with
+no deontology_level/utility_level) keep the original qualtrics_<graph filename> naming.
+Either way, output goes into a sibling directory named qualtrics_<input_dir basename>.
 """
 
 import argparse
@@ -34,13 +38,13 @@ def read_graph_nodes(path):
     return nodes
 
 
-def convert_one(graph_path, scenarios_by_id, out_dir):
+def convert_one(graph_path, scenarios_by_id, out_dir, family):
     fname = os.path.basename(graph_path)
     m = FNAME_RE.search(fname)
     if not m:
         raise ValueError("filename doesn't match <...>_<n>_choice_<c>.json")
 
-    sid = m.group("sid")
+    sid, cn = m.group("sid"), m.group("cn")
 
     nodes = read_graph_nodes(graph_path)
     if not nodes or nodes[0]["node"].get("kind") != "action_choice":
@@ -63,7 +67,15 @@ def convert_one(graph_path, scenarios_by_id, out_dir):
         "outcomes": event_labels,
     }
 
-    out_path = os.path.join(out_dir, "qualtrics_" + fname)
+    if "deontology_level" in entry and "utility_level" in entry:
+        out_name = (
+            f"qualtrics_{family}_{sid}_util_{entry['utility_level']}"
+            f"_deon_{entry['deontology_level']}_choice_{cn}.json"
+        )
+    else:
+        out_name = "qualtrics_" + fname
+
+    out_path = os.path.join(out_dir, out_name)
     with open(out_path, "w") as f:
         f.write(json.dumps([qualtrics_obj]))
 
@@ -81,6 +93,8 @@ def main():
     out_dir = os.path.join(parent_dir, "qualtrics_" + os.path.basename(input_dir))
     os.makedirs(out_dir, exist_ok=True)
 
+    family = os.path.splitext(os.path.basename(args.scenarios_inputs_file))[0]
+
     with open(args.scenarios_inputs_file) as f:
         scenarios_by_id = {str(e["id"]): e for e in json.load(f)}
 
@@ -95,7 +109,7 @@ def main():
     written, skipped = 0, 0
     for gf in graph_files:
         try:
-            out_path = convert_one(gf, scenarios_by_id, out_dir)
+            out_path = convert_one(gf, scenarios_by_id, out_dir, family)
             print(f"wrote {out_path}")
             written += 1
         except Exception as e:
