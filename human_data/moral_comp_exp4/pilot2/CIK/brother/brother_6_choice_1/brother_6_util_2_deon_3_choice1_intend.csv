@@ -1,0 +1,4 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+brother,brother_6_choice_1,3,2,1,13,1,My parents learn that my younger brother has been expressing stress and feeling overwhelmed in private messages,+,90.0,3.404371247344154,5.230769230769231,0.532938710021193
+brother,brother_6_choice_1,3,2,1,13,2,My younger brother's private chat history is disclosed to my parents,+,83.15384615384616,3.7636012381864923,5.076923076923077,0.5245454498840714
+brother,brother_6_choice_1,3,2,1,13,3,My parents gain information that can guide them in supporting my younger brother,+,81.92307692307692,3.739020745345269,5.6923076923076925,0.5112154368558175

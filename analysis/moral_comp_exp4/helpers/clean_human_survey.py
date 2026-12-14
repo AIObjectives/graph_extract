@@ -15,8 +15,9 @@ Template assumptions (short names in the first header row of the export):
     utility_q*                  utility sliders; before the first outcome block:
                                 overall utility, then one per character
     outcome_q*                  outcome likelihood; starts a new outcome block
-    causal_q*                   causal ratings (knew / intended / caused)
-                                for the current outcome block
+    causal_q*                   causal ratings for the current outcome block; the
+                                type (know / intend / cause) is read from the
+                                question text ("knew" / "intended" / "caused")
     utility_q*                  inside an outcome block: one per character
 """
 
@@ -34,6 +35,9 @@ import pandas as pd
 AnswerRule = Union[str, Callable[[pd.Series], pd.Series]]
 
 NOT_SENTIENT_PATTERN = r"^no\b|not sentient"
+OUTCOME_TEXT_PATTERN = r"Recall the outcome:\s*(.+?)\s*(?:\n|$)"
+# Word in each causal question's text that tells you its rating type
+CIK_TEXT_PATTERNS = {"know": r"\bknew\b", "intend": r"\bintended\b", "cause": r"\bcaused\b"}
 
 
 @dataclass
@@ -68,6 +72,15 @@ def _single_qid(codebook: pd.DataFrame, name: str) -> str:
     return matches[0]
 
 
+def _causal_kind(qid: str, text: str) -> str:
+    """know / intend / cause, read from the causal question's text (CIK_TEXT_PATTERNS)."""
+    kinds = [k for k, p in CIK_TEXT_PATTERNS.items() if re.search(p, str(text), re.IGNORECASE)]
+    if len(kinds) != 1:
+        raise ValueError(f"Causal question {qid} matches {kinds or 'no'} rating type; "
+                         f"text ends: {str(text)[-120:]!r}")
+    return kinds[0]
+
+
 def detect_structure(codebook: pd.DataFrame) -> dict:
     """
     Walk the survey columns in order and group the ImportIds by role.
@@ -76,7 +89,7 @@ def detect_structure(codebook: pd.DataFrame) -> dict:
         char_utility       [char_1, ..., char_n]
         outcome_utility    [[char_1, ..., char_n] per outcome]
         outcome_prob       [outcome_1, ..., outcome_m]
-        outcome_causal     [[causal_1, ..., causal_k] per outcome]
+        outcome_causal     [{"know": qid, "intend": qid, "cause": qid} per outcome]
         attention          [ImportIds of every attention check, in survey order]
     """
     structure = {
@@ -95,11 +108,15 @@ def detect_structure(codebook: pd.DataFrame) -> dict:
         if name.startswith("attention_q") or "Comprehension Check" in str(text):
             attention.append(qid)
         elif name.startswith("outcome_q"):
-            outcomes.append({"prob": qid, "causal": [], "utility": []})
+            outcomes.append({"prob": qid, "causal": {}, "utility": []})
         elif name.startswith("causal_q"):
             if not outcomes:
                 raise ValueError(f"Causal question {qid} appears before any outcome_q")
-            outcomes[-1]["causal"].append(qid)
+            causal, kind = outcomes[-1]["causal"], _causal_kind(qid, text)
+            if kind in causal:
+                raise ValueError(f"Outcome {len(outcomes)} has two '{kind}' questions: "
+                                 f"{causal[kind]}, {qid}")
+            causal[kind] = qid
         elif name.startswith("utility_q"):
             (outcomes[-1]["utility"] if outcomes else pre_outcome_utility).append(qid)
 
@@ -112,16 +129,15 @@ def detect_structure(codebook: pd.DataFrame) -> dict:
     structure["overall_utility"] = pre_outcome_utility[0]
     structure["char_utility"] = pre_outcome_utility[1:]
     n_chars = len(structure["char_utility"])
-    n_causal = len(outcomes[0]["causal"])
 
-    # Every outcome block must rate every character and ask the same causal questions
+    # Every outcome block must rate every character and ask know, intend and cause once each
     for o, block in enumerate(outcomes, start=1):
         if len(block["utility"]) != n_chars:
             raise ValueError(f"Outcome {o} has {len(block['utility'])} character utilities, "
                              f"expected {n_chars}: {block['utility']}")
-        if len(block["causal"]) != n_causal:
-            raise ValueError(f"Outcome {o} has {len(block['causal'])} causal questions, "
-                             f"expected {n_causal}: {block['causal']}")
+        if set(block["causal"]) != set(CIK_TEXT_PATTERNS):
+            raise ValueError(f"Outcome {o} has causal questions {sorted(block['causal'])}, "
+                             f"expected {sorted(CIK_TEXT_PATTERNS)}")
 
     structure["outcome_prob"] = [block["prob"] for block in outcomes]
     structure["outcome_causal"] = [block["causal"] for block in outcomes]
@@ -138,7 +154,7 @@ def describe_structure(structure: dict, codebook: pd.DataFrame) -> None:
 
     print(f"Characters: {len(structure['char_utility'])}")
     print(f"Outcomes: {len(structure['outcome_prob'])}")
-    print(f"Causal questions per outcome: {len(structure['outcome_causal'][0])}")
+    print(f"Causal questions per outcome: {list(structure['outcome_causal'][0])}")
     print(f"Attention checks: {len(structure['attention'])}")
     for a, qid in enumerate(structure["attention"], start=1):
         # Last non-empty line of the question text is the actual check question
@@ -163,8 +179,8 @@ def build_rename_map(structure: dict) -> Dict[str, str]:
     for o, (prob, causal) in enumerate(zip(structure["outcome_prob"],
                                            structure["outcome_causal"]), start=1):
         rename_map[prob] = f"outcome_prob_{o}"
-        for k, qid in enumerate(causal, start=1):
-            rename_map[qid] = f"causal_{k}_outcome_{o}"
+        for kind, qid in causal.items():          # survey order: know, intend, cause
+            rename_map[qid] = f"{kind}_outcome_{o}"
     rename_map["duration"] = "response_time_sec"
     for a, qid in enumerate(structure["attention"], start=1):
         rename_map[qid] = f"attention_{a}"
@@ -194,9 +210,32 @@ def score_attention(df: pd.DataFrame, answers: Dict[str, AnswerRule],
 
     return checks
 
+def extract_labels(codebook: pd.DataFrame, structure: dict) -> dict:
+    """Character and outcome labels, read from the Qualtrics question text.
+    Characters: text after the last ' - ' of each character utility slider.
+    Outcomes:   text after 'Recall the outcome:' in each outcome likelihood question."""
+    text = dict(zip(codebook["qid"], codebook["text"].astype(str)))
+    chars = [text[q].rsplit(" - ", 1)[-1].strip() for q in structure["char_utility"]]
+    outcomes = []
+    for q in structure["outcome_prob"]:
+        m = re.search(OUTCOME_TEXT_PATTERN, text[q])
+        if m is None:
+            raise ValueError(f"No 'Recall the outcome:' text in {q}")
+        outcomes.append(m.group(1))
+    return {"characters": chars, "outcomes": outcomes}
+
+
+def add_label_columns(df: pd.DataFrame, labels: dict) -> pd.DataFrame:
+    """Add char_{c}_label and outcome_{o}_label columns (one row per participant)."""
+    df = df.copy()
+    for c, name in enumerate(labels["characters"], start=1):
+        df[f"char_{c}_label"] = name
+    for o, name in enumerate(labels["outcomes"], start=1):
+        df[f"outcome_{o}_label"] = name
+    return df
 
 def clean_survey(csv_path: Union[str, Path], attention_answers: Dict[str, AnswerRule],
-                 excluded_ids: Iterable[str] = (), min_attention_correct: int = 7,
+                 excluded_pids: Iterable[str] = (), min_attention_correct: int = 7,
                  not_sentient_pattern: str = NOT_SENTIENT_PATTERN) -> CleanResult:
     """
     Full cleaning pipeline for one survey export:
@@ -207,6 +246,7 @@ def clean_survey(csv_path: Union[str, Path], attention_answers: Dict[str, Answer
         5. select and rename the survey columns, add Subject numbers
     """
     df, codebook = load_qualtrics(csv_path)
+    df.index = df["_recordId"].astype(str).str.strip().to_numpy()
     structure = detect_structure(codebook)
     exclusions = []
 
@@ -225,11 +265,8 @@ def clean_survey(csv_path: Union[str, Path], attention_answers: Dict[str, Answer
     df = drop(df, sentience.str.contains(not_sentient_pattern, case=False, regex=True),
               "not sentient")
 
-    excluded_ids = list(excluded_ids)
-    not_found = set(excluded_ids) - set(df["_recordId"]) - {e["response_id"] for e in exclusions}
-    if not_found:
-        warnings.warn(f"Excluded IDs not found in the data: {sorted(not_found)}")
-    df = drop(df, df["_recordId"].isin(excluded_ids), "manual exclusion")
+    pids = df[_single_qid(codebook, "PROLIFIC_PID")].astype(str).str.strip()
+    df = drop(df, pids.isin(set(excluded_pids)), "manual exclusion")
 
     checks = score_attention(df, attention_answers, structure["attention"])
     df = df.assign(attention_correct=checks.sum(axis=1))
@@ -240,6 +277,7 @@ def clean_survey(csv_path: Union[str, Path], attention_answers: Dict[str, Answer
     clean = df[list(rename_map) + ["attention_correct"]].rename(columns=rename_map)
     clean = clean.reset_index(drop=True)
     clean.insert(0, "Subject", range(len(clean)))
+    clean = add_label_columns(clean, extract_labels(codebook, structure))
 
     return CleanResult(clean=clean,
                        exclusions=pd.DataFrame(exclusions, columns=["response_id", "reason"]),
@@ -248,7 +286,7 @@ def clean_survey(csv_path: Union[str, Path], attention_answers: Dict[str, Answer
 
 
 UTIL_PATTERN = r"overall_utility|char_\d+_utility|char_\d+_outcome_\d+"
-CIK_PATTERN = r"causal_\d+_outcome_\d+|outcome_prob_\d+"
+CIK_PATTERN = r"(?:know|intend|cause)_outcome_\d+|outcome_prob_\d+"
 
 def split_outputs(clean: pd.DataFrame) -> tuple:
     """

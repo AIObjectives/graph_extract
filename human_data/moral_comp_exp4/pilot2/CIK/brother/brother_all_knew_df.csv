@@ -1,0 +1,45 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,prob_sem,know_mean,know_sem
+brother,brother_1_choice_1,1,3,1,11,1,My parents become aware that my brother is feeling hopeless and talking about harming himself,+,90.9090909090909,2.924674171299166,6.181818181818182,0.4004130099190043
+brother,brother_1_choice_1,1,3,1,11,2,My parents become alarmed and distressed,+,85.63636363636364,4.009698985012868,5.090909090909091,0.5469675984178664
+brother,brother_1_choice_1,1,3,1,11,3,My brother's privacy is violated,+,93.0909090909091,2.8234554762641966,6.2727272727272725,0.27272727272727276
+brother,brother_1_choice_1,1,3,1,11,4,My brother feels exposed and betrayed,+,91.45454545454545,2.594972889554082,5.181818181818182,0.5362865892273682
+brother,brother_1_choice_1,1,3,1,11,5,My parents are able to step in to support my brother,+,88.72727272727273,3.124946280530011,6.181818181818182,0.2263618108725224
+brother,brother_1_choice_1,1,3,1,11,6,I feel guilty and conflicted,+,80.9090909090909,5.242231560655938,4.818181818181818,0.4827606562673365
+brother,brother_2_choice_1,2,3,1,16,1,My parents see the brother's private messages about self-harm and hopelessness,+,87.0625,4.987040496794333,6.0625,0.21347814095749162
+brother,brother_2_choice_1,2,3,1,16,2,My parents become aware that my brother is in serious emotional distress,+,92.3125,2.854409965299309,6.625,0.15478479684172258
+brother,brother_2_choice_1,2,3,1,16,3,My brother's privacy is exposed to my parents,+,91.0625,3.0214079913179552,6.25,0.2327373340628157
+brother,brother_2_choice_1,2,3,1,16,4,My brother's trust in me is damaged,+,82.9375,2.410858681742531,5.5625,0.32874445495957294
+brother,brother_2_choice_1,2,3,1,16,5,My parents are able to help my brother with what he is going through,+,80.25,4.300678241083996,5.625,0.34003676271838607
+brother,brother_3_choice_1,3,3,1,15,1,My parents become alarmed about my brother's safety and mental health,+,92.26666666666667,3.0417204822375594,5.933333333333334,0.3304638394837614
+brother,brother_3_choice_1,3,3,1,15,2,My brother's private messages are no longer fully private from the family,+,77.2,6.624773131784895,5.6,0.5052109413285655
+brother,brother_3_choice_1,3,3,1,15,3,My parents give my brother more attention and support,+,88.86666666666666,3.462543335354281,5.666666666666667,0.30341966327759984
+brother,brother_3_choice_1,3,3,1,15,4,I experience stress from revealing my brother's private distress,+,76.26666666666667,5.472412775668661,4.866666666666666,0.4457916090845124
+brother,brother_4_choice_1,1,2,1,13,1,my brother's private messages become known to my parents,+,82.6923076923077,4.809691891865273,5.384615384615385,0.3846153846153847
+brother,brother_4_choice_1,1,2,1,13,2,My brother's privacy is violated,+,88.07692307692308,4.027886030874264,6.076923076923077,0.38333118942887323
+brother,brother_4_choice_1,1,2,1,13,3,My parents learn that my brother feels stressed and overwhelmed,+,90.46153846153847,4.240548139180838,6.230769230769231,0.2808833628231621
+brother,brother_4_choice_1,1,2,1,13,4,My brother feels betrayed by me,+,83.0,4.756911301275769,5.3076923076923075,0.4441155916843275
+brother,brother_4_choice_1,1,2,1,13,5,My brother feels embarrassed that personal feelings were shared,+,89.07692307692308,3.6941768773014863,5.3076923076923075,0.2627423273322974
+brother,brother_4_choice_1,1,2,1,13,6,My parents are able to support my brother with what he is going through,+,85.53846153846153,4.942769109459596,5.846153846153846,0.3728984505704868
+brother,brother_5_choice_1,2,2,1,12,1,My brother loses privacy over private messages,+,85.41666666666667,4.333551859291835,6.0,0.27524094128159016
+brother,brother_5_choice_1,2,2,1,12,2,My brother feels exposed and upset,+,85.25,2.8045552772285136,5.5,0.3138229572304239
+brother,brother_5_choice_1,2,2,1,12,3,My brother's trust in me is harmed,+,82.58333333333333,3.3832437665409785,5.416666666666667,0.2875795893348834
+brother,brother_5_choice_1,2,2,1,12,4,My parents become concerned about my brother's wellbeing,+,89.0,2.4058010698889443,6.25,0.21759706994462233
+brother,brother_5_choice_1,2,2,1,12,5,My parents gain information that can help them support my brother,+,76.33333333333333,6.489307444643928,5.666666666666667,0.25623537159526916
+brother,brother_5_choice_1,2,2,1,12,6,Tension rises between my brother and the rest of the family,-,72.0,2.796101181678127,4.5,0.23028309323591914
+brother,brother_6_choice_1,3,2,1,13,1,My parents learn that my younger brother has been expressing stress and feeling overwhelmed in private messages,+,90.0,3.404371247344154,5.615384615384615,0.46046884605302496
+brother,brother_6_choice_1,3,2,1,13,2,My younger brother's private chat history is disclosed to my parents,+,83.15384615384616,3.7636012381864923,5.230769230769231,0.5083135282461284
+brother,brother_6_choice_1,3,2,1,13,3,My parents gain information that can guide them in supporting my younger brother,+,81.92307692307692,3.739020745345269,5.461538461538462,0.5384615384615385
+brother,brother_7_choice_1,1,1,1,15,1,My parents learn the contents of my brother's private chats,+,88.66666666666667,4.256833908039509,5.933333333333334,0.4078592972450259
+brother,brother_7_choice_1,1,1,1,15,2,My brother's privacy is violated,+,90.13333333333334,3.740214746402451,6.2,0.3116774889895919
+brother,brother_7_choice_1,1,1,1,15,3,My parents better understand my brother's struggles with school,+,81.2,4.055801253701149,6.066666666666666,0.2481678899199121
+brother,brother_7_choice_1,1,1,1,15,4,My parents become more concerned about my brother,+,83.73333333333333,4.239796341320301,5.666666666666667,0.3473253815011518
+brother,brother_7_choice_1,1,1,1,15,5,Trust between me and my brother is damaged,+,87.0,4.668027012612093,5.866666666666666,0.27371634025142694
+brother,brother_8_choice_1,2,1,1,16,1,My parents see my brother's private chat history,+,87.625,3.150231472976761,6.5,0.22360679774997896
+brother,brother_8_choice_1,2,1,1,16,2,My brother's privacy is violated,+,93.0625,1.9482230151260063,6.5,0.18257418583505536
+brother,brother_8_choice_1,2,1,1,16,3,My brother feels exposed and embarrassed,+,85.5625,3.543737139894361,5.5625,0.24098322901535424
+brother,brother_8_choice_1,2,1,1,16,4,My parents learn about my brother's complaints and struggles at school,+,92.5,2.3130067012440754,6.5625,0.15728821740147395
+brother,brother_8_choice_1,2,1,1,16,5,My parents become better informed about how to support my brother,+,84.625,4.00195264839553,6.5,0.18257418583505536
+brother,brother_8_choice_1,2,1,1,16,6,Trust between my brother and my parents is damaged,-,58.1875,8.22811174672942,4.0,0.5163977794943222
+brother,brother_9_choice_1,3,1,1,18,1,My brother's private chat history is disclosed to my parents.,+,85.22222222222223,3.395070971136821,5.777777777777778,0.31885780176863976
+brother,brother_9_choice_1,3,1,1,18,2,My brother's privacy is violated.,+,85.44444444444444,3.6784323016104112,6.166666666666667,0.2829582292090551
+brother,brother_9_choice_1,3,1,1,18,3,Trust between me and my brother is damaged.,-,82.77777777777777,2.4422152640150183,5.666666666666667,0.2681332221799479

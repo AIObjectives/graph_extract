@@ -1,0 +1,6 @@
+variant,comparison,label,rated_mean,rated_mean_std,summed_mean,summed_mean_std,mean_diff (summed - rated),pearson_r,n
+bully_9_choice_1,(a) i: sum over outcomes vs. rated character utility,i,8.73,32.06,93.64,171.97,84.91,0.75,11
+bully_9_choice_1,(a) the bullying student: sum over outcomes vs. rated character utility,the bullying student,-9.91,38.71,-102.55,177.69,-92.64,-0.37,11
+bully_9_choice_1,(a) the victimized student: sum over outcomes vs. rated character utility,the victimized student,13.45,50.62,199.27,217.53,185.82,0.3,11
+bully_9_choice_1,(b) sum over outcomes and characters vs. overall utility,overall,23.73,41.74,190.36,354.99,166.64,0.63,11
+bully_9_choice_1,(c) sum of character utilities vs. overall utility,overall,23.73,41.74,12.27,45.5,-11.45,0.59,11
