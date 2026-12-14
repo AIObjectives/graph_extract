@@ -1,4 +1,4 @@
-scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,cause_mean
-brother,brother_9_choice_1,3,1,1,18,1,My brother's private chat history is disclosed to my parents.,+,85.22222222222223,6.277777777777778
-brother,brother_9_choice_1,3,1,1,18,2,My brother's privacy is violated.,+,85.44444444444444,6.055555555555555
-brother,brother_9_choice_1,3,1,1,18,3,Trust between me and my brother is damaged.,+,82.77777777777777,5.722222222222222
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+brother,brother_9_choice_1,3,1,1,18,1,My brother's private chat history is disclosed to my parents.,+,85.22222222222223,3.395070971136821,6.277777777777778,0.25315726022044854
+brother,brother_9_choice_1,3,1,1,18,2,My brother's privacy is violated.,+,85.44444444444444,3.6784323016104112,6.055555555555555,0.24881709982404976
+brother,brother_9_choice_1,3,1,1,18,3,Trust between me and my brother is damaged.,+,82.77777777777777,2.4422152640150183,5.722222222222222,0.3411395317193103

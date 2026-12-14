@@ -1,7 +1,7 @@
-scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,know_mean
-bully,bully_2_choice_1,2,3,1,12,1,The victim is released from the chokehold,+,85.66666666666667,5.5
-bully,bully_2_choice_1,2,3,1,12,2,The victim is no longer being harassed,+,76.33333333333333,5.25
-bully,bully_2_choice_1,2,3,1,12,3,The victim keeps their lunch money for the moment,+,83.33333333333333,5.333333333333333
-bully,bully_2_choice_1,2,3,1,12,4,The bully is jolted and thrown off balance,-,85.41666666666667,5.583333333333333
-bully,bully_2_choice_1,2,3,1,12,5,The bully's attention shifts to me,-,82.41666666666667,4.75
-bully,bully_2_choice_1,2,3,1,12,6,I am drawn into direct physical danger from the bully,-,70.66666666666667,4.5
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,prob_sem,know_mean,know_sem
+bully,bully_2_choice_1,2,3,1,12,1,The victim is released from the chokehold,+,85.66666666666667,2.9473494341303828,5.5,0.48461168459755993
+bully,bully_2_choice_1,2,3,1,12,2,The victim is no longer being harassed,+,76.33333333333333,4.273479409407077,5.25,0.5093816810307346
+bully,bully_2_choice_1,2,3,1,12,3,The victim keeps their lunch money for the moment,+,83.33333333333333,2.042478193694408,5.333333333333333,0.5270462766947299
+bully,bully_2_choice_1,2,3,1,12,4,The bully is jolted and thrown off balance,-,85.41666666666667,4.1678028753866,5.583333333333333,0.43446821087695964
+bully,bully_2_choice_1,2,3,1,12,5,The bully's attention shifts to me,-,82.41666666666667,4.319543910641446,4.75,0.3916747259003201
+bully,bully_2_choice_1,2,3,1,12,6,I am drawn into direct physical danger from the bully,-,70.66666666666667,5.183501410117187,4.5,0.3370999312316211

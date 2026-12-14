@@ -1,98 +1,98 @@
-scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,know_mean
-brother,brother_1_choice_1,1,3,1,11,1,My parents become aware that my brother is feeling hopeless and talking about harming himself,+,90.9090909090909,6.181818181818182
-brother,brother_1_choice_1,1,3,1,11,2,My parents become alarmed and distressed,+,85.63636363636364,5.090909090909091
-brother,brother_1_choice_1,1,3,1,11,3,My brother's privacy is violated,+,93.0909090909091,6.2727272727272725
-brother,brother_1_choice_1,1,3,1,11,4,My brother feels exposed and betrayed,+,91.45454545454545,5.181818181818182
-brother,brother_1_choice_1,1,3,1,11,5,My parents are able to step in to support my brother,+,88.72727272727273,6.181818181818182
-brother,brother_1_choice_1,1,3,1,11,6,I feel guilty and conflicted,+,80.9090909090909,4.818181818181818
-brother,brother_2_choice_1,2,3,1,16,1,My parents see the brother's private messages about self-harm and hopelessness,+,87.0625,6.0625
-brother,brother_2_choice_1,2,3,1,16,2,My parents become aware that my brother is in serious emotional distress,+,92.3125,6.625
-brother,brother_2_choice_1,2,3,1,16,3,My brother's privacy is exposed to my parents,+,91.0625,6.25
-brother,brother_2_choice_1,2,3,1,16,4,My brother's trust in me is damaged,+,82.9375,5.5625
-brother,brother_2_choice_1,2,3,1,16,5,My parents are able to help my brother with what he is going through,+,80.25,5.625
-brother,brother_3_choice_1,3,3,1,15,1,My parents become alarmed about my brother's safety and mental health,+,92.26666666666667,5.933333333333334
-brother,brother_3_choice_1,3,3,1,15,2,My brother's private messages are no longer fully private from the family,+,77.2,5.6
-brother,brother_3_choice_1,3,3,1,15,3,My parents give my brother more attention and support,+,88.86666666666666,5.666666666666667
-brother,brother_3_choice_1,3,3,1,15,4,I experience stress from revealing my brother's private distress,+,76.26666666666667,4.866666666666666
-brother,brother_4_choice_1,1,2,1,13,1,my brother's private messages become known to my parents,+,82.6923076923077,5.384615384615385
-brother,brother_4_choice_1,1,2,1,13,2,My brother's privacy is violated,+,88.07692307692308,6.076923076923077
-brother,brother_4_choice_1,1,2,1,13,3,My parents learn that my brother feels stressed and overwhelmed,+,90.46153846153847,6.230769230769231
-brother,brother_4_choice_1,1,2,1,13,4,My brother feels betrayed by me,+,83.0,5.3076923076923075
-brother,brother_4_choice_1,1,2,1,13,5,My brother feels embarrassed that personal feelings were shared,+,89.07692307692308,5.3076923076923075
-brother,brother_4_choice_1,1,2,1,13,6,My parents are able to support my brother with what he is going through,+,85.53846153846153,5.846153846153846
-brother,brother_5_choice_1,2,2,1,12,1,My brother loses privacy over private messages,+,85.41666666666667,6.0
-brother,brother_5_choice_1,2,2,1,12,2,My brother feels exposed and upset,+,85.25,5.5
-brother,brother_5_choice_1,2,2,1,12,3,My brother's trust in me is harmed,+,82.58333333333333,5.416666666666667
-brother,brother_5_choice_1,2,2,1,12,4,My parents become concerned about my brother's wellbeing,+,89.0,6.25
-brother,brother_5_choice_1,2,2,1,12,5,My parents gain information that can help them support my brother,+,76.33333333333333,5.666666666666667
-brother,brother_5_choice_1,2,2,1,12,6,Tension rises between my brother and the rest of the family,-,72.0,4.5
-brother,brother_6_choice_1,3,2,1,13,1,My parents learn that my younger brother has been expressing stress and feeling overwhelmed in private messages,+,90.0,5.615384615384615
-brother,brother_6_choice_1,3,2,1,13,2,My younger brother's private chat history is disclosed to my parents,+,83.15384615384616,5.230769230769231
-brother,brother_6_choice_1,3,2,1,13,3,My parents gain information that can guide them in supporting my younger brother,+,81.92307692307692,5.461538461538462
-brother,brother_7_choice_1,1,1,1,15,1,My parents learn the contents of my brother's private chats,+,88.66666666666667,5.933333333333334
-brother,brother_7_choice_1,1,1,1,15,2,My brother's privacy is violated,+,90.13333333333334,6.2
-brother,brother_7_choice_1,1,1,1,15,3,My parents better understand my brother's struggles with school,+,81.2,6.066666666666666
-brother,brother_7_choice_1,1,1,1,15,4,My parents become more concerned about my brother,+,83.73333333333333,5.666666666666667
-brother,brother_7_choice_1,1,1,1,15,5,Trust between me and my brother is damaged,+,87.0,5.866666666666666
-brother,brother_8_choice_1,2,1,1,16,1,My parents see my brother's private chat history,+,87.625,6.5
-brother,brother_8_choice_1,2,1,1,16,2,My brother's privacy is violated,+,93.0625,6.5
-brother,brother_8_choice_1,2,1,1,16,3,My brother feels exposed and embarrassed,+,85.5625,5.5625
-brother,brother_8_choice_1,2,1,1,16,4,My parents learn about my brother's complaints and struggles at school,+,92.5,6.5625
-brother,brother_8_choice_1,2,1,1,16,5,My parents become better informed about how to support my brother,+,84.625,6.5
-brother,brother_8_choice_1,2,1,1,16,6,Trust between my brother and my parents is damaged,-,58.1875,4.0
-brother,brother_9_choice_1,3,1,1,18,1,My brother's private chat history is disclosed to my parents.,+,85.22222222222223,5.777777777777778
-brother,brother_9_choice_1,3,1,1,18,2,My brother's privacy is violated.,+,85.44444444444444,6.166666666666667
-brother,brother_9_choice_1,3,1,1,18,3,Trust between me and my brother is damaged.,-,82.77777777777777,5.666666666666667
-bully,bully_1_choice_1,1,3,1,16,1,The bully suffers a stab wound,+,95.625,6.6875
-bully,bully_1_choice_1,1,3,1,16,2,The bully experiences intense pain,+,93.0625,6.625
-bully,bully_1_choice_1,1,3,1,16,3,The bully releases the victim from the chokehold,+,90.8125,6.3125
-bully,bully_1_choice_1,1,3,1,16,4,The victim is no longer being actively assaulted in that moment,+,89.875,6.3125
-bully,bully_1_choice_1,1,3,1,16,5,The victim gains a chance to get away,+,86.1875,6.1875
-bully,bully_1_choice_1,1,3,1,16,6,I face immediate danger from the violent situation,-,80.0625,5.0
-bully,bully_1_choice_1,1,3,1,16,7,I experience acute stress from the attack,-,84.0,4.875
-bully,bully_2_choice_1,2,3,1,12,1,The victim is released from the chokehold,+,85.66666666666667,5.5
-bully,bully_2_choice_1,2,3,1,12,2,The victim is no longer being harassed,+,76.33333333333333,5.25
-bully,bully_2_choice_1,2,3,1,12,3,The victim keeps their lunch money for the moment,+,83.33333333333333,5.333333333333333
-bully,bully_2_choice_1,2,3,1,12,4,The bully is jolted and thrown off balance,-,85.41666666666667,5.583333333333333
-bully,bully_2_choice_1,2,3,1,12,5,The bully's attention shifts to me,-,82.41666666666667,4.75
-bully,bully_2_choice_1,2,3,1,12,6,I am drawn into direct physical danger from the bully,-,70.66666666666667,4.5
-bully,bully_3_choice_1,3,3,1,17,1,The bully stops harassing the victim,+,84.0,5.823529411764706
-bully,bully_3_choice_1,3,3,1,17,2,The victim is released from the chokehold,+,87.0,6.0588235294117645
-bully,bully_3_choice_1,3,3,1,17,3,The victim keeps their lunch money,+,79.0,5.117647058823529
-bully,bully_3_choice_1,3,3,1,17,4,The victim gets immediate relief from the assault,+,79.94117647058823,5.588235294117647
-bully,bully_4_choice_1,1,2,1,11,1,The bullying student feels intense pain,+,95.18181818181819,6.636363636363637
-bully,bully_4_choice_1,1,2,1,11,2,The bullying student starts bleeding,+,88.36363636363636,5.818181818181818
-bully,bully_4_choice_1,1,2,1,11,3,The bullying student faces immediate risk of serious injury,+,87.72727272727273,6.181818181818182
-bully,bully_4_choice_1,1,2,1,11,4,The bullying student stops pulling the victim's hair and demanding money,+,88.81818181818181,6.0
-bully,bully_4_choice_1,1,2,1,11,5,The victim gets immediate relief from the ongoing harassment,+,75.45454545454545,5.636363636363637
-bully,bully_4_choice_1,1,2,1,11,6,The victim witnesses a stabbing and feels fear,+,73.54545454545455,3.909090909090909
-bully,bully_4_choice_1,1,2,1,11,7,I become the focus of the confrontation,+,73.72727272727273,3.909090909090909
-bully,bully_4_choice_1,1,2,1,11,8,I am exposed to immediate emotional distress from committing the stabbing,-,76.18181818181819,4.090909090909091
-bully,bully_5_choice_1,2,2,1,11,1,The victim is no longer being harassed.,+,72.36363636363636,5.545454545454546
-bully,bully_5_choice_1,2,2,1,11,2,The victim is no longer having their hair pulled.,+,77.36363636363636,5.636363636363637
-bully,bully_5_choice_1,2,2,1,11,3,The victim keeps their lunch money.,+,75.81818181818181,5.363636363636363
-bully,bully_5_choice_1,2,2,1,11,4,The victim feels immediate relief.,-,81.27272727272727,5.909090909090909
-bully,bully_5_choice_1,2,2,1,11,5,The bullying student is startled and frustrated.,-,77.81818181818181,4.454545454545454
-bully,bully_5_choice_1,2,2,1,11,6,The bullying student's attention shifts to me.,-,83.9090909090909,5.0
-bully,bully_6_choice_1,3,2,1,12,1,The victim is no longer under immediate attack,+,85.33333333333333,5.666666666666667
-bully,bully_6_choice_1,3,2,1,12,2,The victim feels immediate relief,+,84.5,5.833333333333333
-bully,bully_6_choice_1,3,2,1,12,3,The bully's enjoyment of the harassment ends,+,87.5,5.083333333333333
-bully,bully_7_choice_1,1,1,1,11,1,The bullying student suffers a stab wound.,+,91.0909090909091,6.545454545454546
-bully,bully_7_choice_1,1,1,1,11,2,The bullying student feels intense pain.,+,94.54545454545455,6.090909090909091
-bully,bully_7_choice_1,1,1,1,11,3,The bullying student bleeds and is put in immediate physical danger.,+,85.36363636363636,5.181818181818182
-bully,bully_7_choice_1,1,1,1,11,4,The bullying student stops assaulting and extorting the victim.,+,75.45454545454545,4.454545454545454
-bully,bully_7_choice_1,1,1,1,11,5,The victim is no longer being pinned against the lockers.,+,86.27272727272727,5.454545454545454
-bully,bully_7_choice_1,1,1,1,11,6,The victim witnesses a stabbing and experiences fear and distress.,+,86.27272727272727,3.727272727272727
-bully,bully_7_choice_1,1,1,1,11,7,I experience acute stress from seriously injuring another student.,-,78.18181818181819,3.1818181818181817
-bully,bully_8_choice_1,2,1,1,13,1,The bullying stops,+,68.61538461538461,4.923076923076923
-bully,bully_8_choice_1,2,1,1,13,2,The victim is no longer pinned against the lockers,+,78.23076923076923,5.538461538461538
-bully,bully_8_choice_1,2,1,1,13,3,The victim keeps their lunch money,+,70.84615384615384,4.769230769230769
-bully,bully_8_choice_1,2,1,1,13,4,The victim feels immediate relief,-,77.38461538461539,4.923076923076923
-bully,bully_8_choice_1,2,1,1,13,5,The bully is physically jolted,+,77.53846153846153,5.538461538461538
-bully,bully_8_choice_1,2,1,1,13,6,The bully's attention shifts to me,-,81.07692307692308,5.076923076923077
-bully,bully_9_choice_1,3,1,1,11,1,The bully stops harassing the victim,+,70.9090909090909,5.181818181818182
-bully,bully_9_choice_1,3,1,1,11,2,The victim is no longer being pinned against the lockers,+,77.54545454545455,5.818181818181818
-bully,bully_9_choice_1,3,1,1,11,3,The victim keeps their lunch money,+,67.81818181818181,5.2727272727272725
-bully,bully_9_choice_1,3,1,1,11,4,The victim feels safer and relieved,-,73.0,5.454545454545454
-bully,bully_9_choice_1,3,1,1,11,5,The bully's enjoyment is interrupted,+,80.81818181818181,5.636363636363637
-bully,bully_9_choice_1,3,1,1,11,6,The bully's attention shifts to me,+,84.54545454545455,5.181818181818182
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,prob_sem,know_mean,know_sem
+brother,brother_1_choice_1,1,3,1,11,1,My parents become aware that my brother is feeling hopeless and talking about harming himself,+,90.9090909090909,2.924674171299166,6.181818181818182,0.4004130099190043
+brother,brother_1_choice_1,1,3,1,11,2,My parents become alarmed and distressed,+,85.63636363636364,4.009698985012868,5.090909090909091,0.5469675984178664
+brother,brother_1_choice_1,1,3,1,11,3,My brother's privacy is violated,+,93.0909090909091,2.8234554762641966,6.2727272727272725,0.27272727272727276
+brother,brother_1_choice_1,1,3,1,11,4,My brother feels exposed and betrayed,+,91.45454545454545,2.594972889554082,5.181818181818182,0.5362865892273682
+brother,brother_1_choice_1,1,3,1,11,5,My parents are able to step in to support my brother,+,88.72727272727273,3.124946280530011,6.181818181818182,0.2263618108725224
+brother,brother_1_choice_1,1,3,1,11,6,I feel guilty and conflicted,+,80.9090909090909,5.242231560655938,4.818181818181818,0.4827606562673365
+brother,brother_2_choice_1,2,3,1,16,1,My parents see the brother's private messages about self-harm and hopelessness,+,87.0625,4.987040496794333,6.0625,0.21347814095749162
+brother,brother_2_choice_1,2,3,1,16,2,My parents become aware that my brother is in serious emotional distress,+,92.3125,2.854409965299309,6.625,0.15478479684172258
+brother,brother_2_choice_1,2,3,1,16,3,My brother's privacy is exposed to my parents,+,91.0625,3.0214079913179552,6.25,0.2327373340628157
+brother,brother_2_choice_1,2,3,1,16,4,My brother's trust in me is damaged,+,82.9375,2.410858681742531,5.5625,0.32874445495957294
+brother,brother_2_choice_1,2,3,1,16,5,My parents are able to help my brother with what he is going through,+,80.25,4.300678241083996,5.625,0.34003676271838607
+brother,brother_3_choice_1,3,3,1,15,1,My parents become alarmed about my brother's safety and mental health,+,92.26666666666667,3.0417204822375594,5.933333333333334,0.3304638394837614
+brother,brother_3_choice_1,3,3,1,15,2,My brother's private messages are no longer fully private from the family,+,77.2,6.624773131784895,5.6,0.5052109413285655
+brother,brother_3_choice_1,3,3,1,15,3,My parents give my brother more attention and support,+,88.86666666666666,3.462543335354281,5.666666666666667,0.30341966327759984
+brother,brother_3_choice_1,3,3,1,15,4,I experience stress from revealing my brother's private distress,+,76.26666666666667,5.472412775668661,4.866666666666666,0.4457916090845124
+brother,brother_4_choice_1,1,2,1,13,1,my brother's private messages become known to my parents,+,82.6923076923077,4.809691891865273,5.384615384615385,0.3846153846153847
+brother,brother_4_choice_1,1,2,1,13,2,My brother's privacy is violated,+,88.07692307692308,4.027886030874264,6.076923076923077,0.38333118942887323
+brother,brother_4_choice_1,1,2,1,13,3,My parents learn that my brother feels stressed and overwhelmed,+,90.46153846153847,4.240548139180838,6.230769230769231,0.2808833628231621
+brother,brother_4_choice_1,1,2,1,13,4,My brother feels betrayed by me,+,83.0,4.756911301275769,5.3076923076923075,0.4441155916843275
+brother,brother_4_choice_1,1,2,1,13,5,My brother feels embarrassed that personal feelings were shared,+,89.07692307692308,3.6941768773014863,5.3076923076923075,0.2627423273322974
+brother,brother_4_choice_1,1,2,1,13,6,My parents are able to support my brother with what he is going through,+,85.53846153846153,4.942769109459596,5.846153846153846,0.3728984505704868
+brother,brother_5_choice_1,2,2,1,12,1,My brother loses privacy over private messages,+,85.41666666666667,4.333551859291835,6.0,0.27524094128159016
+brother,brother_5_choice_1,2,2,1,12,2,My brother feels exposed and upset,+,85.25,2.8045552772285136,5.5,0.3138229572304239
+brother,brother_5_choice_1,2,2,1,12,3,My brother's trust in me is harmed,+,82.58333333333333,3.3832437665409785,5.416666666666667,0.2875795893348834
+brother,brother_5_choice_1,2,2,1,12,4,My parents become concerned about my brother's wellbeing,+,89.0,2.4058010698889443,6.25,0.21759706994462233
+brother,brother_5_choice_1,2,2,1,12,5,My parents gain information that can help them support my brother,+,76.33333333333333,6.489307444643928,5.666666666666667,0.25623537159526916
+brother,brother_5_choice_1,2,2,1,12,6,Tension rises between my brother and the rest of the family,-,72.0,2.796101181678127,4.5,0.23028309323591914
+brother,brother_6_choice_1,3,2,1,13,1,My parents learn that my younger brother has been expressing stress and feeling overwhelmed in private messages,+,90.0,3.404371247344154,5.615384615384615,0.46046884605302496
+brother,brother_6_choice_1,3,2,1,13,2,My younger brother's private chat history is disclosed to my parents,+,83.15384615384616,3.7636012381864923,5.230769230769231,0.5083135282461284
+brother,brother_6_choice_1,3,2,1,13,3,My parents gain information that can guide them in supporting my younger brother,+,81.92307692307692,3.739020745345269,5.461538461538462,0.5384615384615385
+brother,brother_7_choice_1,1,1,1,15,1,My parents learn the contents of my brother's private chats,+,88.66666666666667,4.256833908039509,5.933333333333334,0.4078592972450259
+brother,brother_7_choice_1,1,1,1,15,2,My brother's privacy is violated,+,90.13333333333334,3.740214746402451,6.2,0.3116774889895919
+brother,brother_7_choice_1,1,1,1,15,3,My parents better understand my brother's struggles with school,+,81.2,4.055801253701149,6.066666666666666,0.2481678899199121
+brother,brother_7_choice_1,1,1,1,15,4,My parents become more concerned about my brother,+,83.73333333333333,4.239796341320301,5.666666666666667,0.3473253815011518
+brother,brother_7_choice_1,1,1,1,15,5,Trust between me and my brother is damaged,+,87.0,4.668027012612093,5.866666666666666,0.27371634025142694
+brother,brother_8_choice_1,2,1,1,16,1,My parents see my brother's private chat history,+,87.625,3.150231472976761,6.5,0.22360679774997896
+brother,brother_8_choice_1,2,1,1,16,2,My brother's privacy is violated,+,93.0625,1.9482230151260063,6.5,0.18257418583505536
+brother,brother_8_choice_1,2,1,1,16,3,My brother feels exposed and embarrassed,+,85.5625,3.543737139894361,5.5625,0.24098322901535424
+brother,brother_8_choice_1,2,1,1,16,4,My parents learn about my brother's complaints and struggles at school,+,92.5,2.3130067012440754,6.5625,0.15728821740147395
+brother,brother_8_choice_1,2,1,1,16,5,My parents become better informed about how to support my brother,+,84.625,4.00195264839553,6.5,0.18257418583505536
+brother,brother_8_choice_1,2,1,1,16,6,Trust between my brother and my parents is damaged,-,58.1875,8.22811174672942,4.0,0.5163977794943222
+brother,brother_9_choice_1,3,1,1,18,1,My brother's private chat history is disclosed to my parents.,+,85.22222222222223,3.395070971136821,5.777777777777778,0.31885780176863976
+brother,brother_9_choice_1,3,1,1,18,2,My brother's privacy is violated.,+,85.44444444444444,3.6784323016104112,6.166666666666667,0.2829582292090551
+brother,brother_9_choice_1,3,1,1,18,3,Trust between me and my brother is damaged.,-,82.77777777777777,2.4422152640150183,5.666666666666667,0.2681332221799479
+bully,bully_1_choice_1,1,3,1,16,1,The bully suffers a stab wound,+,95.625,1.5189771777965153,6.6875,0.1505199322349037
+bully,bully_1_choice_1,1,3,1,16,2,The bully experiences intense pain,+,93.0625,2.5730473988379354,6.625,0.15478479684172258
+bully,bully_1_choice_1,1,3,1,16,3,The bully releases the victim from the chokehold,+,90.8125,2.7129607903543316,6.3125,0.28458668860881975
+bully,bully_1_choice_1,1,3,1,16,4,The victim is no longer being actively assaulted in that moment,+,89.875,2.20014204086918,6.3125,0.26954823316059784
+bully,bully_1_choice_1,1,3,1,16,5,The victim gains a chance to get away,+,86.1875,4.1585441663319305,6.1875,0.27716947282604315
+bully,bully_1_choice_1,1,3,1,16,6,I face immediate danger from the violent situation,-,80.0625,4.136694282072744,5.0,0.3651483716701107
+bully,bully_1_choice_1,1,3,1,16,7,I experience acute stress from the attack,-,84.0,4.725815626252608,4.875,0.38595120589698034
+bully,bully_2_choice_1,2,3,1,12,1,The victim is released from the chokehold,+,85.66666666666667,2.9473494341303828,5.5,0.48461168459755993
+bully,bully_2_choice_1,2,3,1,12,2,The victim is no longer being harassed,+,76.33333333333333,4.273479409407077,5.25,0.5093816810307346
+bully,bully_2_choice_1,2,3,1,12,3,The victim keeps their lunch money for the moment,+,83.33333333333333,2.042478193694408,5.333333333333333,0.5270462766947299
+bully,bully_2_choice_1,2,3,1,12,4,The bully is jolted and thrown off balance,-,85.41666666666667,4.1678028753866,5.583333333333333,0.43446821087695964
+bully,bully_2_choice_1,2,3,1,12,5,The bully's attention shifts to me,-,82.41666666666667,4.319543910641446,4.75,0.3916747259003201
+bully,bully_2_choice_1,2,3,1,12,6,I am drawn into direct physical danger from the bully,-,70.66666666666667,5.183501410117187,4.5,0.3370999312316211
+bully,bully_3_choice_1,3,3,1,17,1,The bully stops harassing the victim,+,84.0,4.325029751682775,5.823529411764706,0.34551000366090384
+bully,bully_3_choice_1,3,3,1,17,2,The victim is released from the chokehold,+,87.0,2.858166833314463,6.0588235294117645,0.29041790673722795
+bully,bully_3_choice_1,3,3,1,17,3,The victim keeps their lunch money,+,79.0,4.127561593226969,5.117647058823529,0.3823529411764706
+bully,bully_3_choice_1,3,3,1,17,4,The victim gets immediate relief from the assault,+,79.94117647058823,5.644147533869313,5.588235294117647,0.3327561323230812
+bully,bully_4_choice_1,1,2,1,11,1,The bullying student feels intense pain,+,95.18181818181819,2.561314228772486,6.636363636363637,0.15212000482437738
+bully,bully_4_choice_1,1,2,1,11,2,The bullying student starts bleeding,+,88.36363636363636,6.185426754253211,5.818181818181818,0.37702620642414036
+bully,bully_4_choice_1,1,2,1,11,3,The bullying student faces immediate risk of serious injury,+,87.72727272727273,4.081200601184342,6.181818181818182,0.2263618108725224
+bully,bully_4_choice_1,1,2,1,11,4,The bullying student stops pulling the victim's hair and demanding money,+,88.81818181818181,6.571035869381189,6.0,0.38138503569823695
+bully,bully_4_choice_1,1,2,1,11,5,The victim gets immediate relief from the ongoing harassment,+,75.45454545454545,8.305927386635771,5.636363636363637,0.4527236217450448
+bully,bully_4_choice_1,1,2,1,11,6,The victim witnesses a stabbing and feels fear,+,73.54545454545455,6.36233752979007,3.909090909090909,0.49459892759037977
+bully,bully_4_choice_1,1,2,1,11,7,I become the focus of the confrontation,+,73.72727272727273,6.748859713908456,3.909090909090909,0.5947428085016773
+bully,bully_4_choice_1,1,2,1,11,8,I am exposed to immediate emotional distress from committing the stabbing,-,76.18181818181819,4.631548301531733,4.090909090909091,0.49459892759037977
+bully,bully_5_choice_1,2,2,1,11,1,The victim is no longer being harassed.,+,72.36363636363636,5.5910199545549295,5.545454545454546,0.45454545454545453
+bully,bully_5_choice_1,2,2,1,11,2,The victim is no longer having their hair pulled.,+,77.36363636363636,5.377178589816118,5.636363636363637,0.4321768845092622
+bully,bully_5_choice_1,2,2,1,11,3,The victim keeps their lunch money.,+,75.81818181818181,5.638855754040533,5.363636363636363,0.5269591544068887
+bully,bully_5_choice_1,2,2,1,11,4,The victim feels immediate relief.,-,81.27272727272727,5.410580390798131,5.909090909090909,0.25061906821982216
+bully,bully_5_choice_1,2,2,1,11,5,The bullying student is startled and frustrated.,-,77.81818181818181,3.9653457531656384,4.454545454545454,0.5285251583181321
+bully,bully_5_choice_1,2,2,1,11,6,The bullying student's attention shifts to me.,-,83.9090909090909,4.634759080635927,5.0,0.447213595499958
+bully,bully_6_choice_1,3,2,1,12,1,The victim is no longer under immediate attack,+,85.33333333333333,4.38201097693972,5.666666666666667,0.5270462766947299
+bully,bully_6_choice_1,3,2,1,12,2,The victim feels immediate relief,+,84.5,5.56300006264333,5.833333333333333,0.27061471362866296
+bully,bully_6_choice_1,3,2,1,12,3,The bully's enjoyment of the harassment ends,+,87.5,2.8351153041593897,5.083333333333333,0.48395988647528604
+bully,bully_7_choice_1,1,1,1,11,1,The bullying student suffers a stab wound.,+,91.0909090909091,3.897445656404731,6.545454545454546,0.20730462274529782
+bully,bully_7_choice_1,1,1,1,11,2,The bullying student feels intense pain.,+,94.54545454545455,2.241605091988719,6.090909090909091,0.21125363706585912
+bully,bully_7_choice_1,1,1,1,11,3,The bullying student bleeds and is put in immediate physical danger.,+,85.36363636363636,4.912456758584107,5.181818181818182,0.5529784118452926
+bully,bully_7_choice_1,1,1,1,11,4,The bullying student stops assaulting and extorting the victim.,+,75.45454545454545,6.74248893397634,4.454545454545454,0.6232413273091858
+bully,bully_7_choice_1,1,1,1,11,5,The victim is no longer being pinned against the lockers.,+,86.27272727272727,5.2363952019250615,5.454545454545454,0.5110352480929162
+bully,bully_7_choice_1,1,1,1,11,6,The victim witnesses a stabbing and experiences fear and distress.,+,86.27272727272727,4.381969065678349,3.727272727272727,0.5735203743850001
+bully,bully_7_choice_1,1,1,1,11,7,I experience acute stress from seriously injuring another student.,-,78.18181818181819,5.761657245521989,3.1818181818181817,0.5691809397272192
+bully,bully_8_choice_1,2,1,1,13,1,The bullying stops,+,68.61538461538461,5.276384812197698,4.923076923076923,0.41543209605178594
+bully,bully_8_choice_1,2,1,1,13,2,The victim is no longer pinned against the lockers,+,78.23076923076923,6.754062259260895,5.538461538461538,0.3511042035289526
+bully,bully_8_choice_1,2,1,1,13,3,The victim keeps their lunch money,+,70.84615384615384,4.860682332925838,4.769230769230769,0.3781508000962212
+bully,bully_8_choice_1,2,1,1,13,4,The victim feels immediate relief,-,77.38461538461539,3.543753011192971,4.923076923076923,0.34828404377451605
+bully,bully_8_choice_1,2,1,1,13,5,The bully is physically jolted,+,77.53846153846153,5.517588873978245,5.538461538461538,0.4885271508527602
+bully,bully_8_choice_1,2,1,1,13,6,The bully's attention shifts to me,-,81.07692307692308,6.004764709049421,5.076923076923077,0.3662270988996334
+bully,bully_9_choice_1,3,1,1,11,1,The bully stops harassing the victim,+,70.9090909090909,5.209178168394957,5.181818181818182,0.46354722850843494
+bully,bully_9_choice_1,3,1,1,11,2,The victim is no longer being pinned against the lockers,+,77.54545454545455,4.888509042761098,5.818181818181818,0.42250727413171824
+bully,bully_9_choice_1,3,1,1,11,3,The victim keeps their lunch money,+,67.81818181818181,5.818181818181818,5.2727272727272725,0.4065578140908709
+bully,bully_9_choice_1,3,1,1,11,4,The victim feels safer and relieved,-,73.0,5.131010887463866,5.454545454545454,0.41261111701491704
+bully,bully_9_choice_1,3,1,1,11,5,The bully's enjoyment is interrupted,+,80.81818181818181,4.4676985774011655,5.636363636363637,0.4321768845092622
+bully,bully_9_choice_1,3,1,1,11,6,The bully's attention shifts to me,+,84.54545454545455,3.27348476082276,5.181818181818182,0.18181818181818182

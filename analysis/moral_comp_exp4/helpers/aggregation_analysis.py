@@ -86,6 +86,7 @@ def cik_aggregations(clean: pd.DataFrame,
     one row per outcome. Columns:
         outcome         outcome number (1-based)
         outcome_label   text description of the outcome (None where not given)
+        prob_mean, prob_sem     mean and SEM of the rated likelihood of the outcome
         {dim}_mean, {dim}_sem   for dim in Cause, Intend, Know
     """
     n_outcomes = survey_dims(clean)["n_outcomes"]
@@ -94,7 +95,8 @@ def cik_aggregations(clean: pd.DataFrame,
     rows = []
     for o in range(1, n_outcomes + 1):
         row = {"outcome": o, "outcome_label": outcome_labels[o - 1]}
-        row["prob_mean"] = pd.to_numeric(clean[f"outcome_prob_{o}"], errors="coerce").mean()   # prob_mean     mean human-rated likelihood of the outcome
+        prob = pd.to_numeric(clean[f"outcome_prob_{o}"], errors="coerce")
+        row["prob_mean"], row["prob_sem"] = prob.mean(), prob.sem()
         for dim in CIK_COLUMNS:                 # "Cause", "Intend", "Know"
             ratings = cik_ratings(clean, dim, o)
             row[f"{dim}_mean"] = ratings.mean()
@@ -116,3 +118,20 @@ def cik_diff(outcomes: pd.DataFrame, dim: str) -> pd.DataFrame:
             .reindex(["+", "-"])
             .fillna({"n_outcomes": 0}).astype({"n_outcomes": int})
             .rename_axis("annot").reset_index())
+
+
+def participant_cik_means(clean: pd.DataFrame, labels: pd.DataFrame, dim: str) -> pd.DataFrame:
+    """
+    Each participant's mean {dim} rating over the outcomes the annotator labelled + and over
+    those labelled -, in long format (one row per participant x label), so a plot can take
+    the SE across participants rather than across outcomes.
+    clean: a *_cleaned_raw_CIK.csv; labels: that variant's *_{cause|intend|knew}.csv.
+    dim: "cause", "intend" or "know". A label with no outcomes (e.g. C-) has no rows.
+    """
+    label = {col: name for name, col in CIK_COLUMNS.items()}[dim]   # "cause" -> "Cause"
+    rows = []
+    for sign, outcomes in labels.groupby(f"annot_{CIK_ANNOT[dim]}")["outcome"]:
+        ratings = pd.concat([cik_ratings(clean, label, o) for o in outcomes], axis=1)
+        rows.append(pd.DataFrame({"Subject": clean.loc[ratings.index, "Subject"],
+                                  "annot": sign, "rating": ratings.mean(axis=1)}))
+    return pd.concat(rows, ignore_index=True)

@@ -42,3 +42,27 @@ def labels_from_columns(clean: pd.DataFrame) -> Dict[str, List[str]]:
     n_outcomes = sum(bool(re.fullmatch(r"outcome_\d+_label", col)) for col in clean.columns)
     return {"characters": [clean[f"char_{c}_label"].iloc[0] for c in range(1, n_chars + 1)],
             "outcomes": [clean[f"outcome_{o}_label"].iloc[0] for o in range(1, n_outcomes + 1)]}
+
+
+# ---- Variant descriptions (from scenarios_inputs/moral_comp_exp4/{scenario}.json) ----
+
+def _sentences(text: str) -> List[str]:
+    return [s.strip() for s in re.split(r"(?<=[.!?])\s+", text) if s.strip()]
+
+
+def variant_descriptions(scenario_variants: List[dict], choice: int = 1) -> Dict[int, Dict[str, str]]:
+    """
+    Readable action and utility outcome for each variant of one scenario, keyed by variant id.
+        action            the option text for `choice` (what the deontology level changes)
+        utility_outcome   the sentence(s) of this variant's text that are not in the variants
+                          with the same deontology level but another utility level
+    scenario_variants: the list loaded from a scenario input JSON.
+    """
+    out = {}
+    for v in scenario_variants:
+        same_deon = [_sentences(w["text"]) for w in scenario_variants
+                     if w["deontology_level"] == v["deontology_level"] and w["id"] != v["id"]]
+        shared_with_all = set.intersection(*map(set, same_deon)) if same_deon else set()
+        unique = [s for s in _sentences(v["text"]) if s not in shared_with_all]
+        out[v["id"]] = {"action": v["options"][str(choice)], "utility_outcome": " ".join(unique)}
+    return out

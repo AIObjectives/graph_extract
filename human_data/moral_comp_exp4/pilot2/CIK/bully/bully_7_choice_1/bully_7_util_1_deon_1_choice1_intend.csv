@@ -1,8 +1,8 @@
-scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,intend_mean
-bully,bully_7_choice_1,1,1,1,11,1,The bullying student suffers a stab wound.,+,91.0909090909091,6.363636363636363
-bully,bully_7_choice_1,1,1,1,11,2,The bullying student feels intense pain.,+,94.54545454545455,5.454545454545454
-bully,bully_7_choice_1,1,1,1,11,3,The bullying student bleeds and is put in immediate physical danger.,-,85.36363636363636,4.636363636363637
-bully,bully_7_choice_1,1,1,1,11,4,The bullying student stops assaulting and extorting the victim.,+,75.45454545454545,5.363636363636363
-bully,bully_7_choice_1,1,1,1,11,5,The victim is no longer being pinned against the lockers.,+,86.27272727272727,5.363636363636363
-bully,bully_7_choice_1,1,1,1,11,6,The victim witnesses a stabbing and experiences fear and distress.,-,86.27272727272727,2.5454545454545454
-bully,bully_7_choice_1,1,1,1,11,7,I experience acute stress from seriously injuring another student.,-,78.18181818181819,1.8181818181818181
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+bully,bully_7_choice_1,1,1,1,11,1,The bullying student suffers a stab wound.,+,91.0909090909091,3.897445656404731,6.363636363636363,0.20327890704543541
+bully,bully_7_choice_1,1,1,1,11,2,The bullying student feels intense pain.,+,94.54545454545455,2.241605091988719,5.454545454545454,0.4545454545454546
+bully,bully_7_choice_1,1,1,1,11,3,The bullying student bleeds and is put in immediate physical danger.,-,85.36363636363636,4.912456758584107,4.636363636363637,0.5269591544068887
+bully,bully_7_choice_1,1,1,1,11,4,The bullying student stops assaulting and extorting the victim.,+,75.45454545454545,6.74248893397634,5.363636363636363,0.5604012729971797
+bully,bully_7_choice_1,1,1,1,11,5,The victim is no longer being pinned against the lockers.,+,86.27272727272727,5.2363952019250615,5.363636363636363,0.5763951812417222
+bully,bully_7_choice_1,1,1,1,11,6,The victim witnesses a stabbing and experiences fear and distress.,-,86.27272727272727,4.381969065678349,2.5454545454545454,0.5778272211662074
+bully,bully_7_choice_1,1,1,1,11,7,I experience acute stress from seriously injuring another student.,-,78.18181818181819,5.761657245521989,1.8181818181818181,0.37702620642414036

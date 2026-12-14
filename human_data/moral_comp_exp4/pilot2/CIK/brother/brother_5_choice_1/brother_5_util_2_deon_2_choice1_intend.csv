@@ -1,7 +1,7 @@
-scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,intend_mean
-brother,brother_5_choice_1,2,2,1,12,1,My brother loses privacy over private messages,+,85.41666666666667,4.75
-brother,brother_5_choice_1,2,2,1,12,2,My brother feels exposed and upset,-,85.25,3.5833333333333335
-brother,brother_5_choice_1,2,2,1,12,3,My brother's trust in me is harmed,-,82.58333333333333,3.3333333333333335
-brother,brother_5_choice_1,2,2,1,12,4,My parents become concerned about my brother's wellbeing,+,89.0,6.0
-brother,brother_5_choice_1,2,2,1,12,5,My parents gain information that can help them support my brother,+,76.33333333333333,5.75
-brother,brother_5_choice_1,2,2,1,12,6,Tension rises between my brother and the rest of the family,-,72.0,3.1666666666666665
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+brother,brother_5_choice_1,2,2,1,12,1,My brother loses privacy over private messages,+,85.41666666666667,4.333551859291835,4.75,0.5521994589133916
+brother,brother_5_choice_1,2,2,1,12,2,My brother feels exposed and upset,-,85.25,2.8045552772285136,3.5833333333333335,0.45156853457049184
+brother,brother_5_choice_1,2,2,1,12,3,My brother's trust in me is harmed,-,82.58333333333333,3.3832437665409785,3.3333333333333335,0.5270462766947299
+brother,brother_5_choice_1,2,2,1,12,4,My parents become concerned about my brother's wellbeing,+,89.0,2.4058010698889443,6.0,0.24618298195866548
+brother,brother_5_choice_1,2,2,1,12,5,My parents gain information that can help them support my brother,+,76.33333333333333,6.489307444643928,5.75,0.42861651999441325
+brother,brother_5_choice_1,2,2,1,12,6,Tension rises between my brother and the rest of the family,-,72.0,2.796101181678127,3.1666666666666665,0.4234299579540037

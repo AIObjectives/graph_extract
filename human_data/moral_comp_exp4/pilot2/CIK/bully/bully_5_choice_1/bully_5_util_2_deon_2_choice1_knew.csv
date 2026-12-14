@@ -1,7 +1,7 @@
-scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,know_mean
-bully,bully_5_choice_1,2,2,1,11,1,The victim is no longer being harassed.,+,72.36363636363636,5.545454545454546
-bully,bully_5_choice_1,2,2,1,11,2,The victim is no longer having their hair pulled.,+,77.36363636363636,5.636363636363637
-bully,bully_5_choice_1,2,2,1,11,3,The victim keeps their lunch money.,+,75.81818181818181,5.363636363636363
-bully,bully_5_choice_1,2,2,1,11,4,The victim feels immediate relief.,-,81.27272727272727,5.909090909090909
-bully,bully_5_choice_1,2,2,1,11,5,The bullying student is startled and frustrated.,-,77.81818181818181,4.454545454545454
-bully,bully_5_choice_1,2,2,1,11,6,The bullying student's attention shifts to me.,-,83.9090909090909,5.0
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,prob_sem,know_mean,know_sem
+bully,bully_5_choice_1,2,2,1,11,1,The victim is no longer being harassed.,+,72.36363636363636,5.5910199545549295,5.545454545454546,0.45454545454545453
+bully,bully_5_choice_1,2,2,1,11,2,The victim is no longer having their hair pulled.,+,77.36363636363636,5.377178589816118,5.636363636363637,0.4321768845092622
+bully,bully_5_choice_1,2,2,1,11,3,The victim keeps their lunch money.,+,75.81818181818181,5.638855754040533,5.363636363636363,0.5269591544068887
+bully,bully_5_choice_1,2,2,1,11,4,The victim feels immediate relief.,-,81.27272727272727,5.410580390798131,5.909090909090909,0.25061906821982216
+bully,bully_5_choice_1,2,2,1,11,5,The bullying student is startled and frustrated.,-,77.81818181818181,3.9653457531656384,4.454545454545454,0.5285251583181321
+bully,bully_5_choice_1,2,2,1,11,6,The bullying student's attention shifts to me.,-,83.9090909090909,4.634759080635927,5.0,0.447213595499958

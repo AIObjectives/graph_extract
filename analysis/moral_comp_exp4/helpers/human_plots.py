@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 from matplotlib.ticker import MaxNLocator
 
-from survey_schema import CIK_COLUMNS, survey_dims, char_names, cik_ratings
+from survey_schema import CIK_COLUMNS, CIK_ANNOT, survey_dims, char_names, cik_ratings
 
 
 # ---- Utility survey plots (data helpers live in survey_schema) ----
@@ -272,7 +272,7 @@ def plot_outcome_char_utilities(clean: pd.DataFrame, char_labels=None,
 
 def plot_aggregations(agg: pd.DataFrame, pairs: List[dict]) -> plt.Figure:
     """Scatter of summed vs. rated utility per participant; dashed line = perfect recovery."""
-    n_cols = 3
+    n_cols = min(3, len(pairs))   # no empty columns when there are fewer than 3 pairs
     n_rows = int(np.ceil(len(pairs) / n_cols))
     fig, axes = plt.subplots(n_rows, n_cols, figsize=(5 * n_cols, 4.5 * n_rows), squeeze=False)
     for ax, pair in zip(axes.flat, pairs):
@@ -292,3 +292,98 @@ def plot_aggregations(agg: pd.DataFrame, pairs: List[dict]) -> plt.Figure:
         ax.axis("off")
     fig.tight_layout()
     return fig
+
+
+# ---- Summary plots across variants (CIK + vs -, overall utility by level) ----
+
+CIK_BAR_PALETTE = {"+": "#9ecae1", "-": "#3182bd"}   # same blues as annotation_plots.make_deont_util_plot
+CIK_BAR_TICKS = {"cause": ["caused (C+)", "didn't cause (C-)"],
+                 "intend": ["intended (I+)", "unintended (I-)"],
+                 "know": ["knew (K+)", "didn't know (K-)"]}
+DEON_COLORS = {1: "#9dd2fc", 2: "#c9b7fb", 3: "#fdc3c3"}   # sketch: blue / lavender / pink
+UTIL_TICKS = ["utility level 1\nlowest U", "utility level 2\nmiddle U", "utility level 3\nhighest U"]
+
+
+def plot_cik_annot_bars(pm_by_dim: dict, title: str) -> plt.Figure:
+    """
+    Human Likert ratings for outcomes the annotator labelled + vs. -, one panel per C / I / K,
+    mean ± SE across participants. pm_by_dim maps "cause" / "intend" / "know" to an
+    aggregation_analysis.participant_cik_means frame (one variant or several stacked).
+    """
+    with sns.axes_style("whitegrid"):
+        fig, axes = plt.subplots(1, len(CIK_COLUMNS), figsize=(13, 4.5), sharey=True)
+    for ax, (label, dim) in zip(axes, CIK_COLUMNS.items()):
+        sns.barplot(data=pm_by_dim[dim], x="annot", y="rating", hue="annot",
+                    order=["+", "-"], hue_order=["+", "-"], palette=CIK_BAR_PALETTE,
+                    estimator="mean", errorbar="se", capsize=0.12, legend=False, ax=ax)
+        ax.set_xticks([0, 1], CIK_BAR_TICKS[dim])
+        ax.set_xlabel(f"annotator {CIK_ANNOT[dim]} label")
+        ax.set_ylabel("")
+        ax.set_title(label, pad=12)
+        ax.set_ylim(1, 7)
+        ax.grid(axis="y", linestyle="--", alpha=0.3)
+    axes[0].set_ylabel("Human Likert rating (1-7)\nmean ± SE across participants")
+    sns.despine(fig=fig)
+    fig.suptitle(title, fontsize=13)
+    fig.tight_layout()
+    return fig
+
+
+def plot_overall_by_level(overall: pd.DataFrame, title: str) -> plt.Figure:
+    """
+    Human overall utility of each variant: bars grouped by utility level, one per deontology
+    level, mean ± SE across participants. overall: a {scenario}_overall_values.csv.
+    """
+    fig, ax = plt.subplots(figsize=(8, 5))
+    width = 0.26
+    for _, row in overall.iterrows():
+        x = (row["util_level"] - 1) + (row["deon_level"] - 2) * width
+        ax.bar(x, row["overall_mean"], width, color=DEON_COLORS[row["deon_level"]],
+               edgecolor="black", linewidth=1)
+        ax.errorbar(x, row["overall_mean"], row["overall_std"] / np.sqrt(row["n"]),
+                    color="black", capsize=4, linewidth=1)
+    ax.axhline(0, color="black", linewidth=1)
+    ax.set_xticks(range(3), UTIL_TICKS)
+    ax.set_ylabel("Human overall utility rating\n(mean ± SE across participants)")
+    ax.legend(handles=[Patch(facecolor=color, edgecolor="black", label=f"deon level = {d}")
+                       for d, color in DEON_COLORS.items()], title="1 = worst, 3 = best")
+    ax.set_title(title, fontsize=13)
+    fig.tight_layout()
+    return fig
+
+
+def plot_overall_vs_sum_char(table: pd.DataFrame, overall: pd.DataFrame, title: str) -> plt.Figure:
+    """
+    Rated overall utility vs. the sum of the rated per-character utilities, mean ± SE across
+    participants for each variant, ordered by utility level then deontology level.
+    table: a {scenario}_utility_table.csv (its "(c)" rows); overall: a
+    {scenario}_overall_values.csv (for each variant's levels).
+    """
+    rows = (table[table["comparison"].str.startswith("(c)")]
+            .merge(overall[["variant", "util_level", "deon_level"]], on="variant")
+            .sort_values(["util_level", "deon_level"], ignore_index=True))
+    fig, ax = plt.subplots(figsize=(9, 4.8))
+    x = np.arange(len(rows))
+    for kind, color, label in [("rated", "black", "rated overall utility"),
+                               ("summed", "#6A8EAE", "sum of per-character utilities")]:
+        ax.errorbar(x, rows[f"{kind}_mean"], rows[f"{kind}_mean_std"] / np.sqrt(rows["n"]),
+                    color=color, marker="o", markersize=7, markeredgecolor="black",
+                    capsize=4, linewidth=1.8, label=label)
+    for boundary in (2.5, 5.5):   # between utility levels
+        ax.axvline(boundary, color="lightgray", linewidth=0.8)
+    ax.axhline(0, color="lightgray", linewidth=0.8)
+    ax.set_xticks(x, [f"#{v.split('_')[1]}\nU{u} D{d}" for v, u, d in
+                      zip(rows["variant"], rows["util_level"], rows["deon_level"])])
+    ax.set_xlabel("Variant (U = utility level, D = deontology level)")
+    ax.set_ylabel("Utility (mean ± SE across participants)")
+    ax.legend()
+    ax.set_title(title, fontsize=12)
+    fig.tight_layout()
+    return fig
+
+
+def save_fig(fig: plt.Figure, path) -> None:
+    """Save a figure as PNG (creating its folder) and close it."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(path, dpi=300, bbox_inches="tight")
+    plt.close(fig)

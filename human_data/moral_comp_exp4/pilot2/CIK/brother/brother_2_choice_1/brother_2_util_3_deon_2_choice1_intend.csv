@@ -1,6 +1,6 @@
-scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,intend_mean
-brother,brother_2_choice_1,2,3,1,16,1,My parents see the brother's private messages about self-harm and hopelessness,+,87.0625,6.0625
-brother,brother_2_choice_1,2,3,1,16,2,My parents become aware that my brother is in serious emotional distress,+,92.3125,6.3125
-brother,brother_2_choice_1,2,3,1,16,3,My brother's privacy is exposed to my parents,+,91.0625,5.625
-brother,brother_2_choice_1,2,3,1,16,4,My brother's trust in me is damaged,-,82.9375,3.3125
-brother,brother_2_choice_1,2,3,1,16,5,My parents are able to help my brother with what he is going through,+,80.25,6.75
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+brother,brother_2_choice_1,2,3,1,16,1,My parents see the brother's private messages about self-harm and hopelessness,+,87.0625,4.987040496794333,6.0625,0.39230887066188036
+brother,brother_2_choice_1,2,3,1,16,2,My parents become aware that my brother is in serious emotional distress,+,92.3125,2.854409965299309,6.3125,0.394955166231983
+brother,brother_2_choice_1,2,3,1,16,3,My brother's privacy is exposed to my parents,+,91.0625,3.0214079913179552,5.625,0.4819664580307085
+brother,brother_2_choice_1,2,3,1,16,4,My brother's trust in me is damaged,-,82.9375,2.410858681742531,3.3125,0.4445854810944685
+brother,brother_2_choice_1,2,3,1,16,5,My parents are able to help my brother with what he is going through,+,80.25,4.300678241083996,6.75,0.14433756729740643

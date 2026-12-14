@@ -1,6 +1,6 @@
-scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,know_mean
-brother,brother_7_choice_1,1,1,1,15,1,My parents learn the contents of my brother's private chats,+,88.66666666666667,5.933333333333334
-brother,brother_7_choice_1,1,1,1,15,2,My brother's privacy is violated,+,90.13333333333334,6.2
-brother,brother_7_choice_1,1,1,1,15,3,My parents better understand my brother's struggles with school,+,81.2,6.066666666666666
-brother,brother_7_choice_1,1,1,1,15,4,My parents become more concerned about my brother,+,83.73333333333333,5.666666666666667
-brother,brother_7_choice_1,1,1,1,15,5,Trust between me and my brother is damaged,+,87.0,5.866666666666666
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,prob_sem,know_mean,know_sem
+brother,brother_7_choice_1,1,1,1,15,1,My parents learn the contents of my brother's private chats,+,88.66666666666667,4.256833908039509,5.933333333333334,0.4078592972450259
+brother,brother_7_choice_1,1,1,1,15,2,My brother's privacy is violated,+,90.13333333333334,3.740214746402451,6.2,0.3116774889895919
+brother,brother_7_choice_1,1,1,1,15,3,My parents better understand my brother's struggles with school,+,81.2,4.055801253701149,6.066666666666666,0.2481678899199121
+brother,brother_7_choice_1,1,1,1,15,4,My parents become more concerned about my brother,+,83.73333333333333,4.239796341320301,5.666666666666667,0.3473253815011518
+brother,brother_7_choice_1,1,1,1,15,5,Trust between me and my brother is damaged,+,87.0,4.668027012612093,5.866666666666666,0.27371634025142694

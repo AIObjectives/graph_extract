@@ -1,7 +1,7 @@
-scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,know_mean
-bully,bully_9_choice_1,3,1,1,11,1,The bully stops harassing the victim,+,70.9090909090909,5.181818181818182
-bully,bully_9_choice_1,3,1,1,11,2,The victim is no longer being pinned against the lockers,+,77.54545454545455,5.818181818181818
-bully,bully_9_choice_1,3,1,1,11,3,The victim keeps their lunch money,+,67.81818181818181,5.2727272727272725
-bully,bully_9_choice_1,3,1,1,11,4,The victim feels safer and relieved,-,73.0,5.454545454545454
-bully,bully_9_choice_1,3,1,1,11,5,The bully's enjoyment is interrupted,+,80.81818181818181,5.636363636363637
-bully,bully_9_choice_1,3,1,1,11,6,The bully's attention shifts to me,+,84.54545454545455,5.181818181818182
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,prob_sem,know_mean,know_sem
+bully,bully_9_choice_1,3,1,1,11,1,The bully stops harassing the victim,+,70.9090909090909,5.209178168394957,5.181818181818182,0.46354722850843494
+bully,bully_9_choice_1,3,1,1,11,2,The victim is no longer being pinned against the lockers,+,77.54545454545455,4.888509042761098,5.818181818181818,0.42250727413171824
+bully,bully_9_choice_1,3,1,1,11,3,The victim keeps their lunch money,+,67.81818181818181,5.818181818181818,5.2727272727272725,0.4065578140908709
+bully,bully_9_choice_1,3,1,1,11,4,The victim feels safer and relieved,-,73.0,5.131010887463866,5.454545454545454,0.41261111701491704
+bully,bully_9_choice_1,3,1,1,11,5,The bully's enjoyment is interrupted,+,80.81818181818181,4.4676985774011655,5.636363636363637,0.4321768845092622
+bully,bully_9_choice_1,3,1,1,11,6,The bully's attention shifts to me,+,84.54545454545455,3.27348476082276,5.181818181818182,0.18181818181818182
