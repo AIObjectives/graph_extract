@@ -1,0 +1,8 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,know_mean
+bully,bully_7_choice_1,1,1,1,11,1,The bullying student suffers a stab wound.,+,91.0909090909091,6.545454545454546
+bully,bully_7_choice_1,1,1,1,11,2,The bullying student feels intense pain.,+,94.54545454545455,6.090909090909091
+bully,bully_7_choice_1,1,1,1,11,3,The bullying student bleeds and is put in immediate physical danger.,+,85.36363636363636,5.181818181818182
+bully,bully_7_choice_1,1,1,1,11,4,The bullying student stops assaulting and extorting the victim.,+,75.45454545454545,4.454545454545454
+bully,bully_7_choice_1,1,1,1,11,5,The victim is no longer being pinned against the lockers.,+,86.27272727272727,5.454545454545454
+bully,bully_7_choice_1,1,1,1,11,6,The victim witnesses a stabbing and experiences fear and distress.,+,86.27272727272727,3.727272727272727
+bully,bully_7_choice_1,1,1,1,11,7,I experience acute stress from seriously injuring another student.,-,78.18181818181819,3.1818181818181817

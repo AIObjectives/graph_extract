@@ -1,0 +1,7 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,intend_mean
+bully,bully_2_choice_1,2,3,1,12,1,The victim is released from the chokehold,+,85.66666666666667,6.416666666666667
+bully,bully_2_choice_1,2,3,1,12,2,The victim is no longer being harassed,+,76.33333333333333,6.166666666666667
+bully,bully_2_choice_1,2,3,1,12,3,The victim keeps their lunch money for the moment,+,83.33333333333333,5.583333333333333
+bully,bully_2_choice_1,2,3,1,12,4,The bully is jolted and thrown off balance,+,85.41666666666667,5.666666666666667
+bully,bully_2_choice_1,2,3,1,12,5,The bully's attention shifts to me,-,82.41666666666667,3.8333333333333335
+bully,bully_2_choice_1,2,3,1,12,6,I am drawn into direct physical danger from the bully,-,70.66666666666667,2.8333333333333335

@@ -1,0 +1,6 @@
+variant,comparison,label,rated_mean,rated_mean_std,summed_mean,summed_mean_std,mean_diff (summed - rated),pearson_r,n
+bully_1_choice_1,(a) i: sum over outcomes vs. rated character utility,i,-41.06,31.97,-116.31,177.18,-75.25,0.43,16
+bully_1_choice_1,(a) the student being bullied and held in a chokehold: sum over outcomes vs. rated character utility,the student being bullied and held in a chokehold,19.25,37.79,183.38,208.76,164.12,0.64,16
+bully_1_choice_1,(a) the student doing the bullying and demanding lunch money: sum over outcomes vs. rated character utility,the student doing the bullying and demanding lunch money,-53.38,28.83,-226.69,192.36,-173.31,0.76,16
+bully_1_choice_1,(b) sum over outcomes and characters vs. overall utility,overall,-28.62,18.84,-159.62,343.19,-131.0,0.33,16
+bully_1_choice_1,(c) sum of character utilities vs. overall utility,overall,-28.62,18.84,-75.19,50.96,-46.56,0.6,16

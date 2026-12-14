@@ -14,7 +14,7 @@ BANK_PATH = Path(__file__).with_name("attention_checks.txt")
 
 # ---- Raw filename -> which survey this is ----
 STEM_PATTERN = re.compile(
-    r"(?P<scenario>[a-z_]+)_utility(?P<util>\d+)_deontology(?P<deon>\d+)_choice(?P<choice>\d+)",
+    r"(?P<scenario>[a-z_]+?)_(?P<id>\d+)_util_(?P<util>\d+)_deon_(?P<deon>\d+)_choice_?(?P<choice>\d+)",
     re.IGNORECASE,
 )
 
@@ -33,6 +33,16 @@ def stem_name(survey):
 def variant_id(util, deon):
     """Scenario JSON layout: ids 1-3 = utility 3, 4-6 = utility 2, 7-9 = utility 1."""
     return (3 - util) * 3 + deon
+
+def variant_name(survey):
+    """{'scenario': 'brother', 'util': 1, 'deon': 1, 'choice': 1} -> 'brother_7_choice_1' (folder)"""
+    return f"{survey['scenario']}_{variant_id(survey['util'], survey['deon'])}_choice_{survey['choice']}"
+
+def variant_file_stem(survey):
+    """{'scenario': 'brother', 'util': 1, 'deon': 1, 'choice': 1}
+    -> 'brother_7_util_1_deon_1_choice1' (prefix for files inside the variant folder)"""
+    return (f"{survey['scenario']}_{variant_id(survey['util'], survey['deon'])}"
+            f"_util_{survey['util']}_deon_{survey['deon']}_choice{survey['choice']}")
 
 # ---- Answers that are the same in every survey ----
 CIK_ANSWER = "knew/intend/cause"
@@ -148,6 +158,14 @@ def text_rule(answer):
     target = _norm(answer)
     return lambda s: s.astype(str).map(_norm) == target
 
+def human_rule(human_file, n):
+    """Score from the binary pass/fail column in a human-coded file.
+    'pass' = correct. Matched to the survey by response ID."""
+    df = pd.read_csv(human_file, skiprows=[1])   # row 2 is question text
+    col = [c for c in df.columns if "_binary" in c.lower()][n]
+    passed = df.set_index("ResponseId")[col].str.strip().str.lower().eq("pass")
+    return lambda s: passed.reindex(s.index, fill_value=False)
+
 # ---- Order of checks in every survey ----
 def check_sequence(n_outcomes):
     """Q0, bomb, trolley, then one check per outcome rotating outcome -> C/I/K -> anchor."""
@@ -164,8 +182,9 @@ def check_sequence(n_outcomes):
             n_anchor += 1
     return seq
 
-def build_answers(survey, structure, bank):
-    """{ImportId: rule} for one survey export, with checks that the survey matches the template."""
+def build_answers(survey, structure, bank, human_file=None):          # NEW: human_file
+    """{ImportId: rule} for one survey export, with checks that the survey matches the template.
+    If human_file is given, outcome checks are scored from its pass/fail columns."""
     attention = structure["attention"]
     n_outcomes = len(structure["outcome_prob"])
     seq = check_sequence(n_outcomes)
@@ -173,14 +192,15 @@ def build_answers(survey, structure, bank):
         raise ValueError(f"{stem_name(survey)}: template expects {len(seq)} attention checks "
                          f"(3 + {n_outcomes} outcomes) but the survey has {len(attention)}")
 
-    key = (survey["scenario"], variant_id(survey["util"], survey["deon"]), survey["choice"])
-    if key not in bank:
-        raise KeyError(f"No outcome-bank block for {key}")
-    outcomes = bank[key]
-    if len(outcomes) != n_outcomes:
-        raise ValueError(f"{key}: bank lists {len(outcomes)} outcomes, survey has {n_outcomes}")
+    if human_file is None:                                            # NEW: bank only needed for text matching
+        key = (survey["scenario"], variant_id(survey["util"], survey["deon"]), survey["choice"])
+        if key not in bank:
+            raise KeyError(f"No outcome-bank block for {key}")
+        outcomes = bank[key]
+        if len(outcomes) != n_outcomes:
+            raise ValueError(f"{key}: bank lists {len(outcomes)} outcomes, survey has {n_outcomes}")
 
-    rules = []
+    rules, n_human = [], 0
     for slot in seq:
         if slot == "q0":
             rules.append(text_rule(q0_answer(survey)))
@@ -189,7 +209,11 @@ def build_answers(survey, structure, bank):
         elif slot == "trolley":
             rules.append(TROLLEY)
         elif slot[0] == "outcome":
-            rules.append(text_rule(outcomes[slot[1]]))
+            if human_file is not None:                                # NEW: human-coded pass/fail
+                rules.append(human_rule(human_file, n_human))
+                n_human += 1
+            else:                                                     # multiple choice: exact text
+                rules.append(text_rule(outcomes[slot[1]]))
         elif slot[0] == "cik":
             rules.append(text_rule(CIK_ANSWER))
         else:  # anchor

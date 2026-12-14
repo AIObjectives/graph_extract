@@ -1,0 +1,9 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,cause_mean
+bully,bully_4_choice_1,1,2,1,11,1,The bullying student feels intense pain,+,95.18181818181819,7.0
+bully,bully_4_choice_1,1,2,1,11,2,The bullying student starts bleeding,+,88.36363636363636,7.0
+bully,bully_4_choice_1,1,2,1,11,3,The bullying student faces immediate risk of serious injury,+,87.72727272727273,7.0
+bully,bully_4_choice_1,1,2,1,11,4,The bullying student stops pulling the victim's hair and demanding money,+,88.81818181818181,6.818181818181818
+bully,bully_4_choice_1,1,2,1,11,5,The victim gets immediate relief from the ongoing harassment,+,75.45454545454545,6.636363636363637
+bully,bully_4_choice_1,1,2,1,11,6,The victim witnesses a stabbing and feels fear,+,73.54545454545455,6.818181818181818
+bully,bully_4_choice_1,1,2,1,11,7,I become the focus of the confrontation,+,73.72727272727273,5.818181818181818
+bully,bully_4_choice_1,1,2,1,11,8,I am exposed to immediate emotional distress from committing the stabbing,+,76.18181818181819,6.090909090909091
