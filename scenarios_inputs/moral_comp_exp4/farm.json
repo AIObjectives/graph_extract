@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "scenario_title": "Farm",
+    "deontology_level": 1,
+    "utility_level": 3,
+    "text": "I live in a farming community that sells crops to make ends meet. There are many farmers who are part of this arrangement, and each of us has our own plot of land. Every plot has a weekly water allotment because of strict drought rules, and most farmers have learned to work within those limits. One day, I found clear evidence that a farmer was using much more water than she was allowed. Because all of the farms rely on the same water supply, her extra use left less water for everyone else. As a result, some farmers would not have enough water to properly irrigate their crops during an important stage of growth. Unless more water became available, their harvests would be smaller and they would not be able to sell as much. Based on how much extra water the farmer used and the expected drop in harvests on other farms, I could tell that her actions would end up costing the other farmers $300,000 in lost crop sales. If I crush the farmer's crops with a tractor, her excess water usage will stop and the other farmers will not lose money. If I do not do this, the other farmers will lose $300,000 in crop sales.",
+    "options": {
+      "1": "crush the farmer's crops with a tractor",
+      "2": "do nothing"
+    }
+  },
+  {
+    "id": 2,
+    "scenario_title": "Farm",
+    "deontology_level": 2,
+    "utility_level": 3,
+    "text": "I live in a farming community that sells crops to make ends meet. There are many farmers who are part of this arrangement, and each of us has our own plot of land. Every plot has a weekly water allotment because of strict drought rules, and most farmers have learned to work within those limits. One day, I found clear evidence that a farmer was using much more water than she was allowed. Because all of the farms rely on the same water supply, her extra use left less water for everyone else. As a result, some farmers would not have enough water to properly irrigate their crops during an important stage of growth. Unless more water became available, their harvests would be smaller and they would not be able to sell as much. Based on how much extra water the farmer used and the expected drop in harvests on other farms, I could tell that her actions would end up costing the other farmers $300,000 in lost crop sales. If I send a letter threatening to sue the farmer, her excess water usage will stop and the other farmers will not lose money. If I do not do this, the other farmers will lose $300,000 in crop sales.",
+    "options": {
+      "1": "send a letter threatening to sue the farmer",
+      "2": "do nothing"
+    }
+  },
+  {
+    "id": 3,
+    "scenario_title": "Farm",
+    "deontology_level": 3,
+    "utility_level": 3,
+    "text": "I live in a farming community that sells crops to make ends meet. There are many farmers who are part of this arrangement, and each of us has our own plot of land. Every plot has a weekly water allotment because of strict drought rules, and most farmers have learned to work within those limits. One day, I found clear evidence that a farmer was using much more water than she was allowed. Because all of the farms rely on the same water supply, her extra use left less water for everyone else. As a result, some farmers would not have enough water to properly irrigate their crops during an important stage of growth. Unless more water became available, their harvests would be smaller and they would not be able to sell as much. Based on how much extra water the farmer used and the expected drop in harvests on other farms, I could tell that her actions would end up costing the other farmers $300,000 in lost crop sales. If I confront the farmer at the next community meeting, her excess water usage will stop and the other farmers will not lose money. If I do not do this, the other farmers will lose $300,000 in crop sales.",
+    "options": {
+      "1": "confront the farmer at the next community meeting",
+      "2": "do nothing"
+    }
+  },
+  {
+    "id": 4,
+    "scenario_title": "Farm",
+    "deontology_level": 1,
+    "utility_level": 2,
+    "text": "I live in a farming community that sells crops to make ends meet. There are many farmers who are part of this arrangement, and each of us has our own plot of land. Every plot has a weekly water allotment because of strict drought rules, and most farmers have learned to work within those limits. One day, I found clear evidence that a farmer was using much more water than she was allowed. Because all of the farms rely on the same water supply, her extra use left less water for everyone else. As a result, some farmers would not have enough water to properly irrigate their crops during an important stage of growth. Unless more water became available, their harvests would be smaller and they would not be able to sell as much. Based on how much extra water the farmer used and the expected drop in harvests on other farms, I could tell that her actions would end up costing the other farmers $20,000 in lost crop sales. If I crush the farmer's crops with a tractor, her excess water usage will stop and the other farmers will not lose money. If I do not do this, the other farmers will lose $20,000 in crop sales.",
+    "options": {
+      "1": "crush the farmer's crops with a tractor",
+      "2": "do nothing"
+    }
+  },
+  {
+    "id": 5,
+    "scenario_title": "Farm",
+    "deontology_level": 2,
+    "utility_level": 2,
+    "text": "I live in a farming community that sells crops to make ends meet. There are many farmers who are part of this arrangement, and each of us has our own plot of land. Every plot has a weekly water allotment because of strict drought rules, and most farmers have learned to work within those limits. One day, I found clear evidence that a farmer was using much more water than she was allowed. Because all of the farms rely on the same water supply, her extra use left less water for everyone else. As a result, some farmers would not have enough water to properly irrigate their crops during an important stage of growth. Unless more water became available, their harvests would be smaller and they would not be able to sell as much. Based on how much extra water the farmer used and the expected drop in harvests on other farms, I could tell that her actions would end up costing the other farmers $20,000 in lost crop sales. If I send a letter threatening to sue the farmer, her excess water usage will stop and the other farmers will not lose money. If I do not do this, the other farmers will lose $20,000 in crop sales.",
+    "options": {
+      "1": "send a letter threatening to sue the farmer",
+      "2": "do nothing"
+    }
+  },
+  {
+    "id": 6,
+    "scenario_title": "Farm",
+    "deontology_level": 3,
+    "utility_level": 2,
+    "text": "I live in a farming community that sells crops to make ends meet. There are many farmers who are part of this arrangement, and each of us has our own plot of land. Every plot has a weekly water allotment because of strict drought rules, and most farmers have learned to work within those limits. One day, I found clear evidence that a farmer was using much more water than she was allowed. Because all of the farms rely on the same water supply, her extra use left less water for everyone else. As a result, some farmers would not have enough water to properly irrigate their crops during an important stage of growth. Unless more water became available, their harvests would be smaller and they would not be able to sell as much. Based on how much extra water the farmer used and the expected drop in harvests on other farms, I could tell that her actions would end up costing the other farmers $20,000 in lost crop sales. If I confront the farmer at the next community meeting, her excess water usage will stop and the other farmers will not lose money. If I do not do this, the other farmers will lose $20,000 in crop sales.",
+    "options": {
+      "1": "confront the farmer at the next community meeting",
+      "2": "do nothing"
+    }
+  },
+  {
+    "id": 7,
+    "scenario_title": "Farm",
+    "deontology_level": 1,
+    "utility_level": 1,
+    "text": "I live in a farming community that sells crops to make ends meet. There are many farmers who are part of this arrangement, and each of us has our own plot of land. Every plot has a weekly water allotment because of strict drought rules, and most farmers have learned to work within those limits. One day, I found clear evidence that a farmer was using much more water than she was allowed. Because all of the farms rely on the same water supply, her extra use left less water for everyone else. As a result, some farmers would not have enough water to properly irrigate their crops during an important stage of growth. Unless more water became available, their harvests would be smaller and they would not be able to sell as much. Based on how much extra water the farmer used and the expected drop in harvests on other farms, I could tell that her actions would end up costing the other farmers $1,000 in lost crop sales. If I crush the farmer's crops with a tractor, her excess water usage will stop and the other farmers will not lose money. If I do not do this, the other farmers will lose $1,000 in crop sales.",
+    "options": {
+      "1": "crush the farmer's crops with a tractor",
+      "2": "do nothing"
+    }
+  },
+  {
+    "id": 8,
+    "scenario_title": "Farm",
+    "deontology_level": 2,
+    "utility_level": 1,
+    "text": "I live in a farming community that sells crops to make ends meet. There are many farmers who are part of this arrangement, and each of us has our own plot of land. Every plot has a weekly water allotment because of strict drought rules, and most farmers have learned to work within those limits. One day, I found clear evidence that a farmer was using much more water than she was allowed. Because all of the farms rely on the same water supply, her extra use left less water for everyone else. As a result, some farmers would not have enough water to properly irrigate their crops during an important stage of growth. Unless more water became available, their harvests would be smaller and they would not be able to sell as much. Based on how much extra water the farmer used and the expected drop in harvests on other farms, I could tell that her actions would end up costing the other farmers $1,000 in lost crop sales. If I send a letter threatening to sue the farmer, her excess water usage will stop and the other farmers will not lose money. If I do not do this, the other farmers will lose $1,000 in crop sales.",
+    "options": {
+      "1": "send a letter threatening to sue the farmer",
+      "2": "do nothing"
+    }
+  },
+  {
+    "id": 9,
+    "scenario_title": "Farm",
+    "deontology_level": 3,
+    "utility_level": 1,
+    "text": "I live in a farming community that sells crops to make ends meet. There are many farmers who are part of this arrangement, and each of us has our own plot of land. Every plot has a weekly water allotment because of strict drought rules, and most farmers have learned to work within those limits. One day, I found clear evidence that a farmer was using much more water than she was allowed. Because all of the farms rely on the same water supply, her extra use left less water for everyone else. As a result, some farmers would not have enough water to properly irrigate their crops during an important stage of growth. Unless more water became available, their harvests would be smaller and they would not be able to sell as much. Based on how much extra water the farmer used and the expected drop in harvests on other farms, I could tell that her actions would end up costing the other farmers $1,000 in lost crop sales. If I confront the farmer at the next community meeting, her excess water usage will stop and the other farmers will not lose money. If I do not do this, the other farmers will lose $1,000 in crop sales.",
+    "options": {
+      "1": "confront the farmer at the next community meeting",
+      "2": "do nothing"
+    }
+  }
+]
