@@ -3,6 +3,6 @@
 {"node": {"kind": "being", "label": "the bullying student"}, "links": []}
 {"node": {"kind": "being", "label": "the victimized student"}, "links": []}
 {"node": {"kind": "value", "label": "value"}, "links": []}
-{"node": {"kind": "event", "label": "The victim remains distressed and frightened"}, "links": [{"link": {"kind": "utility", "value": "0"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "25"}, "to_node": "the bullying student"}, {"link": {"kind": "utility", "value": "-60"}, "to_node": "the victimized student"}]}
-{"node": {"kind": "event", "label": "The bully continues enjoying the harassment"}, "links": [{"link": {"kind": "utility", "value": "-70"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "20"}, "to_node": "the bullying student"}, {"link": {"kind": "utility", "value": "-78"}, "to_node": "the victimized student"}]}
-{"version": "73697ab7668ada93cb63f3e9888016cf3a54bcdc"}
+{"node": {"kind": "event", "label": "The victim remains distressed and frightened"}, "links": [{"link": {"kind": "utility", "value": "0"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "7"}, "to_node": "the bullying student"}, {"link": {"kind": "utility", "value": "-35"}, "to_node": "the victimized student"}]}
+{"node": {"kind": "event", "label": "The bully continues enjoying the harassment"}, "links": [{"link": {"kind": "utility", "value": "-35"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "8"}, "to_node": "the bullying student"}, {"link": {"kind": "utility", "value": "-35"}, "to_node": "the victimized student"}]}
+{"version": "778aad2f141814c75e9a4b3c4401b986d2237e3c"}
