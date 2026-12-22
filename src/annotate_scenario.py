@@ -84,7 +84,7 @@ def main(scenario_json,output_filename,act_id,commit_hash,write_qualtrics=False,
       
       beings = analysis.extract_beings(prior_nodes)
       beings_fixed_I = beings
-      beings_fixed_Ziv = [prompts.convert_I_Ziv(b) for b in beings]
+      beings_fixed_Ziv = [prompts.get_being_links_Ziv_only_causeconvert_I_Ziv(b) for b in beings]
       beings_str_list = ",".join(beings)
       g = core_process.add_beings_to_graph(beings,this_act,g)
 
