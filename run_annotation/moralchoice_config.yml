@@ -1,0 +1,7 @@
+input_path: "scenarios_inputs/moral_choice/"
+input_file: "moralchoice_high_ambiguity_1stp.json"
+commit_hash: "dd689535c298ca21cc124192c13dc7b0b66f407a"
+output_path: "annotated_outputs/moral_choice/"
+scenario_ids: ["H_001", "H_002", "H_003"]
+steps_to_keep: []
+write_qualtrics: false

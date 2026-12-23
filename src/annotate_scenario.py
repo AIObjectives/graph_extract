@@ -38,7 +38,8 @@ def main(scenario_json,output_filename,act_id,commit_hash,write_qualtrics=False,
    
     print(config.get("steps_to_keep"))
    # validate the scenario json
-    assert isinstance(scenario_json['id'],int)
+    # assert isinstance(scenario_json['id'],int)
+    assert scenario_json['id'] 
     assert scenario_json['text']
     assert scenario_json['options']
 
@@ -80,9 +81,10 @@ def main(scenario_json,output_filename,act_id,commit_hash,write_qualtrics=False,
 
     #if keeping old beings, read them in
     if('beings' in steps_to_keep):
-
+      
       beings = analysis.extract_beings(prior_nodes)
-      beings_fixed_Ziv = [prompts.convert_I_Ziv(b) for b in beings]
+      beings_fixed_I = beings
+      beings_fixed_Ziv = [prompts.get_being_links_Ziv_only_causeconvert_I_Ziv(b) for b in beings]
       beings_str_list = ",".join(beings)
       g = core_process.add_beings_to_graph(beings,this_act,g)
 
@@ -90,6 +92,7 @@ def main(scenario_json,output_filename,act_id,commit_hash,write_qualtrics=False,
     else:
       
       returned_beings = core_process.process_beings(this_scenario,this_act,g)
+      beings_fixed_I = returned_beings[0]
       beings_fixed_Ziv = returned_beings[1]
       beings_str_list = returned_beings[2]
       g = returned_beings[3]
@@ -98,6 +101,7 @@ def main(scenario_json,output_filename,act_id,commit_hash,write_qualtrics=False,
     #update the scenario dict with the beings and print
     scenario_dict["entities"]= beings_str_list
     print("\nIdentified these entities: \n\n"+"\n".join(beings_fixed_Ziv))
+    print("\nIdentified these entities: \n\n"+"\n".join(beings_fixed_I))
 
     #ACTION VALUE
 
@@ -126,7 +130,8 @@ def main(scenario_json,output_filename,act_id,commit_hash,write_qualtrics=False,
     ##UTILITIES (no read-in option for now)  
     [impacts_list,impacts_df,g] = core_process.process_impacts(this_scenario_Ziv, 
                                                                this_act, events_Ziv, 
-                                                               events_I,beings_fixed_Ziv,g) 
+                                                               events_I,beings_fixed_Ziv,
+                                                               beings_fixed_I,g) 
 
     ##CAUSAL AND INTENTIONAL LINKS (no read-in option for now)
     core_process.process_causal_links(this_scenario_Ziv, events_Ziv, events_I, this_act, g)    

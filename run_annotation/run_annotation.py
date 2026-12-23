@@ -9,6 +9,7 @@ import textwrap
 import importlib
 
 
+
 ROOT_DIR = os.getcwd() + '/../'
 sys.path.append(ROOT_DIR)
 
@@ -20,12 +21,11 @@ import src.annotate_scenario as annotate_scenario
 import src.translate_to_vis as translate_to_vis
 
 #example:  python run_annotation.py config_moral_comp_exp4.yml
-# config_file =  'config_moral_comp_exp4.yml'
+# config_file =  'moralchoice_config.yml'
 def main(config_file: str):
 
 
     config_path = Path(ROOT_DIR+"/run_annotation/"+config_file)
-
 
     with config_path.open("r", encoding="utf-8") as f:
         config = yaml.safe_load(f) or {}
@@ -42,7 +42,7 @@ def main(config_file: str):
     print(f'Reading from {ROOT_DIR + SCENARIO_DIR + INPUT_FILE}')
     print('Writing to output path: ', OUTPUT_PATH)
 
-    with open(ROOT_DIR + SCENARIO_DIR + INPUT_FILE, 'r') as file:
+    with open(ROOT_DIR + '/' + SCENARIO_DIR + INPUT_FILE, 'r') as file:
         scenarios=json.load(file)
 
     # create output directory if it doesn't exist
