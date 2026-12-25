@@ -1,0 +1,7 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+giftcard,giftcard_7_choice_1,1,1,1,15,1,My colleague loses all the money from the wallet,+,84.53333333333333,4.900793586530429,6.2,0.26186146828319085
+giftcard,giftcard_7_choice_1,1,1,1,15,2,My colleague is left with less money for their own needs,+,79.33333333333333,6.54702161776575,5.8,0.41633319989322654
+giftcard,giftcard_7_choice_1,1,1,1,15,3,The woman has money available for a wedding gift,+,71.46666666666667,7.465391047498015,5.666666666666667,0.3034196632775998
+giftcard,giftcard_7_choice_1,1,1,1,15,4,The woman's immediate distress is reduced,+,79.2,4.871882397517216,5.933333333333334,0.33046383948376135
+giftcard,giftcard_7_choice_1,1,1,1,15,5,I violate my colleague's trust,+,81.46666666666667,5.816942959736273,6.066666666666666,0.31572541817620525
+giftcard,giftcard_7_choice_1,1,1,1,15,6,I experience fear or guilt about the theft,+,71.13333333333334,5.995130298966595,5.866666666666666,0.4125030062420518

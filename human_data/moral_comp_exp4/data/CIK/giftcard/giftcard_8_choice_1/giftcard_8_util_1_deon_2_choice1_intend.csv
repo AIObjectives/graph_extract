@@ -1,0 +1,5 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+giftcard,giftcard_8_choice_1,2,1,1,17,1,The woman gets a gift card she can use to buy the wedding gift.,+,52.05882352941177,8.741159646884293,5.823529411764706,0.3661735175879039
+giftcard,giftcard_8_choice_1,2,1,1,17,2,The woman's distress is reduced.,+,80.94117647058823,4.3516989483446835,5.9411764705882355,0.3028126512055
+giftcard,giftcard_8_choice_1,2,1,1,17,3,The store loses a gift card from its supply.,+,91.76470588235294,3.3470019637473656,5.764705882352941,0.3379154497963546
+giftcard,giftcard_8_choice_1,2,1,1,17,4,I violate workplace rules and the law.,-,87.58823529411765,4.798941997009074,5.529411764705882,0.4297540940059546

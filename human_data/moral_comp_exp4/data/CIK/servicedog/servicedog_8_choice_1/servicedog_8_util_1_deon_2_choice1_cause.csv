@@ -1,0 +1,6 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+servicedog,servicedog_8_choice_1,2,1,1,17,1,Train staff are deceived about my dog's status,+,75.47058823529412,3.4832769044506904,6.470588235294118,0.25892377737733835
+servicedog,servicedog_8_choice_1,2,1,1,17,2,I violate the train's dog policy,+,90.0,3.4374665773776236,6.705882352941177,0.18717532443173318
+servicedog,servicedog_8_choice_1,2,1,1,17,3,Other passengers and staff are around a non-service dog presented as a service dog,+,88.17647058823529,3.658426307168521,6.529411764705882,0.21209125149788172
+servicedog,servicedog_8_choice_1,2,1,1,17,4,I take the dog to a hiking area,+,87.88235294117646,2.192705743484212,6.588235294117647,0.19286583895005882
+servicedog,servicedog_8_choice_1,2,1,1,17,5,My dog gets relief from being cooped up,+,89.3529411764706,2.19448033589656,6.529411764705882,0.19398391115107233

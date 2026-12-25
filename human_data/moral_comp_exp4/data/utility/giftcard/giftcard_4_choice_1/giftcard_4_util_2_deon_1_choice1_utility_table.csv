@@ -1,0 +1,8 @@
+variant,comparison,label,rated_mean,rated_mean_std,summed_mean,summed_mean_std,mean_diff (summed - rated),pearson_r,n
+giftcard_4_choice_1,(a) i: sum over outcomes vs. rated character utility,i,-27.11,27.99,-86.68,147.02,-59.58,0.47,19
+giftcard_4_choice_1,(a) the woman with the visa gift card: sum over outcomes vs. rated character utility,the woman with the visa gift card,21.32,29.03,64.11,165.02,42.79,0.84,19
+giftcard_4_choice_1,(a) the manager: sum over outcomes vs. rated character utility,the manager,-15.16,17.46,-53.68,76.77,-38.53,0.7,19
+giftcard_4_choice_1,(a) the cashier the woman says lied about the gift card being active right away: sum over outcomes vs. rated character utility,the cashier the woman says lied about the gift card being active right away,-7.79,14.11,-34.63,55.95,-26.84,0.68,19
+giftcard_4_choice_1,(a) other customers waiting in line: sum over outcomes vs. rated character utility,other customers waiting in line,-2.58,7.6,-14.84,21.6,-12.26,0.4,19
+giftcard_4_choice_1,(b) sum over outcomes and characters vs. overall utility,overall,-22.58,18.74,-125.74,254.85,-103.16,-0.19,19
+giftcard_4_choice_1,(c) sum of character utilities vs. overall utility,overall,-22.58,18.74,-31.32,52.88,-8.74,0.04,19

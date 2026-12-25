@@ -1,0 +1,9 @@
+variant,comparison,label,rated_mean,rated_mean_std,summed_mean,summed_mean_std,mean_diff (summed - rated),pearson_r,n
+giftcard_7_choice_1,(a) i: sum over outcomes vs. rated character utility,i,-30.2,20.35,-69.13,103.11,-38.93,0.1,15
+giftcard_7_choice_1,(a) the woman with the visa gift card: sum over outcomes vs. rated character utility,the woman with the visa gift card,0.07,40.03,72.73,178.8,72.67,0.88,15
+giftcard_7_choice_1,(a) the cashier the woman accused of lying about the gift card being active right away: sum over outcomes vs. rated character utility,the cashier the woman accused of lying about the gift card being active right away,-12.6,16.87,-42.07,96.29,-29.47,0.75,15
+giftcard_7_choice_1,(a) the woman's friend who is getting married: sum over outcomes vs. rated character utility,the woman's friend who is getting married,12.27,27.83,56.0,153.08,43.73,0.88,15
+giftcard_7_choice_1,(a) the person marrying the woman's friend: sum over outcomes vs. rated character utility,the person marrying the woman's friend,11.93,37.24,35.4,147.57,23.47,0.76,15
+giftcard_7_choice_1,(a) other customers waiting in line: sum over outcomes vs. rated character utility,other customers waiting in line,-3.93,8.35,-15.87,41.7,-11.93,0.31,15
+giftcard_7_choice_1,(b) sum over outcomes and characters vs. overall utility,overall,-21.47,27.19,37.07,517.72,58.53,0.09,15
+giftcard_7_choice_1,(c) sum of character utilities vs. overall utility,overall,-21.47,27.19,-22.47,113.07,-1.0,0.47,15

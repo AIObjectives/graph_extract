@@ -1,0 +1,7 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+brother,brother_8_choice_1,2,1,1,20,1,My parents see my brother's private chat history,+,87.15,3.2889568014957664,5.75,0.4095890109545626
+brother,brother_8_choice_1,2,1,1,20,2,My brother's privacy is violated,+,91.95,2.074246851269154,5.6,0.47239590889088157
+brother,brother_8_choice_1,2,1,1,20,3,My brother feels exposed and embarrassed,+,86.3,3.053987901951014,6.1,0.22826577307580465
+brother,brother_8_choice_1,2,1,1,20,4,My parents learn about my brother's complaints and struggles at school,+,90.9,2.8890901864191014,5.95,0.38026998719054167
+brother,brother_8_choice_1,2,1,1,20,5,My parents become better informed about how to support my brother,+,83.75,3.8681390874682875,6.1,0.29824045403173033
+brother,brother_8_choice_1,2,1,1,20,6,Trust between my brother and my parents is damaged,+,63.6,7.049225414708229,5.2,0.4078183290065372

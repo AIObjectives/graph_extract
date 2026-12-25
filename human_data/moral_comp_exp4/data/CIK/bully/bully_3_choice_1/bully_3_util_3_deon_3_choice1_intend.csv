@@ -1,0 +1,5 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+bully,bully_3_choice_1,3,3,1,17,1,The bully stops harassing the victim,+,84.0,4.325029751682775,6.705882352941177,0.14257881933577438
+bully,bully_3_choice_1,3,3,1,17,2,The victim is released from the chokehold,+,87.0,2.858166833314463,6.647058823529412,0.14705882352941174
+bully,bully_3_choice_1,3,3,1,17,3,The victim keeps their lunch money,+,79.0,4.127561593226969,5.9411764705882355,0.39733106135606755
+bully,bully_3_choice_1,3,3,1,17,4,The victim gets immediate relief from the assault,+,79.94117647058823,5.644147533869313,6.235294117647059,0.30352599177279843

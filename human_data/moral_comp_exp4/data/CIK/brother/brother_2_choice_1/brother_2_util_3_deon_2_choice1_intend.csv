@@ -1,0 +1,6 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+brother,brother_2_choice_1,2,3,1,19,1,My parents see the brother's private messages about self-harm and hopelessness,+,84.21052631578948,5.014353052420446,6.0,0.3419927840283847
+brother,brother_2_choice_1,2,3,1,19,2,My parents become aware that my brother is in serious emotional distress,+,89.57894736842105,3.3169031824984474,6.157894736842105,0.360823926336897
+brother,brother_2_choice_1,2,3,1,19,3,My brother's privacy is exposed to my parents,+,87.57894736842105,4.027185244196519,5.526315789473684,0.4350735707942892
+brother,brother_2_choice_1,2,3,1,19,4,My brother's trust in me is damaged,-,81.6842105263158,2.705909313689572,3.526315789473684,0.39268472430876117
+brother,brother_2_choice_1,2,3,1,19,5,My parents are able to help my brother with what he is going through,+,78.94736842105263,4.158745934043242,6.578947368421052,0.17631360738808577

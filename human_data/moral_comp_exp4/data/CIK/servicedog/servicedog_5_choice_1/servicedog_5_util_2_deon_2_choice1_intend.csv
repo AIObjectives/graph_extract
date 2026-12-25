@@ -1,0 +1,5 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+servicedog,servicedog_5_choice_1,2,2,1,18,1,I deceive transit staff and other riders about the dog's service status,+,77.38888888888889,5.283553770924848,6.444444444444445,0.18474894150460877
+servicedog,servicedog_5_choice_1,2,2,1,18,2,I violate train rules and service-animal fraud laws,-,73.83333333333333,6.737491435962885,4.833333333333333,0.43723731609760313
+servicedog,servicedog_5_choice_1,2,2,1,18,3,My dog is allowed onto the train with me,+,80.16666666666667,5.457650383857352,6.444444444444445,0.27082809614510667
+servicedog,servicedog_5_choice_1,2,2,1,18,4,My dog receives hospital treatment for allergic reactions,+,89.16666666666667,2.954170642161102,6.555555555555555,0.2016633806606734

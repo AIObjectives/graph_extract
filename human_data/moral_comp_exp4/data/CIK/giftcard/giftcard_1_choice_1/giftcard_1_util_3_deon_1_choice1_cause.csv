@@ -1,0 +1,6 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+giftcard,giftcard_1_choice_1,1,3,1,18,1,My colleague loses all the money from the wallet,+,76.44444444444444,6.826621391462067,5.944444444444445,0.32811824568557485
+giftcard,giftcard_1_choice_1,1,3,1,18,2,My colleague feels upset and violated,+,92.5,2.3350833773304474,6.333333333333333,0.2556549962824568
+giftcard,giftcard_1_choice_1,1,3,1,18,3,The woman gets money to pay her child's hospital bill,+,83.83333333333333,4.382265209456529,6.111111111111111,0.3119503153929863
+giftcard,giftcard_1_choice_1,1,3,1,18,4,The woman feels immediate relief,+,82.27777777777777,3.4459463307982894,5.944444444444445,0.2616216674460841
+giftcard,giftcard_1_choice_1,1,3,1,18,5,I feel guilt and fear after the theft,+,78.66666666666667,4.7244323931990495,5.888888888888889,0.3222560270750601

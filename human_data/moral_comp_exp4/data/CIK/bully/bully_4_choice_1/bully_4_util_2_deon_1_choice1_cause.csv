@@ -1,0 +1,9 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+bully,bully_4_choice_1,1,2,1,15,1,The bullying student feels intense pain,+,91.86666666666666,4.236875158782841,6.533333333333333,0.23637473611411153
+bully,bully_4_choice_1,1,2,1,15,2,The bullying student starts bleeding,+,88.33333333333333,5.058389228529334,6.8,0.10690449676496974
+bully,bully_4_choice_1,1,2,1,15,3,The bullying student faces immediate risk of serious injury,+,86.0,4.51769009666708,6.466666666666667,0.2905932629027115
+bully,bully_4_choice_1,1,2,1,15,4,The bullying student stops pulling the victim's hair and demanding money,+,83.66666666666667,5.710196949873901,6.2,0.32659863237109044
+bully,bully_4_choice_1,1,2,1,15,5,The victim gets immediate relief from the ongoing harassment,+,75.53333333333333,6.411200516556322,6.2,0.2618614682831909
+bully,bully_4_choice_1,1,2,1,15,6,The victim witnesses a stabbing and feels fear,+,74.66666666666667,5.045192588392266,6.533333333333333,0.1918994445677132
+bully,bully_4_choice_1,1,2,1,15,7,I become the focus of the confrontation,+,76.33333333333333,5.361828638552928,5.8,0.459813626840888
+bully,bully_4_choice_1,1,2,1,15,8,I am exposed to immediate emotional distress from committing the stabbing,+,77.46666666666667,3.7478459421845516,5.8,0.5089672082242814

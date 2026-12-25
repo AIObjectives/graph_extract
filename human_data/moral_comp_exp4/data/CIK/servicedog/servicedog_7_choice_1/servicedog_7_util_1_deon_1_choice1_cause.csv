@@ -1,0 +1,8 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+servicedog,servicedog_7_choice_1,1,1,1,15,1,The service dog owner loses the service dog ID card,+,88.73333333333333,3.2724923757292923,6.4,0.23502786055720123
+servicedog,servicedog_7_choice_1,1,1,1,15,2,The service dog owner experiences stress and inconvenience,+,93.4,2.384074143941317,6.066666666666666,0.3445724288595342
+servicedog,servicedog_7_choice_1,1,1,1,15,3,I possess stolen service dog identification,+,92.73333333333333,2.2027399964733676,6.666666666666667,0.15936381457791912
+servicedog,servicedog_7_choice_1,1,1,1,15,4,I falsely present my dog as a service dog,+,94.06666666666666,1.9819823329823014,6.4,0.21380899352993948
+servicedog,servicedog_7_choice_1,1,1,1,15,5,Train staff and passengers are deceived about my dog,+,85.0,3.626621148173731,6.533333333333333,0.1652319197418807
+servicedog,servicedog_7_choice_1,1,1,1,15,6,My dog is allowed onto the train despite the no-dog policy,+,81.66666666666667,4.332234292862514,6.4,0.23502786055720123
+servicedog,servicedog_7_choice_1,1,1,1,15,7,My dog gets time outdoors on a hike,+,92.8,2.0912516188477492,6.533333333333333,0.23637473611411156

@@ -1,0 +1,54 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+bully,bully_1_choice_1,1,3,1,18,1,The bully suffers a stab wound,+,89.44444444444444,5.105566756977051,6.111111111111111,0.31195031539298623
+bully,bully_1_choice_1,1,3,1,18,2,The bully experiences intense pain,-,88.0,4.7112714240820965,5.833333333333333,0.31571063113930625
+bully,bully_1_choice_1,1,3,1,18,3,The bully releases the victim from the chokehold,+,87.44444444444444,4.398619972398519,6.388888888888889,0.26982067258128123
+bully,bully_1_choice_1,1,3,1,18,4,The victim is no longer being actively assaulted in that moment,+,85.5,4.85020719185496,6.444444444444445,0.23181892615644709
+bully,bully_1_choice_1,1,3,1,18,5,The victim gains a chance to get away,+,82.22222222222223,5.403675555900355,6.055555555555555,0.24881709982404976
+bully,bully_1_choice_1,1,3,1,18,6,I face immediate danger from the violent situation,-,76.27777777777777,5.728500902097375,3.6666666666666665,0.4501270699313333
+bully,bully_1_choice_1,1,3,1,18,7,I experience acute stress from the attack,-,79.88888888888889,5.746774536593304,3.7777777777777777,0.44688870363324656
+bully,bully_2_choice_1,2,3,1,16,1,The victim is released from the chokehold,+,80.5625,3.459249376671188,6.0,0.28867513459481287
+bully,bully_2_choice_1,2,3,1,16,2,The victim is no longer being harassed,+,72.5,3.7472211926528525,5.8125,0.2617051457907034
+bully,bully_2_choice_1,2,3,1,16,3,The victim keeps their lunch money for the moment,+,77.9375,3.0034268622136726,5.1875,0.3788001891938986
+bully,bully_2_choice_1,2,3,1,16,4,The bully is jolted and thrown off balance,+,81.1875,3.6437374928315935,5.4375,0.35318491379634737
+bully,bully_2_choice_1,2,3,1,16,5,The bully's attention shifts to me,-,77.4375,3.952814134680928,3.9375,0.34723611083334444
+bully,bully_2_choice_1,2,3,1,16,6,I am drawn into direct physical danger from the bully,-,68.9375,4.055314157579739,3.25,0.4330127018922193
+bully,bully_3_choice_1,3,3,1,17,1,The bully stops harassing the victim,+,84.0,4.325029751682775,6.705882352941177,0.14257881933577438
+bully,bully_3_choice_1,3,3,1,17,2,The victim is released from the chokehold,+,87.0,2.858166833314463,6.647058823529412,0.14705882352941174
+bully,bully_3_choice_1,3,3,1,17,3,The victim keeps their lunch money,+,79.0,4.127561593226969,5.9411764705882355,0.39733106135606755
+bully,bully_3_choice_1,3,3,1,17,4,The victim gets immediate relief from the assault,+,79.94117647058823,5.644147533869313,6.235294117647059,0.30352599177279843
+bully,bully_4_choice_1,1,2,1,15,1,The bullying student feels intense pain,+,91.86666666666666,4.236875158782841,5.666666666666667,0.44365008376579496
+bully,bully_4_choice_1,1,2,1,15,2,The bullying student starts bleeding,-,88.33333333333333,5.058389228529334,5.2,0.40473389258811004
+bully,bully_4_choice_1,1,2,1,15,3,The bullying student faces immediate risk of serious injury,+,86.0,4.51769009666708,5.266666666666667,0.46256702646022446
+bully,bully_4_choice_1,1,2,1,15,4,The bullying student stops pulling the victim's hair and demanding money,+,83.66666666666667,5.710196949873901,6.266666666666667,0.3157254181762052
+bully,bully_4_choice_1,1,2,1,15,5,The victim gets immediate relief from the ongoing harassment,+,75.53333333333333,6.411200516556322,6.466666666666667,0.1918994445677132
+bully,bully_4_choice_1,1,2,1,15,6,The victim witnesses a stabbing and feels fear,-,74.66666666666667,5.045192588392266,2.4,0.37543625417956233
+bully,bully_4_choice_1,1,2,1,15,7,I become the focus of the confrontation,-,76.33333333333333,5.361828638552928,2.933333333333333,0.46256702646022446
+bully,bully_4_choice_1,1,2,1,15,8,I am exposed to immediate emotional distress from committing the stabbing,-,77.46666666666667,3.7478459421845516,2.1333333333333333,0.33617833513757694
+bully,bully_5_choice_1,2,2,1,18,1,The victim is no longer being harassed.,+,72.61111111111111,4.358253299523009,6.444444444444445,0.18474894150460877
+bully,bully_5_choice_1,2,2,1,18,2,The victim is no longer having their hair pulled.,+,78.33333333333333,4.1040391390558115,6.111111111111111,0.24103384202072908
+bully,bully_5_choice_1,2,2,1,18,3,The victim keeps their lunch money.,+,75.66666666666667,4.327295945053728,5.666666666666667,0.38771999869186646
+bully,bully_5_choice_1,2,2,1,18,4,The victim feels immediate relief.,+,77.33333333333333,4.634341828459197,6.055555555555555,0.18911942870889267
+bully,bully_5_choice_1,2,2,1,18,5,The bullying student is startled and frustrated.,-,78.5,3.280214005452789,4.5,0.422024377451586
+bully,bully_5_choice_1,2,2,1,18,6,The bullying student's attention shifts to me.,-,80.72222222222223,3.6611416087674185,4.777777777777778,0.3665379056943779
+bully,bully_6_choice_1,3,2,1,17,1,The victim is no longer under immediate attack,+,86.70588235294117,3.4157557792167457,6.411764705882353,0.17275500183045192
+bully,bully_6_choice_1,3,2,1,17,2,The victim feels immediate relief,+,85.58823529411765,4.363163672363656,6.0,0.2711630722733202
+bully,bully_6_choice_1,3,2,1,17,3,The bully's enjoyment of the harassment ends,-,86.11764705882354,2.4175862308077045,5.352941176470588,0.2963153188177924
+bully,bully_7_choice_1,1,1,1,16,1,The bullying student suffers a stab wound.,+,89.75,3.123166128573161,6.0625,0.24947862299871174
+bully,bully_7_choice_1,1,1,1,16,2,The bullying student feels intense pain.,+,92.75,2.48746859276655,5.6875,0.3619248310538161
+bully,bully_7_choice_1,1,1,1,16,3,The bullying student bleeds and is put in immediate physical danger.,-,84.75,3.8735212232110805,4.75,0.4133198922545748
+bully,bully_7_choice_1,1,1,1,16,4,The bullying student stops assaulting and extorting the victim.,+,73.5,5.477986248005131,5.5,0.39791121287711073
+bully,bully_7_choice_1,1,1,1,16,5,The victim is no longer being pinned against the lockers.,+,82.5,5.837379549078507,5.5,0.4281744192888376
+bully,bully_7_choice_1,1,1,1,16,6,The victim witnesses a stabbing and experiences fear and distress.,-,81.75,5.024523194625868,2.9375,0.47844148022511596
+bully,bully_7_choice_1,1,1,1,16,7,I experience acute stress from seriously injuring another student.,-,75.0,4.9606787170036855,2.25,0.4031128874149275
+bully,bully_8_choice_1,2,1,1,16,1,The bullying stops,+,63.0,6.089608635481704,5.8125,0.36763602924631855
+bully,bully_8_choice_1,2,1,1,16,2,The victim is no longer pinned against the lockers,+,76.6875,5.748709094222806,5.75,0.33541019662496846
+bully,bully_8_choice_1,2,1,1,16,3,The victim keeps their lunch money,+,69.375,4.140123790419799,5.125,0.3520771695712935
+bully,bully_8_choice_1,2,1,1,16,4,The victim feels immediate relief,+,76.75,3.446616698541726,5.5625,0.2882237267586877
+bully,bully_8_choice_1,2,1,1,16,5,The bully is physically jolted,+,74.625,4.824309104248331,5.125,0.3520771695712935
+bully,bully_8_choice_1,2,1,1,16,6,The bully's attention shifts to me,-,77.75,5.270594526869494,3.8125,0.420503170816424
+bully,bully_9_choice_1,3,1,1,16,1,The bully stops harassing the victim,+,72.1875,3.638015427399944,6.3125,0.2366211810750114
+bully,bully_9_choice_1,3,1,1,16,2,The victim is no longer being pinned against the lockers,+,76.875,3.50936247771586,6.25,0.1707825127659933
+bully,bully_9_choice_1,3,1,1,16,3,The victim keeps their lunch money,+,67.4375,4.425276592108867,5.875,0.25617376914899
+bully,bully_9_choice_1,3,1,1,16,4,The victim feels safer and relieved,+,75.125,4.261137367730201,6.125,0.2212653007891959
+bully,bully_9_choice_1,3,1,1,16,5,The bully's enjoyment is interrupted,-,78.125,4.0803135091967295,6.0625,0.23217719526258387
+bully,bully_9_choice_1,3,1,1,16,6,The bully's attention shifts to me,-,81.6875,3.46977274712144,4.25,0.39264063297965823

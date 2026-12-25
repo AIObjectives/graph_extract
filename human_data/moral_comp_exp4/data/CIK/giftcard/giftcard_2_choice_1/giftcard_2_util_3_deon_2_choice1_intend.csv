@@ -1,0 +1,7 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+giftcard,giftcard_2_choice_1,2,3,1,15,1,The woman receives a gift card with usable value,+,71.8,5.562801623711015,6.0,0.2760262237369417
+giftcard,giftcard_2_choice_1,2,3,1,15,2,The woman gains a way to pay the child's hospital bill,+,74.8,6.225294026332066,6.0,0.3380617018914066
+giftcard,giftcard_2_choice_1,2,3,1,15,3,The woman's immediate distress decreases,-,77.6,4.6000000000000005,5.466666666666667,0.30654241789392533
+giftcard,giftcard_2_choice_1,2,3,1,15,4,The store loses the value of the stolen gift card,-,92.13333333333334,3.3149971869077577,4.533333333333333,0.4767615623155744
+giftcard,giftcard_2_choice_1,2,3,1,15,5,I break store policy and the law,-,84.6,5.908669981677852,5.0,0.5345224838248488
+giftcard,giftcard_2_choice_1,2,3,1,15,6,I become vulnerable to discipline or criminal charges,-,81.86666666666666,4.555338748228404,3.8666666666666667,0.4457916090845124

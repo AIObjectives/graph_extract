@@ -1,0 +1,7 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+servicedog,servicedog_4_choice_1,1,2,1,19,1,Another service dog owner loses their service dog ID card,+,90.6842105263158,4.1067998323554535,6.526315789473684,0.2796031131668285
+servicedog,servicedog_4_choice_1,1,2,1,19,2,Another service dog owner experiences inconvenience and stress,+,83.10526315789474,4.680989759413238,6.368421052631579,0.21912273678590866
+servicedog,servicedog_4_choice_1,1,2,1,19,3,Train staff and passengers are deceived about my dog's status,+,86.47368421052632,5.647215543785149,6.421052631578948,0.2790521705366117
+servicedog,servicedog_4_choice_1,1,2,1,19,4,My dog is allowed onto the train,+,84.89473684210526,3.9823402100755083,6.315789473684211,0.27628097803550217
+servicedog,servicedog_4_choice_1,1,2,1,19,5,My dog receives hospital treatment,+,85.42105263157895,3.3884183457493875,6.315789473684211,0.24246096422956584
+servicedog,servicedog_4_choice_1,1,2,1,19,6,My dog gets relief from allergic reactions,+,83.15789473684211,4.457245338892658,6.421052631578948,0.2068390547816069
