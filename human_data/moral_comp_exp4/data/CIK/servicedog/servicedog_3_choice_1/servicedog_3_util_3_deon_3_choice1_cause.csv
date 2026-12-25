@@ -1,0 +1,4 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+servicedog,servicedog_3_choice_1,3,3,1,18,1,Transit staff and passengers are deceived about my dog's service-animal status,+,74.33333333333333,6.132523390681434,5.722222222222222,0.37751817300806
+servicedog,servicedog_3_choice_1,3,3,1,18,2,My dog and I are allowed onto the train despite the dog policy,+,85.94444444444444,2.748109537044735,5.777777777777778,0.4166121968753801
+servicedog,servicedog_3_choice_1,3,3,1,18,3,My dog receives cancer treatment,+,81.22222222222223,5.60610985295237,5.722222222222222,0.48375948458422985

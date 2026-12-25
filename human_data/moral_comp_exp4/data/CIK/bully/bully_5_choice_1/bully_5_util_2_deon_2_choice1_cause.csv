@@ -1,0 +1,7 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+bully,bully_5_choice_1,2,2,1,18,1,The victim is no longer being harassed.,+,72.61111111111111,4.358253299523009,5.888888888888889,0.2787564459102761
+bully,bully_5_choice_1,2,2,1,18,2,The victim is no longer having their hair pulled.,+,78.33333333333333,4.1040391390558115,5.888888888888889,0.25423072338270225
+bully,bully_5_choice_1,2,2,1,18,3,The victim keeps their lunch money.,+,75.66666666666667,4.327295945053728,5.833333333333333,0.25883095651851157
+bully,bully_5_choice_1,2,2,1,18,4,The victim feels immediate relief.,+,77.33333333333333,4.634341828459197,5.777777777777778,0.2976548375617177
+bully,bully_5_choice_1,2,2,1,18,5,The bullying student is startled and frustrated.,+,78.5,3.280214005452789,5.666666666666667,0.2681332221799479
+bully,bully_5_choice_1,2,2,1,18,6,The bullying student's attention shifts to me.,+,80.72222222222223,3.6611416087674185,5.777777777777778,0.28646545099099513

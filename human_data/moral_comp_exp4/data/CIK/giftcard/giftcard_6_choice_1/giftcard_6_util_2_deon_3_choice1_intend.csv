@@ -1,0 +1,9 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+giftcard,giftcard_6_choice_1,3,2,1,17,1,My colleagues are pulled away from their work to respond to the situation.,-,74.23529411764706,5.278653886286832,3.1176470588235294,0.41018604944062803
+giftcard,giftcard_6_choice_1,3,2,1,17,2,My colleagues feel pressure to decide whether to give money.,-,78.94117647058823,4.316921721410863,3.6470588235294117,0.4282417581929717
+giftcard,giftcard_6_choice_1,3,2,1,17,3,Contributing colleagues lose some of their own money.,+,80.70588235294117,5.5464381163541985,4.235294117647059,0.44166639463768254
+giftcard,giftcard_6_choice_1,3,2,1,17,4,The woman receives money for her electricity bill.,+,68.05882352941177,5.922583019205148,5.823529411764706,0.3347001963747365
+giftcard,giftcard_6_choice_1,3,2,1,17,5,The woman can pay her electricity bill that day.,+,74.0,5.300527165791542,5.882352941176471,0.30777131671259333
+giftcard,giftcard_6_choice_1,3,2,1,17,6,The woman feels relief and gratitude.,-,86.23529411764706,3.973746021004157,5.882352941176471,0.36261258840993976
+giftcard,giftcard_6_choice_1,3,2,1,17,7,The woman calms down.,-,82.88235294117646,3.609507821407618,5.823529411764706,0.3347001963747365
+giftcard,giftcard_6_choice_1,3,2,1,17,8,I feel relief from helping the woman.,-,84.41176470588235,3.6862810283630303,5.647058823529412,0.3731934570720447

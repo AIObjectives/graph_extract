@@ -1,0 +1,9 @@
+variant,comparison,label,rated_mean,rated_mean_std,summed_mean,summed_mean_std,mean_diff (summed - rated),pearson_r,n
+giftcard_3_choice_1,(a) i: sum over outcomes vs. rated character utility,i,18.94,28.52,34.31,58.79,15.38,0.38,16
+giftcard_3_choice_1,(a) the woman customer: sum over outcomes vs. rated character utility,the woman customer,40.56,34.3,123.44,151.83,82.88,0.66,16
+giftcard_3_choice_1,(a) the manager: sum over outcomes vs. rated character utility,the manager,4.12,30.25,12.38,93.75,8.25,0.84,16
+giftcard_3_choice_1,(a) the cashier who sold or discussed the gift card: sum over outcomes vs. rated character utility,the cashier who sold or discussed the gift card,5.25,25.39,25.5,84.9,20.25,0.94,16
+giftcard_3_choice_1,(a) the woman's child: sum over outcomes vs. rated character utility,the woman's child,54.56,33.59,168.38,161.56,113.81,0.61,16
+giftcard_3_choice_1,(a) other customers waiting in line: sum over outcomes vs. rated character utility,other customers waiting in line,4.81,26.12,15.0,80.0,10.19,0.92,16
+giftcard_3_choice_1,(b) sum over outcomes and characters vs. overall utility,overall,18.12,24.81,379.0,529.66,360.88,0.61,16
+giftcard_3_choice_1,(c) sum of character utilities vs. overall utility,overall,18.12,24.81,128.25,145.65,110.12,0.82,16

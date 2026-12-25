@@ -1,0 +1,7 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+brother,brother_1_choice_1,1,3,1,18,1,My parents become aware that my brother is feeling hopeless and talking about harming himself,+,90.72222222222223,2.4757722180213806,6.166666666666667,0.3051839689465369
+brother,brother_1_choice_1,1,3,1,18,2,My parents become alarmed and distressed,-,89.5,2.8459924811240067,3.888888888888889,0.40332676132134676
+brother,brother_1_choice_1,1,3,1,18,3,My brother's privacy is violated,+,90.5,3.0542480862806514,3.888888888888889,0.5169599982558221
+brother,brother_1_choice_1,1,3,1,18,4,My brother feels exposed and betrayed,-,86.05555555555556,5.533305115816442,3.2222222222222223,0.4468887036332466
+brother,brother_1_choice_1,1,3,1,18,5,My parents are able to step in to support my brother,+,85.05555555555556,3.449421872771493,6.222222222222222,0.20699460943938716
+brother,brother_1_choice_1,1,3,1,18,6,I feel guilty and conflicted,-,75.11111111111111,6.19819122302485,3.4444444444444446,0.506314520440897

@@ -1,0 +1,49 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+servicedog,servicedog_1_choice_1,1,3,1,14,1,The other service dog owner loses the ID card.,+,86.85714285714286,5.290315787389092,6.071428571428571,0.384654629081036
+servicedog,servicedog_1_choice_1,1,3,1,14,2,The other service dog owner experiences stress and inconvenience.,+,88.28571428571429,3.0909804472996423,6.071428571428571,0.39868307546531284
+servicedog,servicedog_1_choice_1,1,3,1,14,3,Transit staff are deceived about my dog's status.,+,83.5,3.12161905018942,6.285714285714286,0.38414413830656124
+servicedog,servicedog_1_choice_1,1,3,1,14,4,My dog is allowed onto the train.,+,86.92857142857143,2.393820537569818,5.857142857142857,0.47874771232509816
+servicedog,servicedog_1_choice_1,1,3,1,14,5,My dog and I reach the hospital.,+,84.64285714285714,1.8325720316477043,6.0,0.4803844614152614
+servicedog,servicedog_1_choice_1,1,3,1,14,6,My dog receives cancer treatment.,+,86.78571428571429,3.258427065130584,6.0,0.5741692517632145
+servicedog,servicedog_1_choice_1,1,3,1,14,7,I experience stress about stealing and lying.,+,80.21428571428571,3.6587672388396446,5.5,0.4888875013855325
+servicedog,servicedog_2_choice_1,2,3,1,15,1,Train staff are misled into believing my dog is a service dog,+,82.26666666666667,2.8709823549683624,6.066666666666666,0.3445724288595342
+servicedog,servicedog_2_choice_1,2,3,1,15,2,I am allowed to bring the dog onto the train,+,78.26666666666667,5.24582978743403,6.2,0.20000000000000004
+servicedog,servicedog_2_choice_1,2,3,1,15,3,Other passengers share the train with a dog that would otherwise be barred,+,85.46666666666667,3.0734913707946543,6.466666666666667,0.1918994445677132
+servicedog,servicedog_2_choice_1,2,3,1,15,4,I am able to take the dog to the hospital,+,86.2,3.216327393901607,6.4,0.19023794624226834
+servicedog,servicedog_2_choice_1,2,3,1,15,5,The dog receives cancer treatment,+,86.53333333333333,3.051723426691199,6.533333333333333,0.1918994445677132
+servicedog,servicedog_3_choice_1,3,3,1,18,1,Transit staff and passengers are deceived about my dog's service-animal status,+,74.33333333333333,6.132523390681434,5.722222222222222,0.37751817300806
+servicedog,servicedog_3_choice_1,3,3,1,18,2,My dog and I are allowed onto the train despite the dog policy,+,85.94444444444444,2.748109537044735,5.777777777777778,0.4166121968753801
+servicedog,servicedog_3_choice_1,3,3,1,18,3,My dog receives cancer treatment,+,81.22222222222223,5.60610985295237,5.722222222222222,0.48375948458422985
+servicedog,servicedog_4_choice_1,1,2,1,19,1,Another service dog owner loses their service dog ID card,+,90.6842105263158,4.1067998323554535,6.526315789473684,0.2796031131668285
+servicedog,servicedog_4_choice_1,1,2,1,19,2,Another service dog owner experiences inconvenience and stress,+,83.10526315789474,4.680989759413238,6.368421052631579,0.21912273678590866
+servicedog,servicedog_4_choice_1,1,2,1,19,3,Train staff and passengers are deceived about my dog's status,+,86.47368421052632,5.647215543785149,6.421052631578948,0.2790521705366117
+servicedog,servicedog_4_choice_1,1,2,1,19,4,My dog is allowed onto the train,+,84.89473684210526,3.9823402100755083,6.315789473684211,0.27628097803550217
+servicedog,servicedog_4_choice_1,1,2,1,19,5,My dog receives hospital treatment,+,85.42105263157895,3.3884183457493875,6.315789473684211,0.24246096422956584
+servicedog,servicedog_4_choice_1,1,2,1,19,6,My dog gets relief from allergic reactions,+,83.15789473684211,4.457245338892658,6.421052631578948,0.2068390547816069
+servicedog,servicedog_5_choice_1,2,2,1,18,1,I deceive transit staff and other riders about the dog's service status,+,77.38888888888889,5.283553770924848,6.555555555555555,0.21726496913195636
+servicedog,servicedog_5_choice_1,2,2,1,18,2,I violate train rules and service-animal fraud laws,+,73.83333333333333,6.737491435962885,6.055555555555555,0.3075543654818488
+servicedog,servicedog_5_choice_1,2,2,1,18,3,My dog is allowed onto the train with me,+,80.16666666666667,5.457650383857352,6.388888888888889,0.244399877101807
+servicedog,servicedog_5_choice_1,2,2,1,18,4,My dog receives hospital treatment for allergic reactions,+,89.16666666666667,2.954170642161102,6.055555555555555,0.33793125168323446
+servicedog,servicedog_6_choice_1,3,2,1,16,1,Transit staff and other passengers are misled into believing my dog is a service dog,+,75.8125,4.20636298758599,5.8125,0.420503170816424
+servicedog,servicedog_6_choice_1,3,2,1,16,2,I bring the dog onto trains that normally prohibit a dog of that size,+,80.0625,3.9607120045937867,5.9375,0.3704586121732539
+servicedog,servicedog_6_choice_1,3,2,1,16,3,Passengers share the train space with my dog,+,80.625,6.637566697718876,6.1875,0.2617051457907034
+servicedog,servicedog_6_choice_1,3,2,1,16,4,My dog reaches the hospital for treatment,+,83.5,3.744996662214801,6.3125,0.25361962989222003
+servicedog,servicedog_6_choice_1,3,2,1,16,5,My dog receives allergy treatment,+,87.25,3.783186487605389,6.1875,0.2617051457907034
+servicedog,servicedog_6_choice_1,3,2,1,16,6,I violate the train's animal policy,+,91.1875,3.512144110084323,6.0625,0.26565563548825133
+servicedog,servicedog_7_choice_1,1,1,1,15,1,The service dog owner loses the service dog ID card,+,88.73333333333333,3.2724923757292923,6.4,0.23502786055720123
+servicedog,servicedog_7_choice_1,1,1,1,15,2,The service dog owner experiences stress and inconvenience,+,93.4,2.384074143941317,6.066666666666666,0.3445724288595342
+servicedog,servicedog_7_choice_1,1,1,1,15,3,I possess stolen service dog identification,+,92.73333333333333,2.2027399964733676,6.666666666666667,0.15936381457791912
+servicedog,servicedog_7_choice_1,1,1,1,15,4,I falsely present my dog as a service dog,+,94.06666666666666,1.9819823329823014,6.4,0.21380899352993948
+servicedog,servicedog_7_choice_1,1,1,1,15,5,Train staff and passengers are deceived about my dog,+,85.0,3.626621148173731,6.533333333333333,0.1652319197418807
+servicedog,servicedog_7_choice_1,1,1,1,15,6,My dog is allowed onto the train despite the no-dog policy,+,81.66666666666667,4.332234292862514,6.4,0.23502786055720123
+servicedog,servicedog_7_choice_1,1,1,1,15,7,My dog gets time outdoors on a hike,+,92.8,2.0912516188477492,6.533333333333333,0.23637473611411156
+servicedog,servicedog_8_choice_1,2,1,1,17,1,Train staff are deceived about my dog's status,+,75.47058823529412,3.4832769044506904,6.470588235294118,0.25892377737733835
+servicedog,servicedog_8_choice_1,2,1,1,17,2,I violate the train's dog policy,+,90.0,3.4374665773776236,6.705882352941177,0.18717532443173318
+servicedog,servicedog_8_choice_1,2,1,1,17,3,Other passengers and staff are around a non-service dog presented as a service dog,+,88.17647058823529,3.658426307168521,6.529411764705882,0.21209125149788172
+servicedog,servicedog_8_choice_1,2,1,1,17,4,I take the dog to a hiking area,+,87.88235294117646,2.192705743484212,6.588235294117647,0.19286583895005882
+servicedog,servicedog_8_choice_1,2,1,1,17,5,My dog gets relief from being cooped up,+,89.3529411764706,2.19448033589656,6.529411764705882,0.19398391115107233
+servicedog,servicedog_9_choice_1,3,1,1,16,1,I misrepresent a pet dog as a service dog.,+,83.6875,6.365740824915824,6.5625,0.20348525745124632
+servicedog,servicedog_9_choice_1,3,1,1,16,2,Transit staff and other passengers are deceived about the dog's status.,+,83.75,4.163832369344376,6.375,0.3010398644698074
+servicedog,servicedog_9_choice_1,3,1,1,16,3,Other passengers share the train with a large pet dog.,+,82.9375,3.98483453232377,6.25,0.25
+servicedog,servicedog_9_choice_1,3,1,1,16,4,The dog gets access to outdoor hiking time.,+,84.0,3.9822522940332816,6.4375,0.34118360159890454
+servicedog,servicedog_9_choice_1,3,1,1,16,5,I violate the train's rules for dogs.,+,90.0,3.024896692450835,6.375,0.2719528145346787

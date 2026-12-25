@@ -1,0 +1,7 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+brother,brother_5_choice_1,2,2,1,16,1,My brother loses privacy over private messages,+,83.0625,4.230315935798019,5.125,0.46435439052516775
+brother,brother_5_choice_1,2,2,1,16,2,My brother feels exposed and upset,+,84.6875,2.3268697678784402,5.75,0.2327373340628157
+brother,brother_5_choice_1,2,2,1,16,3,My brother's trust in me is harmed,+,82.0625,2.8099062113648325,5.5625,0.31581574269395335
+brother,brother_5_choice_1,2,2,1,16,4,My parents become concerned about my brother's wellbeing,+,88.875,2.03280389282062,5.75,0.25
+brother,brother_5_choice_1,2,2,1,16,5,My parents gain information that can help them support my brother,+,80.625,5.299272748846455,5.875,0.25617376914899
+brother,brother_5_choice_1,2,2,1,16,6,Tension rises between my brother and the rest of the family,+,70.5,3.4713109915419564,5.0,0.2041241452319315

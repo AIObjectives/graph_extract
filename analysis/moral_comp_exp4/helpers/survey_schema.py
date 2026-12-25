@@ -17,6 +17,13 @@ import pandas as pd
 CIK_COLUMNS = {"Cause": "cause", "Intend": "intend", "Know": "know"}
 # CIK column prefix -> letter in the annotator's b_link value (e.g. "C+I-K+")
 CIK_ANNOT = {"cause": "C", "intend": "I", "know": "K"}
+# Utility rating columns in a cleaned dataframe
+UTIL_PATTERN = r"overall_utility|char_\d+_utility|char_\d+_outcome_\d+"
+
+
+def variant_id(util: int, deon: int) -> int:
+    """Scenario JSON layout: ids 1-3 = utility 3, 4-6 = utility 2, 7-9 = utility 1."""
+    return (3 - util) * 3 + deon
 
 def survey_dims(clean: pd.DataFrame) -> Dict[str, int]:
     """Number of characters and outcomes, read from the column names."""
