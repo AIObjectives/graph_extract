@@ -1,5 +1,0 @@
-scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
-brother,brother_3_choice_1,3,3,1,15,1,My parents become alarmed about my brother's safety and mental health,+,92.26666666666667,3.0417204822375594,5.2,0.4700557211144025
-brother,brother_3_choice_1,3,3,1,15,2,My brother's private messages are no longer fully private from the family,+,77.2,6.624773131784895,5.866666666666666,0.30654241789392533
-brother,brother_3_choice_1,3,3,1,15,3,My parents give my brother more attention and support,+,88.86666666666666,3.462543335354281,6.133333333333334,0.27371634025142694
-brother,brother_3_choice_1,3,3,1,15,4,I experience stress from revealing my brother's private distress,+,76.26666666666667,5.472412775668661,5.266666666666667,0.3581256319421556

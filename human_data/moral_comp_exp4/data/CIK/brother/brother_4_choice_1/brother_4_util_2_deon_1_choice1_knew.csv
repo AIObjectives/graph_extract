@@ -1,7 +1,0 @@
-scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,prob_sem,know_mean,know_sem
-brother,brother_4_choice_1,1,2,1,13,1,my brother's private messages become known to my parents,+,82.6923076923077,4.809691891865273,5.384615384615385,0.3846153846153847
-brother,brother_4_choice_1,1,2,1,13,2,My brother's privacy is violated,+,88.07692307692308,4.027886030874264,6.076923076923077,0.38333118942887323
-brother,brother_4_choice_1,1,2,1,13,3,My parents learn that my brother feels stressed and overwhelmed,+,90.46153846153847,4.240548139180838,6.230769230769231,0.2808833628231621
-brother,brother_4_choice_1,1,2,1,13,4,My brother feels betrayed by me,+,83.0,4.756911301275769,5.3076923076923075,0.4441155916843275
-brother,brother_4_choice_1,1,2,1,13,5,My brother feels embarrassed that personal feelings were shared,+,89.07692307692308,3.6941768773014863,5.3076923076923075,0.2627423273322974
-brother,brother_4_choice_1,1,2,1,13,6,My parents are able to support my brother with what he is going through,+,85.53846153846153,4.942769109459596,5.846153846153846,0.3728984505704868

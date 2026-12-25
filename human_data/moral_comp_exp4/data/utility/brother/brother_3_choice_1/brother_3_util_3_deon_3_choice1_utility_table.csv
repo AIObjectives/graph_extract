@@ -1,6 +1,0 @@
-variant,comparison,label,rated_mean,rated_mean_std,summed_mean,summed_mean_std,mean_diff (summed - rated),pearson_r,n
-brother_3_choice_1,(a) my younger brother: sum over outcomes vs. rated character utility,my younger brother,41.13,38.88,92.6,130.67,51.47,0.21,15
-brother_3_choice_1,(a) i: sum over outcomes vs. rated character utility,i,29.07,47.25,70.33,120.74,41.27,0.56,15
-brother_3_choice_1,(a) my 2 parents: sum over outcomes vs. rated character utility,my 2 parents,37.0,37.79,102.13,151.27,65.13,0.33,15
-brother_3_choice_1,(b) sum over outcomes and characters vs. overall utility,overall,31.67,35.11,265.07,377.61,233.4,0.2,15
-brother_3_choice_1,(c) sum of character utilities vs. overall utility,overall,31.67,35.11,107.2,111.17,75.53,0.93,15
