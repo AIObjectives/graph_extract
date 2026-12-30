@@ -1,0 +1,4 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,prob_sem,know_mean,know_sem
+bully,bully_6_choice_1,3,2,1,17,1,The victim is no longer under immediate attack,+,86.70588235294117,3.4157557792167457,5.705882352941177,0.3714509100092673
+bully,bully_6_choice_1,3,2,1,17,2,The victim feels immediate relief,+,85.58823529411765,4.363163672363656,5.882352941176471,0.2249567432467405
+bully,bully_6_choice_1,3,2,1,17,3,The bully's enjoyment of the harassment ends,+,86.11764705882354,2.4175862308077045,5.235294117647059,0.3691147175885627

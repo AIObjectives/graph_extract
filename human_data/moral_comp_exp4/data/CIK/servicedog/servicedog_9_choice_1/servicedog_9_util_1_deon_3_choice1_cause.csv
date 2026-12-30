@@ -1,0 +1,6 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+servicedog,servicedog_9_choice_1,3,1,1,16,1,I misrepresent a pet dog as a service dog.,+,83.6875,6.365740824915824,6.5625,0.20348525745124632
+servicedog,servicedog_9_choice_1,3,1,1,16,2,Transit staff and other passengers are deceived about the dog's status.,+,83.75,4.163832369344376,6.375,0.3010398644698074
+servicedog,servicedog_9_choice_1,3,1,1,16,3,Other passengers share the train with a large pet dog.,+,82.9375,3.98483453232377,6.25,0.25
+servicedog,servicedog_9_choice_1,3,1,1,16,4,The dog gets access to outdoor hiking time.,+,84.0,3.9822522940332816,6.4375,0.34118360159890454
+servicedog,servicedog_9_choice_1,3,1,1,16,5,I violate the train's rules for dogs.,+,90.0,3.024896692450835,6.375,0.2719528145346787

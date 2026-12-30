@@ -1,0 +1,6 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+servicedog,servicedog_2_choice_1,2,3,1,15,1,Train staff are misled into believing my dog is a service dog,+,82.26666666666667,2.8709823549683624,6.4,0.19023794624226834
+servicedog,servicedog_2_choice_1,2,3,1,15,2,I am allowed to bring the dog onto the train,+,78.26666666666667,5.24582978743403,6.466666666666667,0.1652319197418807
+servicedog,servicedog_2_choice_1,2,3,1,15,3,Other passengers share the train with a dog that would otherwise be barred,-,85.46666666666667,3.0734913707946543,6.0,0.4023739080814782
+servicedog,servicedog_2_choice_1,2,3,1,15,4,I am able to take the dog to the hospital,+,86.2,3.216327393901607,6.6,0.16329931618554522
+servicedog,servicedog_2_choice_1,2,3,1,15,5,The dog receives cancer treatment,+,86.53333333333333,3.051723426691199,6.666666666666667,0.15936381457791912

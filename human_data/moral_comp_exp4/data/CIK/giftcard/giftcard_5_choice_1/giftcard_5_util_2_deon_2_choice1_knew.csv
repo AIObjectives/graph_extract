@@ -1,0 +1,8 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,prob_sem,know_mean,know_sem
+giftcard,giftcard_5_choice_1,2,2,1,13,1,The woman receives a gift card with funds she can use toward her electricity bill.,+,58.23076923076923,9.261966511958411,4.846153846153846,0.5412018184411649
+giftcard,giftcard_5_choice_1,2,2,1,13,2,The woman feels immediate relief and distress decreases.,+,75.53846153846153,7.97963383953285,5.769230769230769,0.342574082458651
+giftcard,giftcard_5_choice_1,2,2,1,13,3,The confrontation at the customer service area de-escalates.,-,70.6923076923077,7.817128313455878,5.076923076923077,0.4593967401838184
+giftcard,giftcard_5_choice_1,2,2,1,13,4,The store loses the value of the stolen gift card.,+,81.46153846153847,6.692528731981833,5.230769230769231,0.5207716926048691
+giftcard,giftcard_5_choice_1,2,2,1,13,5,The store's gift card inventory no longer matches its records.,+,74.0,6.307301426287734,5.076923076923077,0.4865042554105199
+giftcard,giftcard_5_choice_1,2,2,1,13,6,I break workplace rules and commit theft.,+,85.53846153846153,5.567321531358735,5.769230769230769,0.302846456692762
+giftcard,giftcard_5_choice_1,2,2,1,13,7,I face immediate stress from hiding the theft.,+,83.15384615384616,3.964338069761578,4.3076923076923075,0.45832212645434556

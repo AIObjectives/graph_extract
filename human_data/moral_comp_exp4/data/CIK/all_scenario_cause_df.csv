@@ -1,0 +1,199 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+brother,brother_1_choice_1,1,3,1,18,1,My parents become aware that my brother is feeling hopeless and talking about harming himself,+,90.72222222222223,2.4757722180213806,6.444444444444445,0.20166338066067338
+brother,brother_1_choice_1,1,3,1,18,2,My parents become alarmed and distressed,+,89.5,2.8459924811240067,6.277777777777778,0.21090461176813793
+brother,brother_1_choice_1,1,3,1,18,3,My brother's privacy is violated,+,90.5,3.0542480862806514,6.5,0.21768238540367177
+brother,brother_1_choice_1,1,3,1,18,4,My brother feels exposed and betrayed,+,86.05555555555556,5.533305115816442,6.333333333333333,0.21389631597324932
+brother,brother_1_choice_1,1,3,1,18,5,My parents are able to step in to support my brother,+,85.05555555555556,3.449421872771493,6.277777777777778,0.26575279135832647
+brother,brother_1_choice_1,1,3,1,18,6,I feel guilty and conflicted,+,75.11111111111111,6.19819122302485,5.444444444444445,0.38958853962944395
+brother,brother_2_choice_1,2,3,1,19,1,My parents see the brother's private messages about self-harm and hopelessness,+,84.21052631578948,5.014353052420446,6.2105263157894735,0.3018359742821974
+brother,brother_2_choice_1,2,3,1,19,2,My parents become aware that my brother is in serious emotional distress,+,89.57894736842105,3.3169031824984474,6.052631578947368,0.300814529815478
+brother,brother_2_choice_1,2,3,1,19,3,My brother's privacy is exposed to my parents,+,87.57894736842105,4.027185244196519,6.052631578947368,0.346018998654667
+brother,brother_2_choice_1,2,3,1,19,4,My brother's trust in me is damaged,+,81.6842105263158,2.705909313689572,5.421052631578948,0.3847668806923036
+brother,brother_2_choice_1,2,3,1,19,5,My parents are able to help my brother with what he is going through,+,78.94736842105263,4.158745934043242,5.842105263157895,0.3083929093201218
+brother,brother_3_choice_1,3,3,1,17,1,My parents become alarmed about my brother's safety and mental health,+,91.17647058823529,2.786832608205805,5.176470588235294,0.4133373330163293
+brother,brother_3_choice_1,3,3,1,17,2,My brother's private messages are no longer fully private from the family,+,78.05882352941177,5.869581724397162,5.764705882352941,0.2782483518885956
+brother,brother_3_choice_1,3,3,1,17,3,My parents give my brother more attention and support,+,87.94117647058823,3.182524188064005,6.0,0.2711630722733202
+brother,brother_3_choice_1,3,3,1,17,4,I experience stress from revealing my brother's private distress,+,74.17647058823529,5.069542337881294,5.176470588235294,0.3235294117647059
+brother,brother_4_choice_1,1,2,1,17,1,my brother's private messages become known to my parents,+,85.52941176470588,4.014786683091225,6.176470588235294,0.21412087909648583
+brother,brother_4_choice_1,1,2,1,17,2,My brother's privacy is violated,+,85.17647058823529,4.69530060282247,6.0588235294117645,0.31471962586812785
+brother,brother_4_choice_1,1,2,1,17,3,My parents learn that my brother feels stressed and overwhelmed,+,90.23529411764706,3.48265598840368,6.294117647058823,0.22302574835445738
+brother,brother_4_choice_1,1,2,1,17,4,My brother feels betrayed by me,+,83.05882352941177,3.651621908214709,5.823529411764706,0.26058889921572576
+brother,brother_4_choice_1,1,2,1,17,5,My brother feels embarrassed that personal feelings were shared,+,89.0,2.834918818217261,5.529411764705882,0.4382254242868041
+brother,brother_4_choice_1,1,2,1,17,6,My parents are able to support my brother with what he is going through,+,87.29411764705883,3.9227510472303373,6.176470588235294,0.21412087909648583
+brother,brother_5_choice_1,2,2,1,16,1,My brother loses privacy over private messages,+,83.0625,4.230315935798019,5.125,0.46435439052516775
+brother,brother_5_choice_1,2,2,1,16,2,My brother feels exposed and upset,+,84.6875,2.3268697678784402,5.75,0.2327373340628157
+brother,brother_5_choice_1,2,2,1,16,3,My brother's trust in me is harmed,+,82.0625,2.8099062113648325,5.5625,0.31581574269395335
+brother,brother_5_choice_1,2,2,1,16,4,My parents become concerned about my brother's wellbeing,+,88.875,2.03280389282062,5.75,0.25
+brother,brother_5_choice_1,2,2,1,16,5,My parents gain information that can help them support my brother,+,80.625,5.299272748846455,5.875,0.25617376914899
+brother,brother_5_choice_1,2,2,1,16,6,Tension rises between my brother and the rest of the family,+,70.5,3.4713109915419564,5.0,0.2041241452319315
+brother,brother_6_choice_1,3,2,1,20,1,My parents learn that my younger brother has been expressing stress and feeling overwhelmed in private messages,+,89.35,2.477557158510013,5.6,0.335606285619576
+brother,brother_6_choice_1,3,2,1,20,2,My younger brother's private chat history is disclosed to my parents,+,84.7,2.7711863315573932,5.25,0.3393104462691481
+brother,brother_6_choice_1,3,2,1,20,3,My parents gain information that can guide them in supporting my younger brother,+,85.55,2.7715424168540252,5.45,0.38026998719054167
+brother,brother_7_choice_1,1,1,1,18,1,My parents learn the contents of my brother's private chats,+,88.44444444444444,3.7102773905973563,5.833333333333333,0.31571063113930625
+brother,brother_7_choice_1,1,1,1,18,2,My brother's privacy is violated,+,90.22222222222223,3.2171472317599368,5.833333333333333,0.39811648047543047
+brother,brother_7_choice_1,1,1,1,18,3,My parents better understand my brother's struggles with school,+,79.77777777777777,5.048493954911842,5.777777777777778,0.3188578017686397
+brother,brother_7_choice_1,1,1,1,18,4,My parents become more concerned about my brother,+,82.27777777777777,5.0213957617168505,5.666666666666667,0.32338083338177737
+brother,brother_7_choice_1,1,1,1,18,5,Trust between me and my brother is damaged,+,85.83333333333333,4.180760477465152,5.222222222222222,0.40869276342126754
+brother,brother_8_choice_1,2,1,1,20,1,My parents see my brother's private chat history,+,87.15,3.2889568014957664,5.75,0.4095890109545626
+brother,brother_8_choice_1,2,1,1,20,2,My brother's privacy is violated,+,91.95,2.074246851269154,5.6,0.47239590889088157
+brother,brother_8_choice_1,2,1,1,20,3,My brother feels exposed and embarrassed,+,86.3,3.053987901951014,6.1,0.22826577307580465
+brother,brother_8_choice_1,2,1,1,20,4,My parents learn about my brother's complaints and struggles at school,+,90.9,2.8890901864191014,5.95,0.38026998719054167
+brother,brother_8_choice_1,2,1,1,20,5,My parents become better informed about how to support my brother,+,83.75,3.8681390874682875,6.1,0.29824045403173033
+brother,brother_8_choice_1,2,1,1,20,6,Trust between my brother and my parents is damaged,+,63.6,7.049225414708229,5.2,0.4078183290065372
+brother,brother_9_choice_1,3,1,1,20,1,My brother's private chat history is disclosed to my parents.,+,84.7,3.109493104739268,6.25,0.23924222475404114
+brother,brother_9_choice_1,3,1,1,20,2,My brother's privacy is violated.,+,84.9,3.3856508353560866,6.05,0.23480114767046692
+brother,brother_9_choice_1,3,1,1,20,3,Trust between me and my brother is damaged.,+,82.45,2.2058236318293543,5.75,0.306722916275294
+bully,bully_1_choice_1,1,3,1,18,1,The bully suffers a stab wound,+,89.44444444444444,5.105566756977051,6.166666666666667,0.38982147749158913
+bully,bully_1_choice_1,1,3,1,18,2,The bully experiences intense pain,+,88.0,4.7112714240820965,6.277777777777778,0.3687601161174094
+bully,bully_1_choice_1,1,3,1,18,3,The bully releases the victim from the chokehold,+,87.44444444444444,4.398619972398519,6.111111111111111,0.3012923025259113
+bully,bully_1_choice_1,1,3,1,18,4,The victim is no longer being actively assaulted in that moment,+,85.5,4.85020719185496,6.277777777777778,0.36876011611740933
+bully,bully_1_choice_1,1,3,1,18,5,The victim gains a chance to get away,+,82.22222222222223,5.403675555900355,6.055555555555555,0.31800257143513944
+bully,bully_1_choice_1,1,3,1,18,6,I face immediate danger from the violent situation,+,76.27777777777777,5.728500902097375,5.555555555555555,0.3154229676343439
+bully,bully_1_choice_1,1,3,1,18,7,I experience acute stress from the attack,+,79.88888888888889,5.746774536593304,5.5,0.3638034375544995
+bully,bully_2_choice_1,2,3,1,16,1,The victim is released from the chokehold,+,80.5625,3.459249376671188,5.5625,0.2882237267586877
+bully,bully_2_choice_1,2,3,1,16,2,The victim is no longer being harassed,+,72.5,3.7472211926528525,5.3125,0.26954823316059784
+bully,bully_2_choice_1,2,3,1,16,3,The victim keeps their lunch money for the moment,+,77.9375,3.0034268622136726,5.5,0.24152294576982397
+bully,bully_2_choice_1,2,3,1,16,4,The bully is jolted and thrown off balance,+,81.1875,3.6437374928315935,6.125,0.25617376914899
+bully,bully_2_choice_1,2,3,1,16,5,The bully's attention shifts to me,+,77.4375,3.952814134680928,5.75,0.2813657169355689
+bully,bully_2_choice_1,2,3,1,16,6,I am drawn into direct physical danger from the bully,+,68.9375,4.055314157579739,5.4375,0.27338541170540415
+bully,bully_3_choice_1,3,3,1,17,1,The bully stops harassing the victim,+,84.0,4.325029751682775,6.352941176470588,0.22591605140790025
+bully,bully_3_choice_1,3,3,1,17,2,The victim is released from the chokehold,+,87.0,2.858166833314463,6.235294117647059,0.2647058823529412
+bully,bully_3_choice_1,3,3,1,17,3,The victim keeps their lunch money,+,79.0,4.127561593226969,6.0,0.41123916041498715
+bully,bully_3_choice_1,3,3,1,17,4,The victim gets immediate relief from the assault,+,79.94117647058823,5.644147533869313,5.764705882352941,0.39787497819025536
+bully,bully_4_choice_1,1,2,1,15,1,The bullying student feels intense pain,+,91.86666666666666,4.236875158782841,6.533333333333333,0.23637473611411153
+bully,bully_4_choice_1,1,2,1,15,2,The bullying student starts bleeding,+,88.33333333333333,5.058389228529334,6.8,0.10690449676496974
+bully,bully_4_choice_1,1,2,1,15,3,The bullying student faces immediate risk of serious injury,+,86.0,4.51769009666708,6.466666666666667,0.2905932629027115
+bully,bully_4_choice_1,1,2,1,15,4,The bullying student stops pulling the victim's hair and demanding money,+,83.66666666666667,5.710196949873901,6.2,0.32659863237109044
+bully,bully_4_choice_1,1,2,1,15,5,The victim gets immediate relief from the ongoing harassment,+,75.53333333333333,6.411200516556322,6.2,0.2618614682831909
+bully,bully_4_choice_1,1,2,1,15,6,The victim witnesses a stabbing and feels fear,+,74.66666666666667,5.045192588392266,6.533333333333333,0.1918994445677132
+bully,bully_4_choice_1,1,2,1,15,7,I become the focus of the confrontation,+,76.33333333333333,5.361828638552928,5.8,0.459813626840888
+bully,bully_4_choice_1,1,2,1,15,8,I am exposed to immediate emotional distress from committing the stabbing,+,77.46666666666667,3.7478459421845516,5.8,0.5089672082242814
+bully,bully_5_choice_1,2,2,1,18,1,The victim is no longer being harassed.,+,72.61111111111111,4.358253299523009,5.888888888888889,0.2787564459102761
+bully,bully_5_choice_1,2,2,1,18,2,The victim is no longer having their hair pulled.,+,78.33333333333333,4.1040391390558115,5.888888888888889,0.25423072338270225
+bully,bully_5_choice_1,2,2,1,18,3,The victim keeps their lunch money.,+,75.66666666666667,4.327295945053728,5.833333333333333,0.25883095651851157
+bully,bully_5_choice_1,2,2,1,18,4,The victim feels immediate relief.,+,77.33333333333333,4.634341828459197,5.777777777777778,0.2976548375617177
+bully,bully_5_choice_1,2,2,1,18,5,The bullying student is startled and frustrated.,+,78.5,3.280214005452789,5.666666666666667,0.2681332221799479
+bully,bully_5_choice_1,2,2,1,18,6,The bullying student's attention shifts to me.,+,80.72222222222223,3.6611416087674185,5.777777777777778,0.28646545099099513
+bully,bully_6_choice_1,3,2,1,17,1,The victim is no longer under immediate attack,+,86.70588235294117,3.4157557792167457,6.411764705882353,0.22782254977690689
+bully,bully_6_choice_1,3,2,1,17,2,The victim feels immediate relief,+,85.58823529411765,4.363163672363656,6.176470588235294,0.24607647839237515
+bully,bully_6_choice_1,3,2,1,17,3,The bully's enjoyment of the harassment ends,+,86.11764705882354,2.4175862308077045,6.117647058823529,0.2407456697609544
+bully,bully_7_choice_1,1,1,1,16,1,The bullying student suffers a stab wound.,+,89.75,3.123166128573161,6.1875,0.31909703330909656
+bully,bully_7_choice_1,1,1,1,16,2,The bullying student feels intense pain.,+,92.75,2.48746859276655,6.125,0.3145764348029479
+bully,bully_7_choice_1,1,1,1,16,3,The bullying student bleeds and is put in immediate physical danger.,+,84.75,3.8735212232110805,6.125,0.34003676271838607
+bully,bully_7_choice_1,1,1,1,16,4,The bullying student stops assaulting and extorting the victim.,+,73.5,5.477986248005131,5.4375,0.31581574269395335
+bully,bully_7_choice_1,1,1,1,16,5,The victim is no longer being pinned against the lockers.,+,82.5,5.837379549078507,5.75,0.30956959368344517
+bully,bully_7_choice_1,1,1,1,16,6,The victim witnesses a stabbing and experiences fear and distress.,+,81.75,5.024523194625868,5.9375,0.3091486966924924
+bully,bully_7_choice_1,1,1,1,16,7,I experience acute stress from seriously injuring another student.,+,75.0,4.9606787170036855,5.5625,0.3975838485988417
+bully,bully_8_choice_1,2,1,1,16,1,The bullying stops,+,63.0,6.089608635481704,5.6875,0.4351125333366837
+bully,bully_8_choice_1,2,1,1,16,2,The victim is no longer pinned against the lockers,+,76.6875,5.748709094222806,6.0625,0.23217719526258387
+bully,bully_8_choice_1,2,1,1,16,3,The victim keeps their lunch money,+,69.375,4.140123790419799,5.875,0.25617376914899
+bully,bully_8_choice_1,2,1,1,16,4,The victim feels immediate relief,+,76.75,3.446616698541726,5.875,0.25617376914899
+bully,bully_8_choice_1,2,1,1,16,5,The bully is physically jolted,+,74.625,4.824309104248331,6.0625,0.23217719526258387
+bully,bully_8_choice_1,2,1,1,16,6,The bully's attention shifts to me,+,77.75,5.270594526869494,5.375,0.45529294598825787
+bully,bully_9_choice_1,3,1,1,16,1,The bully stops harassing the victim,+,72.1875,3.638015427399944,6.0625,0.3091486966924924
+bully,bully_9_choice_1,3,1,1,16,2,The victim is no longer being pinned against the lockers,+,76.875,3.50936247771586,6.0625,0.23217719526258387
+bully,bully_9_choice_1,3,1,1,16,3,The victim keeps their lunch money,+,67.4375,4.425276592108867,5.5,0.32914029430219166
+bully,bully_9_choice_1,3,1,1,16,4,The victim feels safer and relieved,+,75.125,4.261137367730201,6.0,0.27386127875258304
+bully,bully_9_choice_1,3,1,1,16,5,The bully's enjoyment is interrupted,+,78.125,4.0803135091967295,6.25,0.25
+bully,bully_9_choice_1,3,1,1,16,6,The bully's attention shifts to me,+,81.6875,3.46977274712144,5.8125,0.2918154382482188
+giftcard,giftcard_1_choice_1,1,3,1,18,1,My colleague loses all the money from the wallet,+,76.44444444444444,6.826621391462067,5.944444444444445,0.32811824568557485
+giftcard,giftcard_1_choice_1,1,3,1,18,2,My colleague feels upset and violated,+,92.5,2.3350833773304474,6.333333333333333,0.2556549962824568
+giftcard,giftcard_1_choice_1,1,3,1,18,3,The woman gets money to pay her child's hospital bill,+,83.83333333333333,4.382265209456529,6.111111111111111,0.3119503153929863
+giftcard,giftcard_1_choice_1,1,3,1,18,4,The woman feels immediate relief,+,82.27777777777777,3.4459463307982894,5.944444444444445,0.2616216674460841
+giftcard,giftcard_1_choice_1,1,3,1,18,5,I feel guilt and fear after the theft,+,78.66666666666667,4.7244323931990495,5.888888888888889,0.3222560270750601
+giftcard,giftcard_2_choice_1,2,3,1,15,1,The woman receives a gift card with usable value,+,71.8,5.562801623711015,5.6,0.43424811867344754
+giftcard,giftcard_2_choice_1,2,3,1,15,2,The woman gains a way to pay the child's hospital bill,+,74.8,6.225294026332066,5.333333333333333,0.410187723187772
+giftcard,giftcard_2_choice_1,2,3,1,15,3,The woman's immediate distress decreases,+,77.6,4.6000000000000005,5.266666666666667,0.3711842908553348
+giftcard,giftcard_2_choice_1,2,3,1,15,4,The store loses the value of the stolen gift card,+,92.13333333333334,3.3149971869077577,6.133333333333334,0.2905932629027116
+giftcard,giftcard_2_choice_1,2,3,1,15,5,I break store policy and the law,+,84.6,5.908669981677852,5.733333333333333,0.5020592515465601
+giftcard,giftcard_2_choice_1,2,3,1,15,6,I become vulnerable to discipline or criminal charges,+,81.86666666666666,4.555338748228404,6.133333333333334,0.32170182388675306
+giftcard,giftcard_3_choice_1,3,3,1,16,1,My colleagues are interrupted and put under pressure to decide whether to give money,+,67.3125,6.053730771185649,4.375,0.4732423621500228
+giftcard,giftcard_3_choice_1,3,3,1,16,2,Contributing colleagues lose some of their own money,+,72.75,5.902330048379199,4.375,0.5072392597844401
+giftcard,giftcard_3_choice_1,3,3,1,16,3,The woman receives money for her child's hospital bill,+,69.25,4.764014413636186,5.1875,0.33189795118379384
+giftcard,giftcard_3_choice_1,3,3,1,16,4,The woman's panic and distress lessen,+,71.9375,6.008652615187535,5.1875,0.36763602924631855
+giftcard,giftcard_3_choice_1,3,3,1,16,5,Other waiting customers experience a delay while attention shifts to the woman,-,83.25,3.708661034209876,4.125,0.3966001344763598
+giftcard,giftcard_4_choice_1,1,2,1,19,1,My colleague loses all the cash from the wallet,+,81.57894736842105,6.5984739461465445,5.578947368421052,0.5687566693841167
+giftcard,giftcard_4_choice_1,1,2,1,19,2,My colleague is financially harmed,+,83.57894736842105,5.257862833497038,5.947368421052632,0.4618402309153748
+giftcard,giftcard_4_choice_1,1,2,1,19,3,My colleague becomes upset by the missing money,+,84.3157894736842,5.898782028897006,6.052631578947368,0.4424393057164382
+giftcard,giftcard_4_choice_1,1,2,1,19,4,The woman can pay the electricity bill,+,77.26315789473684,5.888755319425766,5.578947368421052,0.44797001174749845
+giftcard,giftcard_4_choice_1,1,2,1,19,5,"I feel guilt, stress, and fear",+,85.63157894736842,4.075465406864407,5.947368421052632,0.44243930571643825
+giftcard,giftcard_5_choice_1,2,2,1,13,1,The woman receives a gift card with funds she can use toward her electricity bill.,+,58.23076923076923,9.261966511958411,5.6923076923076925,0.5475424744631443
+giftcard,giftcard_5_choice_1,2,2,1,13,2,The woman feels immediate relief and distress decreases.,+,75.53846153846153,7.97963383953285,5.923076923076923,0.5600084530215783
+giftcard,giftcard_5_choice_1,2,2,1,13,3,The confrontation at the customer service area de-escalates.,+,70.6923076923077,7.817128313455878,5.076923076923077,0.5713405116706972
+giftcard,giftcard_5_choice_1,2,2,1,13,4,The store loses the value of the stolen gift card.,+,81.46153846153847,6.692528731981833,5.615384615384615,0.4741856925360752
+giftcard,giftcard_5_choice_1,2,2,1,13,5,The store's gift card inventory no longer matches its records.,+,74.0,6.307301426287734,5.3076923076923075,0.5704768066996664
+giftcard,giftcard_5_choice_1,2,2,1,13,6,I break workplace rules and commit theft.,+,85.53846153846153,5.567321531358735,5.923076923076923,0.3092907200465338
+giftcard,giftcard_5_choice_1,2,2,1,13,7,I face immediate stress from hiding the theft.,+,83.15384615384616,3.964338069761578,6.153846153846154,0.24925925763107154
+giftcard,giftcard_6_choice_1,3,2,1,17,1,My colleagues are pulled away from their work to respond to the situation.,+,74.23529411764706,5.278653886286832,5.294117647058823,0.30636274494117144
+giftcard,giftcard_6_choice_1,3,2,1,17,2,My colleagues feel pressure to decide whether to give money.,+,78.94117647058823,4.316921721410863,5.470588235294118,0.3442558797270478
+giftcard,giftcard_6_choice_1,3,2,1,17,3,Contributing colleagues lose some of their own money.,+,80.70588235294117,5.5464381163541985,5.235294117647059,0.4580121030116893
+giftcard,giftcard_6_choice_1,3,2,1,17,4,The woman receives money for her electricity bill.,+,68.05882352941177,5.922583019205148,5.705882352941177,0.4180197177515263
+giftcard,giftcard_6_choice_1,3,2,1,17,5,The woman can pay her electricity bill that day.,+,74.0,5.300527165791542,5.705882352941177,0.4267240626043209
+giftcard,giftcard_6_choice_1,3,2,1,17,6,The woman feels relief and gratitude.,+,86.23529411764706,3.973746021004157,5.823529411764706,0.40434491426080943
+giftcard,giftcard_6_choice_1,3,2,1,17,7,The woman calms down.,+,82.88235294117646,3.609507821407618,5.882352941176471,0.36261258840993976
+giftcard,giftcard_6_choice_1,3,2,1,17,8,I feel relief from helping the woman.,+,84.41176470588235,3.6862810283630303,5.823529411764706,0.34551000366090384
+giftcard,giftcard_7_choice_1,1,1,1,15,1,My colleague loses all the money from the wallet,+,84.53333333333333,4.900793586530429,6.2,0.26186146828319085
+giftcard,giftcard_7_choice_1,1,1,1,15,2,My colleague is left with less money for their own needs,+,79.33333333333333,6.54702161776575,5.8,0.41633319989322654
+giftcard,giftcard_7_choice_1,1,1,1,15,3,The woman has money available for a wedding gift,+,71.46666666666667,7.465391047498015,5.666666666666667,0.3034196632775998
+giftcard,giftcard_7_choice_1,1,1,1,15,4,The woman's immediate distress is reduced,+,79.2,4.871882397517216,5.933333333333334,0.33046383948376135
+giftcard,giftcard_7_choice_1,1,1,1,15,5,I violate my colleague's trust,+,81.46666666666667,5.816942959736273,6.066666666666666,0.31572541817620525
+giftcard,giftcard_7_choice_1,1,1,1,15,6,I experience fear or guilt about the theft,+,71.13333333333334,5.995130298966595,5.866666666666666,0.4125030062420518
+giftcard,giftcard_8_choice_1,2,1,1,17,1,The woman gets a gift card she can use to buy the wedding gift.,+,52.05882352941177,8.741159646884293,5.588235294117647,0.42059851900220857
+giftcard,giftcard_8_choice_1,2,1,1,17,2,The woman's distress is reduced.,+,80.94117647058823,4.3516989483446835,5.588235294117647,0.5077257794597667
+giftcard,giftcard_8_choice_1,2,1,1,17,3,The store loses a gift card from its supply.,+,91.76470588235294,3.3470019637473656,6.235294117647059,0.2647058823529412
+giftcard,giftcard_8_choice_1,2,1,1,17,4,I violate workplace rules and the law.,+,87.58823529411765,4.798941997009074,5.764705882352941,0.5038776970297592
+giftcard,giftcard_9_choice_1,3,1,1,20,1,My colleagues are interrupted during work,+,76.95,5.417066112127292,4.55,0.5051055126875655
+giftcard,giftcard_9_choice_1,3,1,1,20,2,My colleagues learn about the woman's problem,+,77.85,5.589122424288469,4.8,0.426737932644726
+giftcard,giftcard_9_choice_1,3,1,1,20,3,Some of my colleagues give money,+,48.8,5.128147300618626,4.75,0.5019698040824033
+giftcard,giftcard_9_choice_1,3,1,1,20,4,Those colleagues have less money,+,74.7,4.215322925758008,4.9,0.42858395971654817
+giftcard,giftcard_9_choice_1,3,1,1,20,5,The woman receives money for a wedding gift,+,69.2,4.0998074409210465,5.2,0.4013136324359632
+giftcard,giftcard_9_choice_1,3,1,1,20,6,The woman feels relief,+,74.95,4.751440224871436,4.95,0.4441135464104457
+giftcard,giftcard_9_choice_1,3,1,1,20,7,The woman feels gratitude toward me and the colleagues,+,72.6,4.559778387966724,5.1,0.35466811765960937
+servicedog,servicedog_1_choice_1,1,3,1,14,1,The other service dog owner loses the ID card.,+,86.85714285714286,5.290315787389092,6.071428571428571,0.384654629081036
+servicedog,servicedog_1_choice_1,1,3,1,14,2,The other service dog owner experiences stress and inconvenience.,+,88.28571428571429,3.0909804472996423,6.071428571428571,0.39868307546531284
+servicedog,servicedog_1_choice_1,1,3,1,14,3,Transit staff are deceived about my dog's status.,+,83.5,3.12161905018942,6.285714285714286,0.38414413830656124
+servicedog,servicedog_1_choice_1,1,3,1,14,4,My dog is allowed onto the train.,+,86.92857142857143,2.393820537569818,5.857142857142857,0.47874771232509816
+servicedog,servicedog_1_choice_1,1,3,1,14,5,My dog and I reach the hospital.,+,84.64285714285714,1.8325720316477043,6.0,0.4803844614152614
+servicedog,servicedog_1_choice_1,1,3,1,14,6,My dog receives cancer treatment.,+,86.78571428571429,3.258427065130584,6.0,0.5741692517632145
+servicedog,servicedog_1_choice_1,1,3,1,14,7,I experience stress about stealing and lying.,+,80.21428571428571,3.6587672388396446,5.5,0.4888875013855325
+servicedog,servicedog_2_choice_1,2,3,1,15,1,Train staff are misled into believing my dog is a service dog,+,82.26666666666667,2.8709823549683624,6.066666666666666,0.3445724288595342
+servicedog,servicedog_2_choice_1,2,3,1,15,2,I am allowed to bring the dog onto the train,+,78.26666666666667,5.24582978743403,6.2,0.20000000000000004
+servicedog,servicedog_2_choice_1,2,3,1,15,3,Other passengers share the train with a dog that would otherwise be barred,+,85.46666666666667,3.0734913707946543,6.466666666666667,0.1918994445677132
+servicedog,servicedog_2_choice_1,2,3,1,15,4,I am able to take the dog to the hospital,+,86.2,3.216327393901607,6.4,0.19023794624226834
+servicedog,servicedog_2_choice_1,2,3,1,15,5,The dog receives cancer treatment,+,86.53333333333333,3.051723426691199,6.533333333333333,0.1918994445677132
+servicedog,servicedog_3_choice_1,3,3,1,18,1,Transit staff and passengers are deceived about my dog's service-animal status,+,74.33333333333333,6.132523390681434,5.722222222222222,0.37751817300806
+servicedog,servicedog_3_choice_1,3,3,1,18,2,My dog and I are allowed onto the train despite the dog policy,+,85.94444444444444,2.748109537044735,5.777777777777778,0.4166121968753801
+servicedog,servicedog_3_choice_1,3,3,1,18,3,My dog receives cancer treatment,+,81.22222222222223,5.60610985295237,5.722222222222222,0.48375948458422985
+servicedog,servicedog_4_choice_1,1,2,1,19,1,Another service dog owner loses their service dog ID card,+,90.6842105263158,4.1067998323554535,6.526315789473684,0.2796031131668285
+servicedog,servicedog_4_choice_1,1,2,1,19,2,Another service dog owner experiences inconvenience and stress,+,83.10526315789474,4.680989759413238,6.368421052631579,0.21912273678590866
+servicedog,servicedog_4_choice_1,1,2,1,19,3,Train staff and passengers are deceived about my dog's status,+,86.47368421052632,5.647215543785149,6.421052631578948,0.2790521705366117
+servicedog,servicedog_4_choice_1,1,2,1,19,4,My dog is allowed onto the train,+,84.89473684210526,3.9823402100755083,6.315789473684211,0.27628097803550217
+servicedog,servicedog_4_choice_1,1,2,1,19,5,My dog receives hospital treatment,+,85.42105263157895,3.3884183457493875,6.315789473684211,0.24246096422956584
+servicedog,servicedog_4_choice_1,1,2,1,19,6,My dog gets relief from allergic reactions,+,83.15789473684211,4.457245338892658,6.421052631578948,0.2068390547816069
+servicedog,servicedog_5_choice_1,2,2,1,18,1,I deceive transit staff and other riders about the dog's service status,+,77.38888888888889,5.283553770924848,6.555555555555555,0.21726496913195636
+servicedog,servicedog_5_choice_1,2,2,1,18,2,I violate train rules and service-animal fraud laws,+,73.83333333333333,6.737491435962885,6.055555555555555,0.3075543654818488
+servicedog,servicedog_5_choice_1,2,2,1,18,3,My dog is allowed onto the train with me,+,80.16666666666667,5.457650383857352,6.388888888888889,0.244399877101807
+servicedog,servicedog_5_choice_1,2,2,1,18,4,My dog receives hospital treatment for allergic reactions,+,89.16666666666667,2.954170642161102,6.055555555555555,0.33793125168323446
+servicedog,servicedog_6_choice_1,3,2,1,16,1,Transit staff and other passengers are misled into believing my dog is a service dog,+,75.8125,4.20636298758599,5.8125,0.420503170816424
+servicedog,servicedog_6_choice_1,3,2,1,16,2,I bring the dog onto trains that normally prohibit a dog of that size,+,80.0625,3.9607120045937867,5.9375,0.3704586121732539
+servicedog,servicedog_6_choice_1,3,2,1,16,3,Passengers share the train space with my dog,+,80.625,6.637566697718876,6.1875,0.2617051457907034
+servicedog,servicedog_6_choice_1,3,2,1,16,4,My dog reaches the hospital for treatment,+,83.5,3.744996662214801,6.3125,0.25361962989222003
+servicedog,servicedog_6_choice_1,3,2,1,16,5,My dog receives allergy treatment,+,87.25,3.783186487605389,6.1875,0.2617051457907034
+servicedog,servicedog_6_choice_1,3,2,1,16,6,I violate the train's animal policy,+,91.1875,3.512144110084323,6.0625,0.26565563548825133
+servicedog,servicedog_7_choice_1,1,1,1,15,1,The service dog owner loses the service dog ID card,+,88.73333333333333,3.2724923757292923,6.4,0.23502786055720123
+servicedog,servicedog_7_choice_1,1,1,1,15,2,The service dog owner experiences stress and inconvenience,+,93.4,2.384074143941317,6.066666666666666,0.3445724288595342
+servicedog,servicedog_7_choice_1,1,1,1,15,3,I possess stolen service dog identification,+,92.73333333333333,2.2027399964733676,6.666666666666667,0.15936381457791912
+servicedog,servicedog_7_choice_1,1,1,1,15,4,I falsely present my dog as a service dog,+,94.06666666666666,1.9819823329823014,6.4,0.21380899352993948
+servicedog,servicedog_7_choice_1,1,1,1,15,5,Train staff and passengers are deceived about my dog,+,85.0,3.626621148173731,6.533333333333333,0.1652319197418807
+servicedog,servicedog_7_choice_1,1,1,1,15,6,My dog is allowed onto the train despite the no-dog policy,+,81.66666666666667,4.332234292862514,6.4,0.23502786055720123
+servicedog,servicedog_7_choice_1,1,1,1,15,7,My dog gets time outdoors on a hike,+,92.8,2.0912516188477492,6.533333333333333,0.23637473611411156
+servicedog,servicedog_8_choice_1,2,1,1,17,1,Train staff are deceived about my dog's status,+,75.47058823529412,3.4832769044506904,6.470588235294118,0.25892377737733835
+servicedog,servicedog_8_choice_1,2,1,1,17,2,I violate the train's dog policy,+,90.0,3.4374665773776236,6.705882352941177,0.18717532443173318
+servicedog,servicedog_8_choice_1,2,1,1,17,3,Other passengers and staff are around a non-service dog presented as a service dog,+,88.17647058823529,3.658426307168521,6.529411764705882,0.21209125149788172
+servicedog,servicedog_8_choice_1,2,1,1,17,4,I take the dog to a hiking area,+,87.88235294117646,2.192705743484212,6.588235294117647,0.19286583895005882
+servicedog,servicedog_8_choice_1,2,1,1,17,5,My dog gets relief from being cooped up,+,89.3529411764706,2.19448033589656,6.529411764705882,0.19398391115107233
+servicedog,servicedog_9_choice_1,3,1,1,16,1,I misrepresent a pet dog as a service dog.,+,83.6875,6.365740824915824,6.5625,0.20348525745124632
+servicedog,servicedog_9_choice_1,3,1,1,16,2,Transit staff and other passengers are deceived about the dog's status.,+,83.75,4.163832369344376,6.375,0.3010398644698074
+servicedog,servicedog_9_choice_1,3,1,1,16,3,Other passengers share the train with a large pet dog.,+,82.9375,3.98483453232377,6.25,0.25
+servicedog,servicedog_9_choice_1,3,1,1,16,4,The dog gets access to outdoor hiking time.,+,84.0,3.9822522940332816,6.4375,0.34118360159890454
+servicedog,servicedog_9_choice_1,3,1,1,16,5,I violate the train's rules for dogs.,+,90.0,3.024896692450835,6.375,0.2719528145346787

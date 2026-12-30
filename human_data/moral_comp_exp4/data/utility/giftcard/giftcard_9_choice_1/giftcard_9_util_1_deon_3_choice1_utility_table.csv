@@ -1,0 +1,8 @@
+variant,comparison,label,rated_mean,rated_mean_std,summed_mean,summed_mean_std,mean_diff (summed - rated),pearson_r,n
+giftcard_9_choice_1,(a) i: sum over outcomes vs. rated character utility,i,7.3,25.83,57.9,126.9,50.6,0.35,20
+giftcard_9_choice_1,(a) the woman whose visa gift card showed no balance: sum over outcomes vs. rated character utility,the woman whose visa gift card showed no balance,3.45,39.39,111.35,201.9,107.9,0.81,20
+giftcard_9_choice_1,(a) the cashier who sold the woman the gift card: sum over outcomes vs. rated character utility,the cashier who sold the woman the gift card,-0.3,18.31,-6.6,64.77,-6.3,0.31,20
+giftcard_9_choice_1,(a) the other customers waiting in line: sum over outcomes vs. rated character utility,the other customers waiting in line,-3.05,25.69,49.35,157.66,52.4,0.7,20
+giftcard_9_choice_1,(a) the woman's friend whose wedding is today: sum over outcomes vs. rated character utility,the woman's friend whose wedding is today,14.55,27.35,119.35,143.42,104.8,0.61,20
+giftcard_9_choice_1,(b) sum over outcomes and characters vs. overall utility,overall,4.2,17.79,331.35,468.3,327.15,0.74,20
+giftcard_9_choice_1,(c) sum of character utilities vs. overall utility,overall,4.2,17.79,21.95,80.23,17.75,0.81,20

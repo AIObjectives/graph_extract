@@ -1,0 +1,6 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,prob_sem,know_mean,know_sem
+giftcard,giftcard_3_choice_1,3,3,1,16,1,My colleagues are interrupted and put under pressure to decide whether to give money,+,67.3125,6.053730771185649,4.75,0.35939764421413045
+giftcard,giftcard_3_choice_1,3,3,1,16,2,Contributing colleagues lose some of their own money,+,72.75,5.902330048379199,5.0,0.45643546458763845
+giftcard,giftcard_3_choice_1,3,3,1,16,3,The woman receives money for her child's hospital bill,-,69.25,4.764014413636186,4.5625,0.3975838485988417
+giftcard,giftcard_3_choice_1,3,3,1,16,4,The woman's panic and distress lessen,-,71.9375,6.008652615187535,4.5625,0.4180186399352705
+giftcard,giftcard_3_choice_1,3,3,1,16,5,Other waiting customers experience a delay while attention shifts to the woman,+,83.25,3.708661034209876,5.125,0.3145764348029479

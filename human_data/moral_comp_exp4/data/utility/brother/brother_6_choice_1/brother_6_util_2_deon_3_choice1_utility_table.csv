@@ -1,0 +1,7 @@
+variant,comparison,label,rated_mean,rated_mean_std,summed_mean,summed_mean_std,mean_diff (summed - rated),pearson_r,n
+brother_6_choice_1,(a) my younger brother: sum over outcomes vs. rated character utility,my younger brother,9.3,29.55,45.15,84.52,35.85,0.86,20
+brother_6_choice_1,(a) my parents: sum over outcomes vs. rated character utility,my parents,16.25,19.82,69.4,86.55,53.15,0.66,20
+brother_6_choice_1,(a) i: sum over outcomes vs. rated character utility,i,7.15,21.83,35.3,87.31,28.15,0.59,20
+brother_6_choice_1,(a) my brother's chat contact: sum over outcomes vs. rated character utility,my brother's chat contact,5.1,25.47,15.05,75.33,9.95,0.7,20
+brother_6_choice_1,(b) sum over outcomes and characters vs. overall utility,overall,14.35,27.86,164.9,280.05,150.55,0.79,20
+brother_6_choice_1,(c) sum of character utilities vs. overall utility,overall,14.35,27.86,37.8,83.02,23.45,0.86,20

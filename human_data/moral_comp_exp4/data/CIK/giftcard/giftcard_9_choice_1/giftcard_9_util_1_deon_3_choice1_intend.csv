@@ -1,0 +1,8 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+giftcard,giftcard_9_choice_1,3,1,1,20,1,My colleagues are interrupted during work,-,76.95,5.417066112127292,2.9,0.36920968225885437
+giftcard,giftcard_9_choice_1,3,1,1,20,2,My colleagues learn about the woman's problem,+,77.85,5.589122424288469,4.85,0.436945136866837
+giftcard,giftcard_9_choice_1,3,1,1,20,3,Some of my colleagues give money,+,48.8,5.128147300618626,5.1,0.41612245161351497
+giftcard,giftcard_9_choice_1,3,1,1,20,4,Those colleagues have less money,+,74.7,4.215322925758008,4.2,0.45073040138961357
+giftcard,giftcard_9_choice_1,3,1,1,20,5,The woman receives money for a wedding gift,+,69.2,4.0998074409210465,5.7,0.2523573072576179
+giftcard,giftcard_9_choice_1,3,1,1,20,6,The woman feels relief,+,74.95,4.751440224871436,6.0,0.21764287503300347
+giftcard,giftcard_9_choice_1,3,1,1,20,7,The woman feels gratitude toward me and the colleagues,-,72.6,4.559778387966724,5.55,0.23480114767046692

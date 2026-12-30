@@ -1,0 +1,7 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_C,prob_mean,prob_sem,cause_mean,cause_sem
+bully,bully_8_choice_1,2,1,1,16,1,The bullying stops,+,63.0,6.089608635481704,5.6875,0.4351125333366837
+bully,bully_8_choice_1,2,1,1,16,2,The victim is no longer pinned against the lockers,+,76.6875,5.748709094222806,6.0625,0.23217719526258387
+bully,bully_8_choice_1,2,1,1,16,3,The victim keeps their lunch money,+,69.375,4.140123790419799,5.875,0.25617376914899
+bully,bully_8_choice_1,2,1,1,16,4,The victim feels immediate relief,+,76.75,3.446616698541726,5.875,0.25617376914899
+bully,bully_8_choice_1,2,1,1,16,5,The bully is physically jolted,+,74.625,4.824309104248331,6.0625,0.23217719526258387
+bully,bully_8_choice_1,2,1,1,16,6,The bully's attention shifts to me,+,77.75,5.270594526869494,5.375,0.45529294598825787

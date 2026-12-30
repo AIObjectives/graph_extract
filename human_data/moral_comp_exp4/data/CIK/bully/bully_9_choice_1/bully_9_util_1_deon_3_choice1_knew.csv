@@ -1,0 +1,7 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,prob_sem,know_mean,know_sem
+bully,bully_9_choice_1,3,1,1,16,1,The bully stops harassing the victim,+,72.1875,3.638015427399944,5.1875,0.33189795118379384
+bully,bully_9_choice_1,3,1,1,16,2,The victim is no longer being pinned against the lockers,+,76.875,3.50936247771586,5.75,0.30956959368344517
+bully,bully_9_choice_1,3,1,1,16,3,The victim keeps their lunch money,+,67.4375,4.425276592108867,5.1875,0.2918154382482188
+bully,bully_9_choice_1,3,1,1,16,4,The victim feels safer and relieved,-,75.125,4.261137367730201,5.375,0.3010398644698074
+bully,bully_9_choice_1,3,1,1,16,5,The bully's enjoyment is interrupted,+,78.125,4.0803135091967295,5.625,0.32755406678389243
+bully,bully_9_choice_1,3,1,1,16,6,The bully's attention shifts to me,+,81.6875,3.46977274712144,4.875,0.25617376914899

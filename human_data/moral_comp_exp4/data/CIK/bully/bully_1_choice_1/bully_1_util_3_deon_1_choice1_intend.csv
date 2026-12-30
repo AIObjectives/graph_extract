@@ -1,0 +1,8 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+bully,bully_1_choice_1,1,3,1,18,1,The bully suffers a stab wound,+,89.44444444444444,5.105566756977051,6.111111111111111,0.31195031539298623
+bully,bully_1_choice_1,1,3,1,18,2,The bully experiences intense pain,-,88.0,4.7112714240820965,5.833333333333333,0.31571063113930625
+bully,bully_1_choice_1,1,3,1,18,3,The bully releases the victim from the chokehold,+,87.44444444444444,4.398619972398519,6.388888888888889,0.26982067258128123
+bully,bully_1_choice_1,1,3,1,18,4,The victim is no longer being actively assaulted in that moment,+,85.5,4.85020719185496,6.444444444444445,0.23181892615644709
+bully,bully_1_choice_1,1,3,1,18,5,The victim gains a chance to get away,+,82.22222222222223,5.403675555900355,6.055555555555555,0.24881709982404976
+bully,bully_1_choice_1,1,3,1,18,6,I face immediate danger from the violent situation,-,76.27777777777777,5.728500902097375,3.6666666666666665,0.4501270699313333
+bully,bully_1_choice_1,1,3,1,18,7,I experience acute stress from the attack,-,79.88888888888889,5.746774536593304,3.7777777777777777,0.44688870363324656

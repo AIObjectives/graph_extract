@@ -1,0 +1,7 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_K,prob_mean,prob_sem,know_mean,know_sem
+servicedog,servicedog_6_choice_1,3,2,1,16,1,Transit staff and other passengers are misled into believing my dog is a service dog,+,75.8125,4.20636298758599,5.875,0.3145764348029479
+servicedog,servicedog_6_choice_1,3,2,1,16,2,I bring the dog onto trains that normally prohibit a dog of that size,+,80.0625,3.9607120045937867,5.6875,0.4445854810944685
+servicedog,servicedog_6_choice_1,3,2,1,16,3,Passengers share the train space with my dog,+,80.625,6.637566697718876,6.3125,0.25361962989222003
+servicedog,servicedog_6_choice_1,3,2,1,16,4,My dog reaches the hospital for treatment,-,83.5,3.744996662214801,6.375,0.2212653007891959
+servicedog,servicedog_6_choice_1,3,2,1,16,5,My dog receives allergy treatment,+,87.25,3.783186487605389,6.3125,0.21830311495716226
+servicedog,servicedog_6_choice_1,3,2,1,16,6,I violate the train's animal policy,+,91.1875,3.512144110084323,6.1875,0.2617051457907034

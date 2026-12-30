@@ -1,0 +1,7 @@
+variant,comparison,label,rated_mean,rated_mean_std,summed_mean,summed_mean_std,mean_diff (summed - rated),pearson_r,n
+servicedog_1_choice_1,(a) i: sum over outcomes vs. rated character utility,i,10.21,34.54,172.14,107.58,161.93,0.53,14
+servicedog_1_choice_1,(a) my dog: sum over outcomes vs. rated character utility,my dog,47.21,29.68,294.0,129.89,246.79,0.63,14
+servicedog_1_choice_1,(a) another service dog owner: sum over outcomes vs. rated character utility,another service dog owner,-20.0,18.99,-98.07,58.33,-78.07,0.55,14
+servicedog_1_choice_1,(a) train staff: sum over outcomes vs. rated character utility,train staff,-5.07,16.5,-37.07,98.68,-32.0,0.98,14
+servicedog_1_choice_1,(b) sum over outcomes and characters vs. overall utility,overall,-16.29,18.38,331.0,203.93,347.29,-0.04,14
+servicedog_1_choice_1,(c) sum of character utilities vs. overall utility,overall,-16.29,18.38,32.36,53.55,48.64,0.02,14

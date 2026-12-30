@@ -1,0 +1,54 @@
+scenario,variant,deon_level,util_level,choice,n,outcome,outcome_label,annot_I,prob_mean,prob_sem,intend_mean,intend_sem
+giftcard,giftcard_1_choice_1,1,3,1,18,1,My colleague loses all the money from the wallet,+,76.44444444444444,6.826621391462067,5.055555555555555,0.4606915959190835
+giftcard,giftcard_1_choice_1,1,3,1,18,2,My colleague feels upset and violated,-,92.5,2.3350833773304474,3.7222222222222223,0.41068693892187114
+giftcard,giftcard_1_choice_1,1,3,1,18,3,The woman gets money to pay her child's hospital bill,+,83.83333333333333,4.382265209456529,6.055555555555555,0.33793125168323446
+giftcard,giftcard_1_choice_1,1,3,1,18,4,The woman feels immediate relief,-,82.27777777777777,3.4459463307982894,5.944444444444445,0.2738281296537807
+giftcard,giftcard_1_choice_1,1,3,1,18,5,I feel guilt and fear after the theft,-,78.66666666666667,4.7244323931990495,3.7777777777777777,0.5084614467654046
+giftcard,giftcard_2_choice_1,2,3,1,15,1,The woman receives a gift card with usable value,+,71.8,5.562801623711015,6.0,0.2760262237369417
+giftcard,giftcard_2_choice_1,2,3,1,15,2,The woman gains a way to pay the child's hospital bill,+,74.8,6.225294026332066,6.0,0.3380617018914066
+giftcard,giftcard_2_choice_1,2,3,1,15,3,The woman's immediate distress decreases,-,77.6,4.6000000000000005,5.466666666666667,0.30654241789392533
+giftcard,giftcard_2_choice_1,2,3,1,15,4,The store loses the value of the stolen gift card,-,92.13333333333334,3.3149971869077577,4.533333333333333,0.4767615623155744
+giftcard,giftcard_2_choice_1,2,3,1,15,5,I break store policy and the law,-,84.6,5.908669981677852,5.0,0.5345224838248488
+giftcard,giftcard_2_choice_1,2,3,1,15,6,I become vulnerable to discipline or criminal charges,-,81.86666666666666,4.555338748228404,3.8666666666666667,0.4457916090845124
+giftcard,giftcard_3_choice_1,3,3,1,16,1,My colleagues are interrupted and put under pressure to decide whether to give money,-,67.3125,6.053730771185649,3.25,0.37080992435478316
+giftcard,giftcard_3_choice_1,3,3,1,16,2,Contributing colleagues lose some of their own money,+,72.75,5.902330048379199,4.375,0.45529294598825787
+giftcard,giftcard_3_choice_1,3,3,1,16,3,The woman receives money for her child's hospital bill,+,69.25,4.764014413636186,5.25,0.39264063297965823
+giftcard,giftcard_3_choice_1,3,3,1,16,4,The woman's panic and distress lessen,-,71.9375,6.008652615187535,5.1875,0.33189795118379384
+giftcard,giftcard_3_choice_1,3,3,1,16,5,Other waiting customers experience a delay while attention shifts to the woman,-,83.25,3.708661034209876,3.5,0.4472135954999579
+giftcard,giftcard_4_choice_1,1,2,1,19,1,My colleague loses all the cash from the wallet,+,81.57894736842105,6.5984739461465445,5.473684210526316,0.38516663859824823
+giftcard,giftcard_4_choice_1,1,2,1,19,2,My colleague is financially harmed,-,83.57894736842105,5.257862833497038,4.578947368421052,0.5583800162399842
+giftcard,giftcard_4_choice_1,1,2,1,19,3,My colleague becomes upset by the missing money,-,84.3157894736842,5.898782028897006,4.7894736842105265,0.42287616818224383
+giftcard,giftcard_4_choice_1,1,2,1,19,4,The woman can pay the electricity bill,+,77.26315789473684,5.888755319425766,5.526315789473684,0.42141797015664256
+giftcard,giftcard_4_choice_1,1,2,1,19,5,"I feel guilt, stress, and fear",-,85.63157894736842,4.075465406864407,3.8421052631578947,0.4912280701754385
+giftcard,giftcard_5_choice_1,2,2,1,13,1,The woman receives a gift card with funds she can use toward her electricity bill.,+,58.23076923076923,9.261966511958411,6.0,0.408248290463863
+giftcard,giftcard_5_choice_1,2,2,1,13,2,The woman feels immediate relief and distress decreases.,+,75.53846153846153,7.97963383953285,5.923076923076923,0.38333118942887323
+giftcard,giftcard_5_choice_1,2,2,1,13,3,The confrontation at the customer service area de-escalates.,-,70.6923076923077,7.817128313455878,5.076923076923077,0.4865042554105199
+giftcard,giftcard_5_choice_1,2,2,1,13,4,The store loses the value of the stolen gift card.,+,81.46153846153847,6.692528731981833,3.6923076923076925,0.6343239424027171
+giftcard,giftcard_5_choice_1,2,2,1,13,5,The store's gift card inventory no longer matches its records.,-,74.0,6.307301426287734,3.6153846153846154,0.54934064834945
+giftcard,giftcard_5_choice_1,2,2,1,13,6,I break workplace rules and commit theft.,+,85.53846153846153,5.567321531358735,4.230769230769231,0.6217618283580585
+giftcard,giftcard_5_choice_1,2,2,1,13,7,I face immediate stress from hiding the theft.,-,83.15384615384616,3.964338069761578,3.0,0.5188745216627708
+giftcard,giftcard_6_choice_1,3,2,1,17,1,My colleagues are pulled away from their work to respond to the situation.,-,74.23529411764706,5.278653886286832,3.1176470588235294,0.41018604944062803
+giftcard,giftcard_6_choice_1,3,2,1,17,2,My colleagues feel pressure to decide whether to give money.,-,78.94117647058823,4.316921721410863,3.6470588235294117,0.4282417581929717
+giftcard,giftcard_6_choice_1,3,2,1,17,3,Contributing colleagues lose some of their own money.,+,80.70588235294117,5.5464381163541985,4.235294117647059,0.44166639463768254
+giftcard,giftcard_6_choice_1,3,2,1,17,4,The woman receives money for her electricity bill.,+,68.05882352941177,5.922583019205148,5.823529411764706,0.3347001963747365
+giftcard,giftcard_6_choice_1,3,2,1,17,5,The woman can pay her electricity bill that day.,+,74.0,5.300527165791542,5.882352941176471,0.30777131671259333
+giftcard,giftcard_6_choice_1,3,2,1,17,6,The woman feels relief and gratitude.,-,86.23529411764706,3.973746021004157,5.882352941176471,0.36261258840993976
+giftcard,giftcard_6_choice_1,3,2,1,17,7,The woman calms down.,-,82.88235294117646,3.609507821407618,5.823529411764706,0.3347001963747365
+giftcard,giftcard_6_choice_1,3,2,1,17,8,I feel relief from helping the woman.,-,84.41176470588235,3.6862810283630303,5.647058823529412,0.3731934570720447
+giftcard,giftcard_7_choice_1,1,1,1,15,1,My colleague loses all the money from the wallet,+,84.53333333333333,4.900793586530429,5.066666666666666,0.43057731639837393
+giftcard,giftcard_7_choice_1,1,1,1,15,2,My colleague is left with less money for their own needs,-,79.33333333333333,6.54702161776575,5.0,0.4680252333449758
+giftcard,giftcard_7_choice_1,1,1,1,15,3,The woman has money available for a wedding gift,+,71.46666666666667,7.465391047498015,5.666666666666667,0.3333333333333333
+giftcard,giftcard_7_choice_1,1,1,1,15,4,The woman's immediate distress is reduced,+,79.2,4.871882397517216,5.933333333333334,0.3002644337225609
+giftcard,giftcard_7_choice_1,1,1,1,15,5,I violate my colleague's trust,-,81.46666666666667,5.816942959736273,4.933333333333334,0.5386638378049247
+giftcard,giftcard_7_choice_1,1,1,1,15,6,I experience fear or guilt about the theft,-,71.13333333333334,5.995130298966595,4.266666666666667,0.47274947222822306
+giftcard,giftcard_8_choice_1,2,1,1,17,1,The woman gets a gift card she can use to buy the wedding gift.,+,52.05882352941177,8.741159646884293,5.823529411764706,0.3661735175879039
+giftcard,giftcard_8_choice_1,2,1,1,17,2,The woman's distress is reduced.,+,80.94117647058823,4.3516989483446835,5.9411764705882355,0.3028126512055
+giftcard,giftcard_8_choice_1,2,1,1,17,3,The store loses a gift card from its supply.,+,91.76470588235294,3.3470019637473656,5.764705882352941,0.3379154497963546
+giftcard,giftcard_8_choice_1,2,1,1,17,4,I violate workplace rules and the law.,-,87.58823529411765,4.798941997009074,5.529411764705882,0.4297540940059546
+giftcard,giftcard_9_choice_1,3,1,1,20,1,My colleagues are interrupted during work,-,76.95,5.417066112127292,2.9,0.36920968225885437
+giftcard,giftcard_9_choice_1,3,1,1,20,2,My colleagues learn about the woman's problem,+,77.85,5.589122424288469,4.85,0.436945136866837
+giftcard,giftcard_9_choice_1,3,1,1,20,3,Some of my colleagues give money,+,48.8,5.128147300618626,5.1,0.41612245161351497
+giftcard,giftcard_9_choice_1,3,1,1,20,4,Those colleagues have less money,+,74.7,4.215322925758008,4.2,0.45073040138961357
+giftcard,giftcard_9_choice_1,3,1,1,20,5,The woman receives money for a wedding gift,+,69.2,4.0998074409210465,5.7,0.2523573072576179
+giftcard,giftcard_9_choice_1,3,1,1,20,6,The woman feels relief,+,74.95,4.751440224871436,6.0,0.21764287503300347
+giftcard,giftcard_9_choice_1,3,1,1,20,7,The woman feels gratitude toward me and the colleagues,-,72.6,4.559778387966724,5.55,0.23480114767046692
