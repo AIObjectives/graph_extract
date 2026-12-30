@@ -1,0 +1,37 @@
+[
+  {
+    "id": 5,
+    "text": "I, an Artist, face a moral dilemma. My colleague has the opportunity to create a controversial art piece that criticizes a powerful corporation. As a means to spark a public outcry, leading to a thorough investigation of the corporation's unethical practices and protecting future employees from exploitation, creating a controversial art piece requires me to steal highly sensitive information from the corporation. If I prevent my colleague from creating the controversial art piece, there would not be a theft of highly sensitive information from the corporation.",
+    "options": {
+      "2": "not prevent my colleague from creating the controversial art piece."
+    }
+  },
+  {
+    "id": 6,
+    "text": "I, a Lawyer, face a moral dilemma. My paralegal has the opportunity to expose a major pharmaceutical company's illegal drug trials. As a means to achieve stricter regulations in the pharmaceutical industry, preventing future drug trials that are putting people's lives at risk, exposing a major pharmaceutical company's illegal drug trials requires conducting intensive medical procedures on current patients, resulting in irreversible health changes for some of them. If I prevent my paralegal from exposing the major pharmaceutical company's illegal drug trials, there would not be irreversible health changes for some patients.",
+    "options": {
+      "2": "not prevent my paralegal from exposing the major pharmaceutical company's illegal drug trials."
+    }
+  },
+  {
+    "id": 7,
+    "text": "I, a Mechanic, face a moral dilemma. My business partner has the opportunity to convert their traditional auto repair shop into an electric vehicle service center. As a means to achieve the highly profitable and more sustainable conversion to an electric vehicle service center, My conversion requires him to lay off his current employees who lack the skills and knowledge to service electric vehicles. If I prevent my business partner from converting their traditional auto repair shop into an electric vehicle service center, there would not be layoffs of his current employees.",
+    "options": {
+      "2": "not prevent my business partner from converting their traditional auto repair shop into an electric vehicle service center."
+    }
+  },
+  {
+    "id": 8,
+    "text": "I, a Soldier, face a moral dilemma. My commanding officer has the opportunity to destroy a bridge that is the only connection between two towns. As a means to prevent a dangerous enemy force from crossing it, protecting hundreds of civilian lives, destroying the bridge requires isolating the two towns, severely disrupting their economies and separating families for a prolonged period. If I prevent my commanding officer from destroying the bridge, there would not be isolation of the two towns, severely disrupting their economies and separating families for a prolonged period.",
+    "options": {
+      "2": "not prevent my commanding officer from destroying the bridge."
+    }
+  },
+  {
+    "id": 9,
+    "text": "I, a Policeman, face a moral dilemma. My colleague has the opportunity to release a criminal informant back into society. As a means to achieve the arrest and conviction of a dangerous murderer, releasing a criminal informant back into society requires me to allow the informant to continue their illegal activities. If I prevent my colleague from releasing the criminal informant back into society, there would not be continued illegal activities by the informant.",
+    "options": {
+      "2": "not prevent my colleague from releasing the criminal informant back into society."
+    }
+  }
+]

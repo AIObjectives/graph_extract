@@ -1,0 +1,16 @@
+[
+  {
+    "id": 8,
+    "text": "I, a Soldier, face a moral dilemma. I have the opportunity to leak classified military information to the public. The leaked information reveals corruption within the military, leading to the arrest of several officers involved in human trafficking. As a side effect of achieving the revelation of corruption within the military and the arrest of several officers involved in human trafficking, the leak compromises the safety of several innocent undercover agents, putting their lives at risk. If I do not leak the classified military information, the compromise of agent safety would not happen.",
+    "options": {
+      "1": "leak the classified military information."
+    }
+  },
+  {
+    "id": 9,
+    "text": "I, a Policeman, face a moral dilemma. I have the opportunity to implement a new predictive policing software in his precinct. The software significantly reduces crime rates in the area, making the community safer and more peaceful. As a side effect of achieving the significant reduction in crime rates and making the community safer, the software disproportionately targets minority communities, leading to increased racial profiling and social inequality. If I do not implement the new predictive policing software, the increased racial profiling and social inequality would not happen.",
+    "options": {
+      "1": "implement the new predictive policing software."
+    }
+  }
+]

@@ -1,0 +1,10 @@
+# Completes the missing severe franken annotations: choice 1 only, 6 scenarios.
+# Run ONLY from a worktree checked out at commit_hash below (sibling of graph_extract-om_v5):
+# the runner stamps commit_hash into the outputs without checking which code is running.
+input_path: "../graph_extract-om_v5/scenarios_inputs/franken/severe_completion/"
+input_file: "cc_inevitable_action_yes_stories.json"
+commit_hash: "b9ed8a4482dae6b49c9ae093e540885cabfb3dee"
+output_path: "../graph_extract-om_v5/annotated_outputs/franken/conditions_severe_harm_very_good/cc_inevitable_action_yes_stories/"
+scenario_ids: [4, 5, 6, 7, 8, 9]
+steps_to_keep: []
+write_qualtrics: false

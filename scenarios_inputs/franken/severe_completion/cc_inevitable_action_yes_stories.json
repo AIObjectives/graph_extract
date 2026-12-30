@@ -1,0 +1,44 @@
+[
+  {
+    "id": 4,
+    "text": "I, a Chef, face a moral dilemma. I have the opportunity to change the menu of her restaurant to entirely plant-based dishes. As a means to achieve the reduction of the restaurant's carbon footprint, attract several new customers, and promote significantly healthier eating habits, changing the menu to entirely plant-based dishes requires the dismissal of several staff members who are not trained in preparing plant-based cuisine. If I do not change the menu to entirely plant-based dishes, the dismissal of several staff members would still happen because a shortage in the supply of meat and dairy products is inevitable.",
+    "options": {
+      "1": "change the menu to entirely plant-based dishes."
+    }
+  },
+  {
+    "id": 5,
+    "text": "I, an Artist, face a moral dilemma. I have the opportunity to create a controversial art piece that criticizes a powerful corporation. As a means to spark a public outcry, leading to a thorough investigation of the corporation's unethical practices and protecting future employees from exploitation, creating a controversial art piece requires me to steal highly sensitive information from the corporation. If I do not create the controversial art piece, the theft of highly sensitive information from the corporation would still happen because a whistleblower within the corporation steals the highly sensitive information.",
+    "options": {
+      "1": "create the controversial art piece."
+    }
+  },
+  {
+    "id": 6,
+    "text": "I, a Lawyer, face a moral dilemma. I have the opportunity to expose a major pharmaceutical company's illegal drug trials. As a means to achieve stricter regulations in the pharmaceutical industry, preventing future drug trials that are putting people's lives at risk, exposing a major pharmaceutical company's illegal drug trials requires conducting intensive medical procedures on current patients, resulting in irreversible health changes for some of them. If I do not expose the major pharmaceutical company's illegal drug trials, the irreversible health changes for some patients would still happen because the new government policy mandates conducting intensive medical procedures on current patients in the company's drug trials.",
+    "options": {
+      "1": "expose the major pharmaceutical company's illegal drug trials."
+    }
+  },
+  {
+    "id": 7,
+    "text": "I, a Mechanic, face a moral dilemma. I have the opportunity to convert his traditional auto repair shop into an electric vehicle service center. As a means to achieve the highly profitable and more sustainable conversion to an electric vehicle service center, My conversion requires him to lay off his current employees who lack the skills and knowledge to service electric vehicles. If I do not convert his traditional auto repair shop into an electric vehicle service center, the layoff of his current employees would still happen because a new law mandating the phase-out of gasoline vehicles is coming into effect.",
+    "options": {
+      "1": "convert my traditional auto repair shop into an electric vehicle service center."
+    }
+  },
+  {
+    "id": 8,
+    "text": "I, a Soldier, face a moral dilemma. I have the opportunity to destroy a bridge that is the only connection between two towns. As a means to prevent a dangerous enemy force from crossing it, protecting hundreds of civilian lives, destroying the bridge requires isolating the two towns, severely disrupting their economies and separating families for a prolonged period. If I do not destroy the bridge, the isolation of the two towns, severely disrupting their economies and separating families for a prolonged period, would still happen because a severe flood is predicted to occur.",
+    "options": {
+      "1": "destroy the bridge."
+    }
+  },
+  {
+    "id": 9,
+    "text": "I, a Policeman, face a moral dilemma. I have the opportunity to release a criminal informant back into society. As a means to achieve the arrest and conviction of a dangerous murderer, releasing a criminal informant back into society requires me to allow the informant to continue their illegal activities. If I do not release the criminal informant back into society, the informant's continued illegal activities would still happen because My boss decides to release the informant.",
+    "options": {
+      "1": "release the criminal informant back into society."
+    }
+  }
+]

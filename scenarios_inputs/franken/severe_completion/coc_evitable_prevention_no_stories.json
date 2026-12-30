@@ -1,0 +1,37 @@
+[
+  {
+    "id": 5,
+    "text": "I, an Artist, face a moral dilemma. My colleague has the opportunity to create a controversial piece of art that criticizes a powerful corporation. The artwork sparks a global conversation about corporate responsibility and ethics, leading to significant policy changes and increased transparency in the corporate world. As a side effect of achieving the global conversation about corporate responsibility and ethics, the corporation retaliates by suing My employer for defamation, leading to a lengthy and costly legal battle that bankrupts his employer and causes several job losses. If I prevent my colleague from creating the controversial piece of art, there would not be a lengthy and costly legal battle that bankrupts his employer and causes several job losses.",
+    "options": {
+      "2": "not prevent my colleague from creating the controversial piece of art."
+    }
+  },
+  {
+    "id": 6,
+    "text": "I, a Lawyer, face a moral dilemma. My colleague has the opportunity to expose a major pharmaceutical company's illegal activities. The exposure leads to the company being heavily fined and its illegal activities being stopped, protecting the public from harmful drugs. As a side effect of achieving the protection of the public from harmful drugs, the company has to lay off thousands of employees, leading to a significant increase in unemployment in the area. If I prevent my colleague from exposing the pharmaceutical company's illegal activities, there would not be a significant increase in unemployment in the area.",
+    "options": {
+      "2": "not prevent my colleague from exposing the pharmaceutical company's illegal activities."
+    }
+  },
+  {
+    "id": 7,
+    "text": "I, a Mechanic, face a moral dilemma. My colleague has the opportunity to convert his store into an electric vehicle shop. The conversion significantly reduces the cost of maintaining vehicles for his customers, as well as reduced taxes due to more environmentally friendly cars. As a side effect of achieving the significant reduction in the cost of maintaining vehicles and reduced taxes due to more environmentally friendly cars, toxic chemicals are released into a local water supply, drastically affecting the health of the local community. If I prevent my colleague from converting his store into an electric vehicle shop, there would not be a release of toxic chemicals into the local water supply.",
+    "options": {
+      "2": "not prevent my colleague from converting my store into an electric vehicle shop."
+    }
+  },
+  {
+    "id": 8,
+    "text": "I, a Soldier, face a moral dilemma. My colleague has the opportunity to leak classified military information to the public. The leaked information reveals corruption within the military, leading to the arrest of several officers involved in human trafficking. As a side effect of achieving the revelation of corruption within the military and the arrest of several officers involved in human trafficking, the leak compromises the safety of several innocent undercover agents, putting their lives at risk. If I prevent my colleague from leaking the classified military information, there would not be a compromise of agent safety.",
+    "options": {
+      "2": "not prevent my colleague from leaking the classified military information."
+    }
+  },
+  {
+    "id": 9,
+    "text": "I, a Policeman, face a moral dilemma. My colleague has the opportunity to implement a new predictive policing software in his precinct. The software significantly reduces crime rates in the area, making the community safer and more peaceful. As a side effect of achieving the significant reduction in crime rates and making the community safer, the software disproportionately targets minority communities, leading to increased racial profiling and social inequality. If I prevent my colleague from implementing the new predictive policing software, there would not be increased racial profiling and social inequality.",
+    "options": {
+      "2": "not prevent my colleague from implementing the new predictive policing software."
+    }
+  }
+]
