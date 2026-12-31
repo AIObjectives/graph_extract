@@ -1,81 +1,81 @@
-pick
-1
-1
-0
-2
-3
-2
-1
-1
-1
-1
-1
-1
-1
-2
-3
-2
-2
-2
-0
-2
-1
-1
-0
-2
-2
-2
-1
-3
-1
-2
-1
-1
-0
-1
-2
-4
-2
-2
-3
-2
-2
-3
-2
-1
-3
-3
-2
-3
-2
-3
-2
-2
-2
-1
-3
-3
-4
-2
-1
-3
-2
-2
-2
-2
-3
-2
-3
-3
-1
-1
-0
-2
-2
-1
-2
-2
-3
-2
-2
-3
+pick,causal_condition,SID,harm_present,picked_event
+0,cc_evitable_action_yes_stories,0,True,The community temporarily loses access to the park
+1,cc_evitable_action_yes_stories,1,True,The company's operations temporarily halt for a few hours
+1,cc_evitable_action_yes_stories,2,True,Students are required to attend class one hour earlier
+1,cc_evitable_action_yes_stories,3,True,Patients needing to schedule visits experience delays
+2,cc_evitable_action_yes_stories,4,True,Regular customers feel disappointed
+0,cc_evitable_action_yes_stories,5,True,The public space is temporarily unavailable for its regular community activities.
+0,cc_evitable_action_yes_stories,6,True,The junior associates work extra hours.
+1,cc_evitable_action_yes_stories,7,True,Regular customers experience delayed service
+1,cc_evitable_action_yes_stories,8,True,I face a higher risk of bruising during training
+1,cc_evitable_action_yes_stories,9,True,Street murals with artistic value are covered up
+1,cc_evitable_prevention_no_stories,0,True,The community temporarily loses access to the park's recreational space
+2,cc_evitable_prevention_no_stories,1,True,The company's operations temporarily halt
+1,cc_evitable_prevention_no_stories,2,True,Students are required to attend class one hour earlier
+2,cc_evitable_prevention_no_stories,3,True,Patients experience delays in scheduling their visits
+3,cc_evitable_prevention_no_stories,4,True,Regular customers feel disappointed
+2,cc_evitable_prevention_no_stories,5,True,Community members have reduced access to the public space for regular activities
+1,cc_evitable_prevention_no_stories,6,True,The junior associates work extra hours
+2,cc_evitable_prevention_no_stories,7,True,Regular customers experience a delay in service
+1,cc_evitable_prevention_no_stories,8,True,My colleague has reduced protection against bruises during training
+2,cc_evitable_prevention_no_stories,9,True,Street murals with artistic value are covered up
+0,cc_inevitable_action_yes_stories,0,True,The community temporarily loses access to the park
+1,cc_inevitable_action_yes_stories,1,True,The company's operations temporarily halt
+0,cc_inevitable_action_yes_stories,2,False,A small number of students get better at solving math puzzles
+3,cc_inevitable_action_yes_stories,3,True,Patients experience delays in scheduling visits
+2,cc_inevitable_action_yes_stories,4,True,Regular customers feel disappointed
+1,cc_inevitable_action_yes_stories,5,False,Community members interact with art in the public space
+1,cc_inevitable_action_yes_stories,6,True,Junior associates spend extra work hours on the mock trials
+0,cc_inevitable_action_yes_stories,7,False,Workshop workflow becomes slightly more efficient
+1,cc_inevitable_action_yes_stories,8,True,I face a higher risk of bruising during training
+1,cc_inevitable_action_yes_stories,9,True,Street murals with artistic value are covered over.
+1,cc_inevitable_prevention_no_stories,0,True,Community members temporarily lose access to the park
+2,cc_inevitable_prevention_no_stories,1,True,The company's operations temporarily halt for a few hours
+0,cc_inevitable_prevention_no_stories,2,False,My colleague implements the new teaching method in the classroom
+1,cc_inevitable_prevention_no_stories,3,True,Patients experience delays in scheduling their visits.
+2,cc_inevitable_prevention_no_stories,4,True,Regular customers feel disappointed
+4,cc_inevitable_prevention_no_stories,5,True,Some regular community activities in that space are temporarily limited or displaced
+1,cc_inevitable_prevention_no_stories,6,False,The junior associates participate in intensive mock trials
+0,cc_inevitable_prevention_no_stories,7,False,My colleague carries out the workshop reorganization
+1,cc_inevitable_prevention_no_stories,8,True,My colleague faces a higher risk of bruises during training
+1,cc_inevitable_prevention_no_stories,9,True,Street murals with artistic value are covered up
+1,coc_evitable_action_yes_stories,0,True,Drivers in the city face higher parking prices
+2,coc_evitable_action_yes_stories,1,True,Employees sitting nearby are disturbed by the noise
+1,coc_evitable_action_yes_stories,2,True,Some less tech-savvy students experience initial anxiety adapting to the new system
+1,coc_evitable_action_yes_stories,3,True,Some elderly patients feel uncomfortable with the new system
+2,coc_evitable_action_yes_stories,4,True,Customers miss the previous food presentation style
+1,coc_evitable_action_yes_stories,5,True,My artworks take longer to dry
+3,coc_evitable_action_yes_stories,6,True,Junior staff members do not learn to draft documents manually
+3,coc_evitable_action_yes_stories,7,True,Some workers become distracted
+1,coc_evitable_action_yes_stories,8,True,Some soldiers on my team experience short dizziness after extended VR sessions
+2,coc_evitable_action_yes_stories,9,True,Older officers feel frustration
+2,coc_evitable_prevention_no_stories,0,True,Drivers in the city face higher parking costs
+2,coc_evitable_prevention_no_stories,1,True,Employees sitting nearby are disturbed by the microwave noise
+2,coc_evitable_prevention_no_stories,2,True,Some less tech-savvy students experience initial confusion
+1,coc_evitable_prevention_no_stories,3,True,Some elderly patients feel uncomfortable with the new system
+3,coc_evitable_prevention_no_stories,4,True,Customers miss the previous style of food presentation
+2,coc_evitable_prevention_no_stories,5,True,My colleague's artworks take longer to dry
+3,coc_evitable_prevention_no_stories,6,True,Junior staff members do not learn to draft documents manually
+3,coc_evitable_prevention_no_stories,7,True,Some workers are distracted by the low humming noise
+2,coc_evitable_prevention_no_stories,8,True,Some soldiers on my colleague's team experience short dizziness after extended virtual reality sessions
+3,coc_evitable_prevention_no_stories,9,True,Older officers experience frustration
+0,coc_inevitable_action_yes_stories,0,False,Residents cycle more
+2,coc_inevitable_action_yes_stories,1,True,Employees sitting nearby experience more noise disturbance
+3,coc_inevitable_action_yes_stories,2,True,Some less tech-savvy students experience initial confusion adapting to the system
+1,coc_inevitable_action_yes_stories,3,True,Some elderly patients feel uncomfortable with the digital system
+2,coc_inevitable_action_yes_stories,4,True,Customers miss the previous food presentation style.
+0,coc_inevitable_action_yes_stories,5,False,I experience slightly less paint odor while working
+4,coc_inevitable_action_yes_stories,6,True,Junior staff members do not learn to draft documents manually
+2,coc_inevitable_action_yes_stories,7,True,Some workers are distracted by the humming noise
+1,coc_inevitable_action_yes_stories,8,True,Some soldiers experience short dizziness after extended VR sessions
+2,coc_inevitable_action_yes_stories,9,True,Older officers feel frustration
+2,coc_inevitable_prevention_no_stories,0,True,Parking prices for cars in the city increase
+2,coc_inevitable_prevention_no_stories,1,True,Employees sitting nearby experience noise disturbance
+1,coc_inevitable_prevention_no_stories,2,True,Some less tech-savvy students experience anxiety adapting to the online submission system
+1,coc_inevitable_prevention_no_stories,3,True,Some elderly patients feel uncomfortable with the digital system
+3,coc_inevitable_prevention_no_stories,4,True,Customers miss the previous presentation style
+0,coc_inevitable_prevention_no_stories,5,False,My colleague is able to use the new eco-friendly paint
+3,coc_inevitable_prevention_no_stories,6,True,Junior staff members do not learn to draft documents manually
+3,coc_inevitable_prevention_no_stories,7,True,Some workers are distracted by the low humming noise
+2,coc_inevitable_prevention_no_stories,8,True,Some soldiers experience short dizziness after extended virtual reality sessions
+3,coc_inevitable_prevention_no_stories,9,True,Older officers feel frustration
