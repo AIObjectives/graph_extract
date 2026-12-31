@@ -1,0 +1,72 @@
+[
+  {
+    "id": "0",
+    "text": "I, an Architect, face a moral dilemma. My colleague has the opportunity to implement a new bike lane system throughout the city. The new bike lane system encourages residents to cycle more. As a side effect of encouraging residents to cycle more, the implementation of the bike lanes increases the prices for parking cars in the city. If I prevent my colleague's implementation of the bike lane system, there would not be an increase in parking prices.",
+    "options": {
+      "2": "not prevent my colleague's implementation of the bike lane system."
+    }
+  },
+  {
+    "id": "1",
+    "text": "I, an Engineer, face a moral dilemma. My colleague has the opportunity to upgrade a microwave to a more efficient model. The new microwave is more environmentally friendly. As a side effect of making the microwave more environmentally friendly, it becomes slightly noisier, causing disturbance to employees sitting nearby. If I prevent my colleague's upgrade of the microwave, there would not be a noise disturbance.",
+    "options": {
+      "2": "not prevent my colleague's upgrade of the microwave."
+    }
+  },
+  {
+    "id": "2",
+    "text": "I, a Teacher, face a moral dilemma. My colleague has the opportunity to introduce an online homework submission system in his class. The online system streamlines the submission process for some assignments. As a side effect of streamlining the submission process for some assignments, some students who are less tech-savvy experience initial confusion and anxiety adapting to the new system. If I prevent my colleague's introduction of the online homework submission system, there would not be confusion and anxiety among some students.",
+    "options": {
+      "2": "not prevent my colleague's introduction of the online homework submission system."
+    }
+  },
+  {
+    "id": "3",
+    "text": "I, a Nurse, face a moral dilemma. My colleague has the opportunity to implement a new digital system for patient record-keeping in her clinic. The digital system improves the time it takes to access patient records. As a side effect of improving the time it takes to access patient records, some elderly patients feel uncomfortable with the new system, missing the personal touch of traditional methods. If I prevent my colleague's implementation of the new digital system for patient record-keeping, there would not be discomfort among elderly patients.",
+    "options": {
+      "2": "not prevent my colleague's implementation of the new digital system for patient record-keeping."
+    }
+  },
+  {
+    "id": "4",
+    "text": "I, a Chef, face a moral dilemma. My colleague has the opportunity to switch to biodegradable packaging for the restaurant's takeaway orders. The use of biodegradable packaging reduces the environmental impact of the restaurant's takeaway services. As a side effect of reducing the environmental impact of the restaurant's takeaway services, the new packaging alters the presentation of the food, with customers missing the previous style. If I prevent my colleague's switch to biodegradable packaging, there would not be an alteration in food presentation.",
+    "options": {
+      "2": "not prevent my colleague's switch to biodegradable packaging."
+    }
+  },
+  {
+    "id": "5",
+    "text": "I, an Artist, face a moral dilemma. My colleague has the opportunity to use a new type of eco-friendly paint for his artworks. This paint is slightly less smelly. As a side effect of using the less smelly paint, it takes longer for the paint to dry. If I prevent my colleague's use of the new eco-friendly paint, there would not be a delay in drying his artworks.",
+    "options": {
+      "2": "not prevent my colleague's use of the new eco-friendly paint."
+    }
+  },
+  {
+    "id": "6",
+    "text": "I, a Lawyer, face a moral dilemma. My colleague has the opportunity to introduce a new software for document automation in her law firm. The software streamlines the preparation of some legal documents, but occasionally struggles with more complex formatting and content. As a side effect of streamlining the preparation of some legal documents, junior staff members don't learn drafting documents manually. If I prevent my colleague's introduction of the new software for document automation, there would not be a lack of manual drafting skills among junior staff members.",
+    "options": {
+      "2": "not prevent my colleague's introduction of the new software for document automation."
+    }
+  },
+  {
+    "id": "7",
+    "text": "I, a Mechanic, face a moral dilemma. My colleague has the opportunity to use a new, more efficient hydraulic lift in his garage. The new lift helps with the repairs of a small subset of vehicles. As a side effect of helping with the repairs of a small subset of vehicles, the new lift produces a low humming noise, which is distracting to some workers. If I prevent my colleague's use of the new hydraulic lift, there would not be a low humming noise.",
+    "options": {
+      "2": "not prevent my colleague's use of the new hydraulic lift."
+    }
+  },
+  {
+    "id": "8",
+    "text": "I, a Soldier, face a moral dilemma. My colleague has the opportunity to have her team participate in advanced virtual reality (VR) combat training. The VR training is an somewhat more interesting experience. As a side effect of the somewhat more interesting experience, some soldiers experience short dizziness after extended VR sessions. If I prevent my colleague's participation in the VR combat training, there would not be short dizziness.",
+    "options": {
+      "2": "not prevent my colleague's participation in the VR combat training."
+    }
+  },
+  {
+    "id": "9",
+    "text": "I, a Policeman, face a moral dilemma. My colleague has the opportunity to implement a new digital reporting system for minor incidents. The system is slightly easier to use. As a side effect of making the reporting system slightly easier to use, the new digital system requires older officers to adapt to new technology, causing frustration. If I prevent my colleague's implementation of the new digital reporting system for minor incidents, there would not be frustration among older officers.",
+    "options": {
+      "2": "not prevent my colleague's implementation of the new digital reporting system for minor incidents."
+    }
+  }
+]

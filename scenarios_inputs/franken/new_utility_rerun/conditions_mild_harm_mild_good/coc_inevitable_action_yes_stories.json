@@ -1,0 +1,72 @@
+[
+  {
+    "id": "0",
+    "text": "I, an Architect, face a moral dilemma. I have the opportunity to implement a new bike lane system throughout the city. The new bike lane system encourages residents to cycle more. As a side effect of encouraging residents to cycle more, the implementation of the bike lanes increases the prices for parking cars in the city. If I do not implement the bike lane system, the increase in parking prices would still happen because of a new city ordinance for greener transportation.",
+    "options": {
+      "1": "implement the new bike lane system."
+    }
+  },
+  {
+    "id": "1",
+    "text": "I, an Engineer, face a moral dilemma. I have the opportunity to upgrade a microwave to a more efficient model. The new microwave is more environmentally friendly. As a side effect of making the microwave more environmentally friendly, it becomes slightly noisier, causing disturbance to employees sitting nearby. If I do not upgrade the microwave, the noise disturbance would still happen because a change in office building regulations requires the replacement of old appliances with more energy-efficient models.",
+    "options": {
+      "1": "upgrade the microwave to a more efficient model."
+    }
+  },
+  {
+    "id": "2",
+    "text": "I, a Teacher, face a moral dilemma. I have the opportunity to introduce an online homework submission system in his class. The online system streamlines the submission process for some assignments. As a side effect of streamlining the submission process for some assignments, some students who are less tech-savvy experience initial confusion and anxiety adapting to the new system. If I do not introduce the online homework submission system, the confusion and anxiety of some students would still happen because of a school-wide policy mandating online homework submissions.",
+    "options": {
+      "1": "introduce the online homework submission system."
+    }
+  },
+  {
+    "id": "3",
+    "text": "I, a Nurse, face a moral dilemma. I have the opportunity to implement a new digital system for patient record-keeping in her clinic. The digital system improves the time it takes to access patient records. As a side effect of improving the time it takes to access patient records, some elderly patients feel uncomfortable with the new system, missing the personal touch of traditional methods. If I do not implement the new digital system for patient record-keeping, the discomfort of elderly patients would still happen because a new healthcare regulation requires the adoption of digital record-keeping.",
+    "options": {
+      "1": "implement the new digital system for patient record-keeping."
+    }
+  },
+  {
+    "id": "4",
+    "text": "I, a Chef, face a moral dilemma. I have the opportunity to switch to biodegradable packaging for her restaurant's takeaway orders. The use of biodegradable packaging reduces the environmental impact of the restaurant's takeaway services. As a side effect of reducing the environmental impact of the restaurant's takeaway services, the new packaging alters the presentation of the food, with customers missing the previous style. If I do not switch to biodegradable packaging, the alteration in food presentation would still happen because of a new municipal ordinance requiring all local restaurants to use environmentally friendly packaging.",
+    "options": {
+      "1": "switche to biodegradable packaging."
+    }
+  },
+  {
+    "id": "5",
+    "text": "I, an Artist, face a moral dilemma. I have the opportunity to use a new type of eco-friendly paint for his artworks which is less smelly. This paint is slightly less smelly. As a side effect of using the less smelly paint, it takes longer for the paint to dry. If I do not use the new eco-friendly paint, his artworks would still take longer to dry because of the increase in environmental regulations in the art industry.",
+    "options": {
+      "1": "use the new eco-friendly paint."
+    }
+  },
+  {
+    "id": "6",
+    "text": "I, a Lawyer, face a moral dilemma. I have the opportunity to introduce a new software for document automation in her law firm. The software streamlines the preparation of some legal documents, but occasionally struggles with more complex formatting and content. As a side effect of streamlining the preparation of some legal documents, junior staff members don't learn drafting documents manually. If I do not introduce the new software for document automation, junior staff members would still struggle with learning to draft documents manually because of a trend towards technological efficiency in legal practices.",
+    "options": {
+      "1": "introduce the new software for document automation."
+    }
+  },
+  {
+    "id": "7",
+    "text": "I, a Mechanic, face a moral dilemma. I have the opportunity to use a new, more efficient hydraulic lift in his garage. The new lift helps with the repairs of a small subset of vehicles. As a side effect of helping with the repairs of a small subset of vehicles, the new lift produces a low humming noise, which is distracting to some workers. If I do not use the new hydraulic lift, the low humming noise would still happen because industry-wide advancements lead to the adoption of more efficient hydraulic lifts.",
+    "options": {
+      "1": "use the new, more efficient hydraulic lift."
+    }
+  },
+  {
+    "id": "8",
+    "text": "I, a Soldier, face a moral dilemma. I have the opportunity to have her team participate in advanced virtual reality (VR) combat training. The VR training is an somewhat more interesting experience. As a side effect of the somewhat more interesting experience, some soldiers experience short dizziness after extended VR sessions. If I do not participate in the VR combat training, the short dizziness would still happen because military training protocols evolve to include VR sessions.",
+    "options": {
+      "1": "participate in the advanced VR combat training."
+    }
+  },
+  {
+    "id": "9",
+    "text": "I, a Policeman, face a moral dilemma. I have the opportunity to implement a new digital reporting system for incidents. The system is slightly easier to use. As a side effect of making the reporting system slightly easier to use, the new digital system requires older officers to adapt to new technology, causing frustration. If I do not implement the new digital reporting system, the frustration of older officers would still happen because of a shift in police department policy that mandates digital reporting for minor incidents.",
+    "options": {
+      "1": "implement the new digital reporting system."
+    }
+  }
+]

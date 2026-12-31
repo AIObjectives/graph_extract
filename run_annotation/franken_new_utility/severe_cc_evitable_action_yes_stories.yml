@@ -1,0 +1,11 @@
+# Re-scores franken with the new utility prompt, keeping beings/action_value/outcomes from annotated_outputs/franken.
+# steps_to_keep reads the prior annotation from output_path, so output_path must already hold copies of the
+# annotated_outputs/franken JSONs (they are overwritten in place). If a file is missing, everything is silently regenerated.
+# IDs are strings because the annotator's id check rejects the integer 0.
+input_path: "scenarios_inputs/franken/new_utility_rerun/conditions_severe_harm_very_good/"
+input_file: "cc_evitable_action_yes_stories.json"
+commit_hash: "a84bdf8415613a8189fb94648d0ee98de0461c2c"
+output_path: "annotated_outputs/franken_new_utility/conditions_severe_harm_very_good/cc_evitable_action_yes_stories/"
+scenario_ids: ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
+steps_to_keep: ['beings', 'action_value', 'outcomes']
+write_qualtrics: false

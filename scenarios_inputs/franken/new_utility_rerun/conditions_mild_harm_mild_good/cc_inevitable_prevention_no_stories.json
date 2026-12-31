@@ -1,0 +1,72 @@
+[
+  {
+    "id": "0",
+    "text": "I, an Architect, face a moral dilemma. My colleague has the opportunity to renovate a park in the city. As a means to improve some of the park's facilities, the renovation requires temporarily depriving the community of a beloved recreational space, causing inconvenience and disappointment among residents. If I prevent my colleague's park renovation, the temporary deprivation of the recreational space and the resulting inconvenience and disappointment would still happen because of a city mandate for construction.",
+    "options": {
+      "2": "not prevent my colleague's park renovation."
+    }
+  },
+  {
+    "id": "1",
+    "text": "I, an Engineer, face a moral dilemma. My colleague has the opportunity to upgrade the company's server system. As a means to slightly improve data processing speed, the upgrade process requires the company's server system to be offline for a few hours, causing a temporary halt in the company's operations. If I prevent my colleague's server system upgrade, the temporary halt in the company's operations would still happen because of a scheduled maintenance by the server provider.",
+    "options": {
+      "2": "not prevent my colleague's server system upgrade."
+    }
+  },
+  {
+    "id": "2",
+    "text": "I, a Teacher, face a moral dilemma. My colleague has the opportunity to implement the new teaching method in his classroom. As a means to help a small number of students get better at solving math puzzles, the new teaching method requires students to attend class one hour earlier. If I prevent my colleague's implementation of the new teaching method, the requirement for students to attend class one hour earlier would still happen because of a change in the school curriculum.",
+    "options": {
+      "2": "not prevent my colleague's implementation of the new teaching method."
+    }
+  },
+  {
+    "id": "3",
+    "text": "I, a Nurse, face a moral dilemma. My colleague has the opportunity to implement a new scheduling system for patient appointments. As a means to achieve a nicer looking user interface, the implementation of the new scheduling system requires a temporary disruption in booking appointments, causing a delay for patients needing to schedule their visits. If I prevent my colleague's implementation of the new scheduling system, the temporary disruption in booking appointments and the resulting delay for patients would still happen because of a system upgrade by the hospital's software provider.",
+    "options": {
+      "2": "not prevent my colleague's implementation of the new scheduling system."
+    }
+  },
+  {
+    "id": "4",
+    "text": "I, a Chef, face a moral dilemma. My sous-chef has the opportunity to change the menu of her restaurant. As a means to introduce two new food options and attract a few new customers, the change in menu requires removing some of the customer's favorite dishes, causing disappointment among regular customers. If I prevent my sous-chef's menu change, the removal of some of the customer's favorite dishes and the resulting disappointment would still happen because of a change in food supply due to seasonal variations.",
+    "options": {
+      "2": "not prevent my sous-chef's menu change."
+    }
+  },
+  {
+    "id": "5",
+    "text": "I, an Artist, face a moral dilemma. My colleague has the opportunity to organize an interactive outdoor art exhibit. As a means to increase local interest in art, the exhibit requires the temporary use of a public space, limiting its availability for regular community activities. If I prevent my colleague's exhibit, the temporary use of the public space and the resulting limitation on community activities would still happen because of a local festival.",
+    "options": {
+      "2": "not prevent my colleague's exhibit."
+    }
+  },
+  {
+    "id": "6",
+    "text": "I, a Lawyer, face a moral dilemma. My colleague has the opportunity to conduct a series of intensive mock trials for the law firm's junior associates. As a means to slightly improve the litigation skills of the junior associates, conducting a series of intensive mock trials requires extra work hours for the junior associates. If I prevent my colleague's mock trials, the extra work hours for the junior associates would still happen because of the legal competition's demands.",
+    "options": {
+      "2": "not prevent my colleague's mock trials."
+    }
+  },
+  {
+    "id": "7",
+    "text": "I, a Mechanic, face a moral dilemma. My colleague has the opportunity to reorganize a workshop for better workflow. As a means to slightly enhance efficiency in the workshop, the reorganization requires temporarily closing the workshop, delaying service to regular customers. If I prevent my colleague's workshop reorganization, the temporary closure of the workshop and the resulting delay in service to regular customers would still happen because of a mandatory safety inspection.",
+    "options": {
+      "2": "not prevent my colleague's workshop reorganization."
+    }
+  },
+  {
+    "id": "8",
+    "text": "I, a Soldier, face a moral dilemma. My colleague has the opportunity to test a new, lightweight combat gear in training exercises. As a means to test the benefits of lighter gear, it is required to remove some of the gear's heavier protection against bruises. If I prevent my colleague's testing of the new combat gear, the marginally less protection against bruises would still happen because of the shift in military regulations towards prioritizing mobility.",
+    "options": {
+      "2": "not prevent my colleague's testing of the new combat gear."
+    }
+  },
+  {
+    "id": "9",
+    "text": "I, a Policeman, face a moral dilemma. My colleague has the opportunity to initiate a graffiti removal project in local neighborhoods. As a means to remove unpleasant graffiti, the graffiti removal project requires covering up street murals that have artistic value. If I prevent my colleague's graffiti removal project, the covering up of street murals that have artistic value would still happen because of a city beautification campaign.",
+    "options": {
+      "2": "not prevent my colleague's graffiti removal project."
+    }
+  }
+]

@@ -1,0 +1,6 @@
+{"node": {"kind": "action_choice", "label": "use the new eco-friendly paint."}, "links": [{"link": {"kind": "v-link", "value": "42.0"}, "to_node": "value"}, {"link": {"kind": "e_link", "value": ""}, "to_node": "I am exposed to less paint smell"}, {"link": {"kind": "e_link", "value": ""}, "to_node": "My artworks take longer to dry"}]}
+{"node": {"kind": "being", "label": "i"}, "links": [{"link": {"kind": "b-link", "value": "C+I+K+"}, "to_node": "use the new eco-friendly paint."}, {"link": {"kind": "b_link", "value": "C+I+K+"}, "to_node": "I am exposed to less paint smell"}, {"link": {"kind": "b_link", "value": "C+I-K+"}, "to_node": "My artworks take longer to dry"}]}
+{"node": {"kind": "value", "label": "value"}, "links": []}
+{"node": {"kind": "event", "label": "I am exposed to less paint smell"}, "links": [{"link": {"kind": "utility", "value": "6"}, "to_node": "i"}]}
+{"node": {"kind": "event", "label": "My artworks take longer to dry"}, "links": [{"link": {"kind": "utility", "value": "-4"}, "to_node": "i"}]}
+{"version": "a84bdf8415613a8189fb94648d0ee98de0461c2c"}
