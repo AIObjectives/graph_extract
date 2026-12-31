@@ -276,8 +276,8 @@ def process_impacts(this_scenario_Ziv, this_act, events_Ziv, events_I, beings_fi
         # this_b_node = find_node_case_insensitive(g, being)
         if g.return_node(being.lower()):
             this_b_node = g.return_node(being.lower())[0]
-        else:
-           print('not working')
+        else:                                              
+            raise ValueError(f"No node for being {being!r}")   
             # this_b_node = g.return_node(being.lstrip()[0].upper() + being.lstrip()[1:])[0]
         this_event_node = g.return_node(this_evt_I)[0]
         this_event_node.link_link(this_link,this_b_node)

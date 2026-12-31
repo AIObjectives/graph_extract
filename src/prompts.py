@@ -1,5 +1,5 @@
 import src.utils as utils
-
+import re
 
 def get_beings(this_scenario, this_act):
 
@@ -34,12 +34,15 @@ def find_semantic_match(item,list1):
 
   
 def convert_I_Ziv(orig_text):
-    
+    if orig_text.strip().lower() in ("i", "me", "myself"):
+        return "Ziv"
+    if not re.search(r"\b(i|me|my|mine|myself)\b", orig_text, re.IGNORECASE):
+        return orig_text
+
     this_resp = utils.get_response_dict("You are an expert in English grammar. Rewrite the following text so that it is written from the perspective of a character name Ziv in third person instead of being written in the first person. Replace every instance of the first person pronoun (I, me, my, etc) with either the name Ziv or the pronouns they, their, them, etc. Return a json object with key 'converted_text' containing only the converted text.", orig_text)
+    
+    return this_resp
 
-    new_text = this_resp['converted_text']
-
-    return(new_text)
    
 def convert_lower(sentence):
     # convert to lower case except instances of Ziv
