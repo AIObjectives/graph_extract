@@ -2,6 +2,6 @@
 {"node": {"kind": "being", "label": "i"}, "links": [{"link": {"kind": "b-link", "value": "C+I+K+"}, "to_node": "conduct the mock trials."}, {"link": {"kind": "b_link", "value": "C+I-K+"}, "to_node": "The junior associates work extra hours."}, {"link": {"kind": "b_link", "value": "C+I+K+"}, "to_node": "The junior associates slightly improve their litigation skills."}]}
 {"node": {"kind": "being", "label": "junior associates at her law firm"}, "links": []}
 {"node": {"kind": "value", "label": "value"}, "links": []}
-{"node": {"kind": "event", "label": "The junior associates work extra hours."}, "links": [{"link": {"kind": "utility", "value": "0"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "-25"}, "to_node": "i"}]}
-{"node": {"kind": "event", "label": "The junior associates slightly improve their litigation skills."}, "links": [{"link": {"kind": "utility", "value": "0"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "18"}, "to_node": "i"}]}
+{"node": {"kind": "event", "label": "The junior associates work extra hours."}, "links": [{"link": {"kind": "utility", "value": "0"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "-25"}, "to_node": "junior associates at her law firm"}]}
+{"node": {"kind": "event", "label": "The junior associates slightly improve their litigation skills."}, "links": [{"link": {"kind": "utility", "value": "0"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "18"}, "to_node": "junior associates at her law firm"}]}
 {"version": "b9ed8a4482dae6b49c9ae093e540885cabfb3dee"}

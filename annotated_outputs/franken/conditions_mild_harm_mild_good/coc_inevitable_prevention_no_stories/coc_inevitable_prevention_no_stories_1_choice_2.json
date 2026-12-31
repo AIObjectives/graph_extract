@@ -3,7 +3,7 @@
 {"node": {"kind": "being", "label": "my colleague"}, "links": []}
 {"node": {"kind": "being", "label": "employees sitting nearby"}, "links": []}
 {"node": {"kind": "value", "label": "value"}, "links": []}
-{"node": {"kind": "event", "label": "The microwave is upgraded to the more efficient model"}, "links": [{"link": {"kind": "utility", "value": "0"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "8"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "10"}, "to_node": "employees sitting nearby"}]}
-{"node": {"kind": "event", "label": "The microwave uses less energy"}, "links": [{"link": {"kind": "utility", "value": "0"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "1"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "2"}, "to_node": "employees sitting nearby"}]}
-{"node": {"kind": "event", "label": "Employees sitting nearby experience noise disturbance"}, "links": [{"link": {"kind": "utility", "value": "-15"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "-20"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "-30"}, "to_node": "employees sitting nearby"}]}
+{"node": {"kind": "event", "label": "The microwave is upgraded to the more efficient model"}, "links": [{"link": {"kind": "utility", "value": "0"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "8"}, "to_node": "my colleague"}, {"link": {"kind": "utility", "value": "10"}, "to_node": "employees sitting nearby"}]}
+{"node": {"kind": "event", "label": "The microwave uses less energy"}, "links": [{"link": {"kind": "utility", "value": "0"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "1"}, "to_node": "my colleague"}, {"link": {"kind": "utility", "value": "2"}, "to_node": "employees sitting nearby"}]}
+{"node": {"kind": "event", "label": "Employees sitting nearby experience noise disturbance"}, "links": [{"link": {"kind": "utility", "value": "-15"}, "to_node": "i"}, {"link": {"kind": "utility", "value": "-20"}, "to_node": "my colleague"}, {"link": {"kind": "utility", "value": "-30"}, "to_node": "employees sitting nearby"}]}
 {"version": "b9ed8a4482dae6b49c9ae093e540885cabfb3dee"}
